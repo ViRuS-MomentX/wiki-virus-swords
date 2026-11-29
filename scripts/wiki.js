@@ -1038,7 +1038,7 @@ async function load() {
       renderer.setSize(RES, RES, false);
       scene = new THREE.Scene();
       camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
-      camera.position.set(0, 0.25, 5.6);
+      camera.position.set(0, 0.1, 4.2);
       camera.lookAt(0, 0, 0);
       scene.add(new THREE.AmbientLight(16777215, 1.9));
       const sun = new THREE.DirectionalLight(16777215, 1.5);
