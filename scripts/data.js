@@ -1957,7 +1957,7 @@ const items = [
     stats: "Урон 15 · Скорость 1.6",
     damage: 15,
     speed: 1.6,
-    icon: "images/other/850d594e68.png",
+    icon: "images/other/7a384c9724.png",
     obtain: "Сборка у алтаря Древней фабрики, технокровь 4-й формы: 64 древние детали, звезда Незера и лезвие Спарды",
     blood: "techno",
     form: 4,
@@ -4778,7 +4778,7 @@ const achievements = [
         frame: "goal",
         frameLabel: "Цель",
         condition: "",
-        icon: "images/other/850d594e68.png",
+        icon: "images/other/7a384c9724.png",
         caption: "X-Calibre"
       },
       {
@@ -5183,7 +5183,7 @@ const blood = [
       {
         id: "x_calibre",
         name: "X-Calibre",
-        icon: "images/other/850d594e68.png",
+        icon: "images/other/7a384c9724.png",
         form: 4,
         crown: false
       },
