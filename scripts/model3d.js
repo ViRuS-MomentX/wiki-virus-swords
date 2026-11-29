@@ -31,7 +31,12 @@ function animate(ticks) {
   for (const { tex, entry } of textures.values()) {
     if (!entry.n) continue;
     const order = entry.o || [...Array(entry.n).keys()];
-    const frame = order[Math.floor(ticks / (entry.ft || 1)) % order.length];
+    let frame;
+    if (entry.tm) {
+      let t2 = ticks % entry.tm.reduce((a, b) => a + b, 0), k = 0;
+      while (t2 >= entry.tm[k]) t2 -= entry.tm[k++];
+      frame = order[k];
+    } else frame = order[Math.floor(ticks / (entry.ft || 1)) % order.length];
     tex.offset.y = frame / entry.n;
   }
 }

@@ -10,27 +10,27 @@ const words = {
   trophies: "достижений"
 };
 const icons = {
-  forge_heart: "images/icons/forge_heart.png",
-  seraph_feather: "images/icons/seraph_feather.png",
-  jungle_heart: "images/icons/jungle_heart.png",
+  forge_heart: "images/icons/forge_heart.webp",
+  seraph_feather: "images/icons/seraph_feather.webp",
+  jungle_heart: "images/icons/jungle_heart.webp",
   soul_shard: "images/icons/soul_shard.png",
   celestial_shard: "images/icons/celestial_shard.png",
   jungle_shard: "images/icons/jungle_shard.png",
-  night_seal: "images/icons/night_seal.png",
-  black_substance: "images/icons/black_substance.png",
-  ancient_part: "images/icons/ancient_part.png",
-  harbinger_core: "images/icons/harbinger_core.png",
+  night_seal: "images/icons/night_seal.webp",
+  black_substance: "images/icons/black_substance.webp",
+  ancient_part: "images/icons/ancient_part.webp",
+  harbinger_core: "images/icons/harbinger_core.webp",
   terra_essence: "images/icons/terra_essence.png",
   royal_clock: "images/icons/royal_clock.png",
-  rewind_gear: "images/icons/rewind_gear.png",
+  rewind_gear: "images/icons/rewind_gear.webp",
   terra_compass: "images/icons/terra_compass.png",
   forgotten_key: "images/icons/forgotten_key.png",
   forgotten_key_moss: "images/icons/forgotten_key_moss.png",
   architect: "images/icons/architect.png",
   celestial: "images/icons/celestial.png",
   celestial_helmet: "images/icons/celestial_helmet.png",
-  terra_ingot: "images/icons/terra_ingot.png",
-  demon_soul: "images/icons/demon_soul.png",
+  terra_ingot: "images/icons/terra_ingot.webp",
+  demon_soul: "images/icons/demon_soul.webp",
   ancient: "images/icons/ancient.png",
   hell_essence: "images/icons/hell_essence.png",
   wanderer_cube: "images/icons/wanderer_cube.png",
@@ -45,7 +45,7 @@ const icons = {
   night_king_helmet: "images/icons/night_king_helmet.png",
   terra_helmet: "images/icons/terra_helmet.png",
   demon_helmet: "images/icons/demon_helmet.png",
-  lord_soul: "images/icons/lord_soul.png",
+  lord_soul: "images/icons/lord_soul.webp",
   arachnid: "images/icons/arachnid.png",
   berserker_axe: "images/icons/berserker_axe.png",
   bouquet_of_lies: "images/icons/bouquet_of_lies.png",
@@ -58,7 +58,7 @@ const icons = {
   phantom_guard: "images/icons/phantom_guard.png",
   solstice: "images/icons/solstice.png",
   soul_collector: "images/icons/soul_collector.png",
-  terra_magnet: "images/icons/terra_magnet.png",
+  terra_magnet: "images/icons/terra_magnet.webp",
   twilight_axe: "images/icons/twilight_axe.png",
   verdict: "images/icons/verdict.png"
 };
@@ -112,6 +112,104 @@ const guideIcons = {
   "minecraft:nether_star": "images/guide/nether_star.png",
   "minecraft:red_dye": "images/guide/minecraft:red_dye.png",
   "minecraft:writable_book": "images/guide/minecraft:writable_book.png"
+};
+const stills = {
+  ancient_part: [
+    "images/icons/ancient_part.webp",
+    "images/icons/ancient_part.png"
+  ],
+  angel_box: [
+    "images/icons/angel_box.webp",
+    "images/icons/angel_box.png"
+  ],
+  ash_box: [
+    "images/icons/ash_box.webp",
+    "images/icons/ash_box.png"
+  ],
+  black_substance: [
+    "images/icons/black_substance.webp",
+    "images/icons/black_substance.png"
+  ],
+  demon_soul: [
+    "images/icons/demon_soul.webp",
+    "images/icons/demon_soul.png"
+  ],
+  fire_pouch: [
+    "images/icons/fire_pouch.webp",
+    "images/icons/fire_pouch.png"
+  ],
+  forge_heart: [
+    "images/icons/forge_heart.webp",
+    "images/icons/forge_heart.png"
+  ],
+  harbinger_core: [
+    "images/icons/harbinger_core.webp",
+    "images/icons/harbinger_core.png"
+  ],
+  jungle_box: [
+    "images/icons/jungle_box.webp",
+    "images/icons/jungle_box.png"
+  ],
+  jungle_heart: [
+    "images/icons/jungle_heart.webp",
+    "images/icons/jungle_heart.png"
+  ],
+  lord_soul: [
+    "images/icons/lord_soul.webp",
+    "images/icons/lord_soul.png"
+  ],
+  night_seal: [
+    "images/icons/night_seal.webp",
+    "images/icons/night_seal.png"
+  ],
+  portable_terminal: [
+    "images/icons/portable_terminal.webp",
+    "images/icons/portable_terminal.png"
+  ],
+  rewind_gear: [
+    "images/icons/rewind_gear.webp",
+    "images/icons/rewind_gear.png"
+  ],
+  seraph_feather: [
+    "images/icons/seraph_feather.webp",
+    "images/icons/seraph_feather.png"
+  ],
+  smoke_mushroom: [
+    "images/icons/smoke_mushroom.webp",
+    "images/icons/smoke_mushroom.png"
+  ],
+  tarot_hierophant: [
+    "images/icons/tarot_hierophant.webp",
+    "images/icons/tarot_hierophant.png"
+  ],
+  tarot_justice: [
+    "images/icons/tarot_justice.webp",
+    "images/icons/tarot_justice.png"
+  ],
+  tarot_moon: [
+    "images/icons/tarot_moon.webp",
+    "images/icons/tarot_moon.png"
+  ],
+  terra_ingot: [
+    "images/icons/terra_ingot.webp",
+    "images/icons/terra_ingot.png"
+  ],
+  terra_magnet: [
+    "images/icons/terra_magnet.webp",
+    "images/icons/terra_magnet.png"
+  ],
+  warden_heart: [
+    "images/icons/warden_heart.webp",
+    "images/icons/warden_heart.png"
+  ],
+  wind_horn: [
+    "images/icons/wind_horn.webp",
+    "images/icons/wind_horn.png"
+  ],
+  wither_soul: [
+    "images/icons/wither_soul.webp",
+    "images/icons/wither_soul.png"
+  ]
 };
 const images = {
   forge: "images/places/forge.webp",
@@ -2085,7 +2183,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Сокровищница бастиона · сундуки Истинного голема в Забытом мире (только пепельной крови)",
-    icon: "images/icons/demon_soul.png",
+    icon: "images/icons/demon_soul.webp",
     method: "loot",
     methodLabel: "Находка",
     recipe: false,
@@ -2106,7 +2204,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Крафт: алмаз в кольце из 8 изумрудов",
-    icon: "images/icons/terra_ingot.png",
+    icon: "images/icons/terra_ingot.webp",
     method: "craft",
     methodLabel: "Верстак",
     recipe: true,
@@ -2128,7 +2226,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Иногда падает с Иссушителя · сундуки Целестиала в Забытом мире",
-    icon: "images/other/fd2a0e001a.png",
+    icon: "images/icons/wither_soul.webp",
     method: "drop",
     methodLabel: "Добыча",
     recipe: false,
@@ -2213,7 +2311,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Иногда падает с Хранителя",
-    icon: "images/other/61bd6d25b7.png",
+    icon: "images/icons/warden_heart.webp",
     method: "drop",
     methodLabel: "Добыча",
     recipe: false,
@@ -2234,7 +2332,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Испытания Незеритовой кузни (15% / 25% / 30% по уровню), боссы Проклятого замка (15%); без смертей в бою шанс вдвое выше",
-    icon: "images/icons/forge_heart.png",
+    icon: "images/icons/forge_heart.webp",
     method: "trial",
     methodLabel: "Испытание",
     recipe: false,
@@ -2255,7 +2353,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Испытания Небесного храма (15% / 25% / 30% по уровню), боссы Забытого мира (15%); без смертей в бою шанс вдвое выше",
-    icon: "images/icons/seraph_feather.png",
+    icon: "images/icons/seraph_feather.webp",
     method: "trial",
     methodLabel: "Испытание",
     recipe: false,
@@ -2276,7 +2374,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Испытания Храма джунглей (15% / 25% / 30% по уровню), Джунглевый голем (15%); без смертей в бою шанс вдвое выше",
-    icon: "images/icons/jungle_heart.png",
+    icon: "images/icons/jungle_heart.webp",
     method: "trial",
     methodLabel: "Испытание",
     recipe: false,
@@ -2297,7 +2395,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Древняя фабрика",
-    icon: "images/icons/ancient_part.png",
+    icon: "images/icons/ancient_part.webp",
     method: "place",
     methodLabel: "Святилище",
     recipe: false,
@@ -2323,7 +2421,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Ковка у алтаря Небесного храма, небесная кровь 3-й формы: Душа Иссушителя, 128 небесных осколков, Перо серафима. Ломается в самом храме и призывает Небесного Трибунала",
-    icon: "images/icons/night_seal.png",
+    icon: "images/icons/night_seal.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2347,7 +2445,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Рамка над троном Проклятого замка",
-    icon: "images/icons/black_substance.png",
+    icon: "images/icons/black_substance.webp",
     method: "place",
     methodLabel: "Святилище",
     recipe: false,
@@ -2524,7 +2622,7 @@ const items = [
     ],
     stats: "",
     obtain: "Хронарх в Зале маятника Проклятого замка: шанс 15%, без смертей в бою 30%",
-    icon: "images/icons/rewind_gear.png",
+    icon: "images/icons/rewind_gear.webp",
     method: "place",
     methodLabel: "Святилище",
     recipe: false,
@@ -2545,7 +2643,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Предвестник Древней фабрики: 15% за бой, в рейдах 15% / 25% / 30% по уровню; без смертей вдвое выше",
-    icon: "images/icons/harbinger_core.png",
+    icon: "images/icons/harbinger_core.webp",
     method: "drop",
     methodLabel: "Добыча",
     recipe: false,
@@ -2628,7 +2726,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Храма джунглей: 16 терра-слитков, 64 реликтовых осколка; Терра кровь с 3-й формы · сундуки Целестиала в Забытом мире",
-    icon: "images/icons/terra_magnet.png",
+    icon: "images/icons/terra_magnet.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2656,7 +2754,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Храма джунглей: 128 реликтовых осколков, Терра кровь",
-    icon: "images/other/0096309d78.png",
+    icon: "images/icons/jungle_box.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2684,7 +2782,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Небесного или Тёмного храма: 128 небесных осколков, небесная или ночная кровь",
-    icon: "images/other/9bf5bd33df.png",
+    icon: "images/icons/angel_box.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2712,7 +2810,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Незеритовой кузни: 128 осколков души, пепельная кровь",
-    icon: "images/other/1e3ba6ad29.png",
+    icon: "images/icons/ash_box.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2740,7 +2838,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Незеритовой кузни: 16 мухоморов, 16 коричневых грибов, 32 пороха, 32 осколка души; пепельная кровь со 2-й формы",
-    icon: "images/other/3ca44a2bc0.png",
+    icon: "images/icons/smoke_mushroom.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2768,7 +2866,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Небесного или Тёмного храма: 32 небесных осколка, 8 бумаги, 2 голубых красителя; небесная или ночная кровь со 2-й формы · сундуки Целестиала в Забытом мире",
-    icon: "images/other/bdde4e2356.png",
+    icon: "images/icons/tarot_hierophant.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2796,7 +2894,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Небесного или Тёмного храма: 32 небесных осколка, 8 бумаги, 2 голубых красителя; небесная или ночная кровь со 2-й формы · сундуки Целестиала в Забытом мире",
-    icon: "images/other/d7be5a344a.png",
+    icon: "images/icons/tarot_justice.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2824,7 +2922,7 @@ const items = [
     ],
     stats: "",
     obtain: "Ковка у алтаря Тёмного храма: 64 небесных осколка, 12 чёрных красителей, 16 кварца, тотем бессмертия; ночная кровь с 3-й формы · сундуки Целестиала в Забытом мире",
-    icon: "images/other/725891b28f.png",
+    icon: "images/icons/tarot_moon.webp",
     method: "forge",
     methodLabel: "Ковка у алтаря",
     recipe: false,
@@ -2899,7 +2997,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Горнило третьего испытания Незеритовой кузни",
-    icon: "images/icons/lord_soul.png",
+    icon: "images/icons/lord_soul.webp",
     method: "place",
     methodLabel: "Святилище",
     recipe: false,
@@ -2927,7 +3025,7 @@ const items = [
     ],
     stats: "",
     obtain: "По 5 каждому участнику отражённого рейда пиглинов; ПКМ — открыть",
-    icon: "images/other/9ddebcd392.png",
+    icon: "images/icons/fire_pouch.webp",
     method: "place",
     methodLabel: "Святилище",
     recipe: false,
@@ -3063,7 +3161,7 @@ const items = [
     ],
     stats: "",
     obtain: "Сборка на алтаре Древней фабрики: техноорганическая кровь со второй формы, 64 детали",
-    icon: "images/other/cfd1c04f64.png",
+    icon: "images/icons/portable_terminal.webp",
     method: "assemble",
     methodLabel: "Сборка у алтаря",
     recipe: false,
@@ -3099,7 +3197,7 @@ const items = [
     ],
     stats: "",
     obtain: "Сборка на алтаре Небесного храма, 64 небесных осколка; падает с Небесного Трибунала — 50%, без смертей на суде всегда. Звучит только у небесной крови 3-й формы (и ночной с 3-й)",
-    icon: "images/other/1aef79d137.png",
+    icon: "images/icons/wind_horn.webp",
     method: "assemble",
     methodLabel: "Сборка у алтаря",
     recipe: false,
@@ -4348,7 +4446,7 @@ const achievements = [
         frame: "task",
         frameLabel: "Задача",
         condition: "Получить Душу демона",
-        icon: "images/icons/demon_soul.png",
+        icon: "images/icons/demon_soul.webp",
         caption: "Душа демона"
       },
       {
@@ -4378,7 +4476,7 @@ const achievements = [
         frame: "goal",
         frameLabel: "Цель",
         condition: "Забрать Душу Иссушителя",
-        icon: "images/other/fd2a0e001a.png",
+        icon: "images/icons/wither_soul.webp",
         caption: "Душа Иссушителя"
       },
       {
@@ -4438,7 +4536,7 @@ const achievements = [
         frame: "task",
         frameLabel: "Задача",
         condition: "Получить терра-слиток",
-        icon: "images/icons/terra_ingot.png",
+        icon: "images/icons/terra_ingot.webp",
         caption: "Терра-слиток"
       },
       {
@@ -4578,7 +4676,7 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Победить Горнило",
-        icon: "images/icons/forge_heart.png",
+        icon: "images/icons/forge_heart.webp",
         caption: "Сердце кузни"
       },
       {
@@ -4588,7 +4686,7 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Победить Серафима",
-        icon: "images/icons/seraph_feather.png",
+        icon: "images/icons/seraph_feather.webp",
         caption: "Перо серафима"
       },
       {
@@ -4598,7 +4696,7 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Победить Древнего стража",
-        icon: "images/icons/jungle_heart.png",
+        icon: "images/icons/jungle_heart.webp",
         caption: "Сердце джунглей"
       },
       {
@@ -4608,7 +4706,7 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Победить Предвестника",
-        icon: "images/icons/harbinger_core.png",
+        icon: "images/icons/harbinger_core.webp",
         caption: "Ядро Предвестника"
       },
       {
@@ -4658,7 +4756,7 @@ const achievements = [
         frame: "goal",
         frameLabel: "Цель",
         condition: "Сломать Печать ночи и низвергнуть Небесного Трибунала",
-        icon: "images/icons/night_seal.png",
+        icon: "images/icons/night_seal.webp",
         caption: "Печать ночи"
       },
       {
@@ -4678,7 +4776,7 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Победить Проклятого короля",
-        icon: "images/icons/lord_soul.png",
+        icon: "images/icons/lord_soul.webp",
         caption: "Душа лорда"
       },
       {
@@ -5415,6 +5513,7 @@ const data = {
   words,
   icons,
   guideIcons,
+  stills,
   images,
   rarities,
   items,

@@ -1,6 +1,24 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./soft3d.js","./data.js","./model3d.js","./three.js"])))=>i.map(i=>d[i]);
-import { r as reactive, c as computed, w as watch, o as onMounted, a as onBeforeUnmount, b as openBlock, d as createElementBlock, e as createBaseVNode, u as unref, f as withDirectives, v as vModelText, F as Fragment, g as renderList, h as createCommentVNode, i as createTextVNode, t as toDisplayString, n as normalizeClass, j as ref, k as withModifiers, l as renderSlot, m as normalizeStyle, p as createVNode, q as withCtx, s as vShow, x as createBlock, y as resolveDynamicComponent, z as nextTick, T as Transition, A as createStaticVNode, B as vModelSelect, C as createApp } from "./vue.js";
 import { d as data } from "./data.js";
+import { r as reactive, c as computed, w as watch, o as onMounted, a as onBeforeUnmount, b as openBlock, d as createElementBlock, e as createBaseVNode, u as unref, f as withDirectives, v as vModelText, F as Fragment, g as renderList, h as createCommentVNode, i as createTextVNode, t as toDisplayString, n as normalizeClass, j as ref, k as withModifiers, l as renderSlot, m as normalizeStyle, p as createVNode, q as withCtx, s as vShow, x as createBlock, y as resolveDynamicComponent, z as nextTick, T as Transition, A as createStaticVNode, B as vModelSelect, C as createApp } from "./vue.js";
+const reduced = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduced && data.stills) {
+  const still = new Map(Object.values(data.stills));
+  const walk = (node) => {
+    if (Array.isArray(node)) node.forEach((v, i) => {
+      if (typeof v === "string") {
+        if (still.has(v)) node[i] = still.get(v);
+      } else if (v && typeof v === "object") walk(v);
+    });
+    else for (const k in node) {
+      const v = node[k];
+      if (typeof v === "string") {
+        if (still.has(v)) node[k] = still.get(v);
+      } else if (v && typeof v === "object" && k !== "stills" && k !== "models") walk(v);
+    }
+  };
+  walk(data);
+}
 const norm = (s) => s.toLowerCase().replace(/ё/g, "е");
 const plural = (n, one, few, many) => {
   const t = n % 100, u = n % 10;
@@ -105,7 +123,7 @@ const _hoisted_7$n = {
   key: 0,
   class: "found-box"
 };
-const _hoisted_8$m = {
+const _hoisted_8$l = {
   key: 0,
   id: "found",
   class: "found",
@@ -327,7 +345,7 @@ const _sfc_main$A = {
               title: `Поиск: / или ${unref(mac) ? "⌘K" : "Ctrl+K"}`
             }, "/", 8, _hoisted_6$n),
             listOpen.value && unref(filters).query ? (openBlock(), createElementBlock("div", _hoisted_7$n, [
-              unref(found).length ? (openBlock(), createElementBlock("ul", _hoisted_8$m, [
+              unref(found).length ? (openBlock(), createElementBlock("ul", _hoisted_8$l, [
                 (openBlock(true), createElementBlock(Fragment, null, renderList(unref(found).slice(0, SHOWN), (i, k) => {
                   return openBlock(), createElementBlock("li", {
                     id: `found-${k}`,
@@ -496,7 +514,7 @@ const _hoisted_6$m = {
   class: "tstats"
 };
 const _hoisted_7$m = { key: 0 };
-const _hoisted_8$l = { class: "trar" };
+const _hoisted_8$k = { class: "trar" };
 const _sfc_main$y = {
   __name: "ItemTooltip",
   props: { item: { type: Object, required: true } },
@@ -529,7 +547,7 @@ const _sfc_main$y = {
             ], 64);
           }), 128))
         ])) : createCommentVNode("", true),
-        createBaseVNode("div", _hoisted_8$l, [
+        createBaseVNode("div", _hoisted_8$k, [
           _cache[0] || (_cache[0] = createTextVNode("Редкость: ", -1)),
           createVNode(_sfc_main$z, {
             rarity: __props.item.rarity
@@ -650,16 +668,16 @@ const _hoisted_2$q = {
   viewBox: "-130 -130 260 260",
   "aria-hidden": "true"
 };
-const _hoisted_3$o = { class: "mstage-spin" };
-const _hoisted_4$m = ["y2", "transform"];
-const _hoisted_5$l = ["transform"];
-const _hoisted_6$l = ["x", "y"];
-const _hoisted_7$l = ["src"];
-const _hoisted_8$k = {
+const _hoisted_3$o = ["y2", "transform"];
+const _hoisted_4$m = ["transform"];
+const _hoisted_5$l = ["x", "y"];
+const _hoisted_6$l = ["src"];
+const _hoisted_7$l = {
   key: 1,
   class: "mstage-hint",
   "aria-hidden": "true"
 };
+const SPIN = 20;
 const _sfc_main$x = {
   __name: "ModelStage",
   props: {
@@ -682,14 +700,15 @@ const _sfc_main$x = {
     const circleRunes = RUNE_CELLS.map((c, i) => ({ angle: i * 30, cells: c }));
     const ticks = Array.from({ length: 72 }, (_, i) => i * 5);
     const host = ref(null);
+    const spin = ref(null);
     const canvas = ref(null);
     const flat = ref(true);
-    const reduced = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduced2 = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
     let lib = null, renderer, scene, camera, holder, model, raf = 0, seen2, sizer;
     let soft = null, softCtx = null, quads = null, softGrow = 1, asked = 0;
     const softCanvas = ref(null);
     const mode = ref("flat");
-    let yaw = -0.42, swing = 0, dragging = false, lastX = 0, idle = 999, start = 0, onScreen = false;
+    let yaw = -0.42, swing = 0, dragging = false, lastX = 0, start = 0, last = 0, turned = 0, onScreen = false;
     function canGL() {
       try {
         const c = document.createElement("canvas");
@@ -718,14 +737,20 @@ const _sfc_main$x = {
       }
     }
     function frame(now) {
+      var _a;
       raf = requestAnimationFrame(frame);
-      if (!start) start = now;
+      if (!start) start = last = now;
       const t = (now - start) / 1e3;
+      const dt = Math.min(0.1, (now - last) / 1e3);
+      last = now;
+      if (!reduced2) {
+        turned = (turned + dt * 360 / SPIN) % 360;
+        (_a = spin.value) == null ? void 0 : _a.setAttribute("transform", `rotate(${turned.toFixed(2)})`);
+      }
+      if (!reduced2) yaw -= dt * 2 * Math.PI / SPIN;
       if (!dragging) {
         swing *= 0.93;
         yaw += swing;
-        idle++;
-        if (!reduced && idle > 90) yaw += 6e-3;
       }
       if (mode.value === "soft" && quads) {
         if (softGrow < 1) softGrow = Math.min(1, softGrow + 0.08);
@@ -734,7 +759,7 @@ const _sfc_main$x = {
         draw(c.width, c.height, t);
       } else if (lib && model) {
         holder.rotation.y = yaw;
-        holder.position.y = reduced ? 0 : Math.sin(t * 2) * 0.06;
+        holder.position.y = reduced2 ? 0 : Math.sin(t * 2) * 0.06;
         if (model.userData.grow < 1) {
           model.userData.grow = Math.min(1, model.userData.grow + 0.08);
           const g = model.userData.grow;
@@ -746,7 +771,7 @@ const _sfc_main$x = {
     }
     function draw(w, h, t) {
       const g = 1 - (1 - softGrow) ** 3;
-      soft.draw(softCtx, w, h, quads, yaw, reduced ? 0 : Math.sin(t * 2) * 0.06, 0.6 + 0.4 * g);
+      soft.draw(softCtx, w, h, quads, yaw, reduced2 ? 0 : Math.sin(t * 2) * 0.06, 0.6 + 0.4 * g);
     }
     async function placeSoft() {
       const id = props.item.id, ask = ++asked;
@@ -771,7 +796,6 @@ const _sfc_main$x = {
       var _a, _b;
       dragging = true;
       lastX = e.clientX;
-      idle = 0;
       (_b = (_a = host.value).setPointerCapture) == null ? void 0 : _b.call(_a, e.pointerId);
     }
     function move(e) {
@@ -783,20 +807,17 @@ const _sfc_main$x = {
     }
     function up() {
       dragging = false;
-      idle = 0;
     }
     function key(e) {
       if (e.key === "ArrowLeft") {
         e.preventDefault();
         e.stopPropagation();
         swing = -0.09;
-        idle = 0;
       }
       if (e.key === "ArrowRight") {
         e.preventDefault();
         e.stopPropagation();
         swing = 0.09;
-        idle = 0;
       }
     }
     async function setup() {
@@ -839,7 +860,6 @@ const _sfc_main$x = {
     }
     watch(() => props.item.id, () => {
       if (lib || soft) place();
-      idle = 0;
     });
     onMounted(async () => {
       seen2 = new IntersectionObserver(([e]) => {
@@ -894,7 +914,11 @@ const _sfc_main$x = {
           "aria-hidden": "true"
         }, null, -1)),
         (openBlock(), createElementBlock("svg", _hoisted_2$q, [
-          createBaseVNode("g", _hoisted_3$o, [
+          createBaseVNode("g", {
+            ref_key: "spin",
+            ref: spin,
+            class: "mstage-spin"
+          }, [
             _cache[0] || (_cache[0] = createBaseVNode("circle", {
               r: "124",
               class: "mc-ring"
@@ -920,7 +944,7 @@ const _sfc_main$x = {
                 x2: "0",
                 y2: t % 30 === 0 ? -130 : -127,
                 transform: `rotate(${t})`
-              }, null, 8, _hoisted_4$m);
+              }, null, 8, _hoisted_3$o);
             }), 128)),
             (openBlock(true), createElementBlock(Fragment, null, renderList(unref(circleRunes), (r) => {
               return openBlock(), createElementBlock("g", {
@@ -935,15 +959,15 @@ const _sfc_main$x = {
                     y: y * 3 - 10.5,
                     width: "3",
                     height: "3"
-                  }, null, 8, _hoisted_6$l);
+                  }, null, 8, _hoisted_5$l);
                 }), 128))
-              ], 8, _hoisted_5$l);
+              ], 8, _hoisted_4$m);
             }), 128)),
             _cache[4] || (_cache[4] = createBaseVNode("path", {
               class: "mc-star",
               d: "M0 -88 L22 -22 L88 0 L22 22 L0 88 L-22 22 L-88 0 L-22 -22 Z"
             }, null, -1))
-          ])
+          ], 512)
         ])),
         withDirectives(createBaseVNode("canvas", {
           ref_key: "canvas",
@@ -966,9 +990,9 @@ const _sfc_main$x = {
           createBaseVNode("img", {
             src: __props.item.icon,
             alt: ""
-          }, null, 8, _hoisted_7$l)
+          }, null, 8, _hoisted_6$l)
         ])) : createCommentVNode("", true),
-        !flat.value ? (openBlock(), createElementBlock("span", _hoisted_8$k, [..._cache[5] || (_cache[5] = [
+        !flat.value ? (openBlock(), createElementBlock("span", _hoisted_7$l, [..._cache[5] || (_cache[5] = [
           createBaseVNode("svg", { viewBox: "0 0 16 16" }, [
             createBaseVNode("path", {
               d: "M5 5L2 8l3 3M11 5l3 3-3 3M2 8h12",
