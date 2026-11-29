@@ -3313,51 +3313,52 @@ const _hoisted_27$3 = {
   "aria-hidden": "true"
 };
 const _hoisted_28$3 = ["aria-selected", "data-tip", "onClick"];
-const _hoisted_29$2 = { class: "sr-only" };
-const _hoisted_30$1 = {
+const _hoisted_29$2 = ["src"];
+const _hoisted_30$1 = { class: "sr-only" };
+const _hoisted_31$1 = {
   key: 0,
   class: "cat-empty",
   role: "status"
 };
-const _hoisted_31$1 = { class: "cv-head" };
-const _hoisted_32$1 = { class: "cv-tags" };
-const _hoisted_33$1 = { class: "cv-tag" };
+const _hoisted_32$1 = { class: "cv-head" };
+const _hoisted_33$1 = { class: "cv-tags" };
 const _hoisted_34$1 = { class: "cv-tag" };
-const _hoisted_35$1 = {
-  key: 0,
-  class: "cv-tag"
-};
+const _hoisted_35$1 = { class: "cv-tag" };
 const _hoisted_36$1 = {
-  key: 1,
+  key: 0,
   class: "cv-tag"
 };
 const _hoisted_37$1 = {
+  key: 1,
+  class: "cv-tag"
+};
+const _hoisted_38$1 = {
   key: 0,
   class: "cv-lore"
 };
-const _hoisted_38$1 = ["innerHTML"];
-const _hoisted_39$1 = {
+const _hoisted_39$1 = ["innerHTML"];
+const _hoisted_40$1 = {
   key: 1,
   class: "cv-stats statbars"
 };
-const _hoisted_40$1 = { class: "statbar" };
-const _hoisted_41$1 = {
+const _hoisted_41$1 = { class: "statbar" };
+const _hoisted_42$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_42$1 = { class: "statbar-value" };
-const _hoisted_43$1 = { class: "statbar" };
-const _hoisted_44$1 = {
+const _hoisted_43$1 = { class: "statbar-value" };
+const _hoisted_44$1 = { class: "statbar" };
+const _hoisted_45$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_45$1 = { class: "statbar-value" };
-const _hoisted_46$1 = {
+const _hoisted_46$1 = { class: "statbar-value" };
+const _hoisted_47$1 = {
   key: 3,
   class: "no-abil"
 };
-const _hoisted_47$1 = { class: "cv-obtain" };
-const _hoisted_48$1 = ["innerHTML"];
+const _hoisted_48$1 = { class: "cv-obtain" };
+const _hoisted_49$1 = ["innerHTML"];
 const _sfc_main$d = {
   __name: "CatalogSection",
   setup(__props) {
@@ -3676,8 +3677,12 @@ const _sfc_main$d = {
                     "data-tip": i.id,
                     onClick: ($event) => pick(i.id)
                   }, [
-                    createVNode(_sfc_main$x, { item: i }, null, 8, ["item"]),
-                    createBaseVNode("span", _hoisted_29$2, toDisplayString(i.name), 1),
+                    createBaseVNode("img", {
+                      src: i.icon,
+                      alt: "",
+                      loading: "lazy"
+                    }, null, 8, _hoisted_29$2),
+                    createBaseVNode("span", _hoisted_30$1, toDisplayString(i.name), 1),
                     i.blood ? (openBlock(), createElementBlock("span", {
                       key: 0,
                       class: "catslot-blood",
@@ -3690,7 +3695,7 @@ const _sfc_main$d = {
             ], 544), [
               [vShow, shown.value.length]
             ]),
-            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_30$1, [
+            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_31$1, [
               _cache[13] || (_cache[13] = createBaseVNode("span", {
                 class: "cat-empty-slot",
                 "aria-hidden": "true"
@@ -3718,13 +3723,13 @@ const _sfc_main$d = {
               item: current.value,
               size: "panel"
             }, null, 8, ["item"]),
-            createBaseVNode("header", _hoisted_31$1, [
+            createBaseVNode("header", _hoisted_32$1, [
               createBaseVNode("h3", {
                 class: "cv-name paint",
                 style: normalizeStyle(unref(rarityStyle)(current.value.rarity))
               }, toDisplayString(current.value.name), 5),
-              createBaseVNode("p", _hoisted_32$1, [
-                createBaseVNode("span", _hoisted_33$1, [
+              createBaseVNode("p", _hoisted_33$1, [
+                createBaseVNode("span", _hoisted_34$1, [
                   createVNode(_sfc_main$A, {
                     rarity: current.value.rarity
                   }, {
@@ -3734,8 +3739,8 @@ const _sfc_main$d = {
                     _: 1
                   }, 8, ["rarity"])
                 ]),
-                createBaseVNode("span", _hoisted_34$1, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
-                owner.value ? (openBlock(), createElementBlock("span", _hoisted_35$1, [
+                createBaseVNode("span", _hoisted_35$1, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
+                owner.value ? (openBlock(), createElementBlock("span", _hoisted_36$1, [
                   createVNode(_sfc_main$r, {
                     colour: owner.value.colour
                   }, null, 8, ["colour"]),
@@ -3743,44 +3748,44 @@ const _sfc_main$d = {
                   current.value.form ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                     createTextVNode(", " + toDisplayString(formText(current.value.form)), 1)
                   ], 64)) : createCommentVNode("", true)
-                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_36$1, "Любая кровь")) : createCommentVNode("", true)
+                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_37$1, "Любая кровь")) : createCommentVNode("", true)
               ])
             ]),
-            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_37$1, [
+            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_38$1, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(plain2.value, (l, k) => {
                 return openBlock(), createElementBlock("p", {
                   key: k,
                   innerHTML: l
-                }, null, 8, _hoisted_38$1);
+                }, null, 8, _hoisted_39$1);
               }), 128))
             ])) : createCommentVNode("", true),
-            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_39$1, [
-              createBaseVNode("div", _hoisted_40$1, [
+            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_40$1, [
+              createBaseVNode("div", _hoisted_41$1, [
                 _cache[15] || (_cache[15] = createBaseVNode("span", { class: "statbar-label" }, "Урон", -1)),
-                createBaseVNode("span", _hoisted_41$1, [
+                createBaseVNode("span", _hoisted_42$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.damage / MAX.damage * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_42$1, toDisplayString(current.value.damage), 1)
+                createBaseVNode("b", _hoisted_43$1, toDisplayString(current.value.damage), 1)
               ]),
-              createBaseVNode("div", _hoisted_43$1, [
+              createBaseVNode("div", _hoisted_44$1, [
                 _cache[16] || (_cache[16] = createBaseVNode("span", { class: "statbar-label" }, "Скорость", -1)),
-                createBaseVNode("span", _hoisted_44$1, [
+                createBaseVNode("span", _hoisted_45$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.speed / MAX.speed * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_45$1, toDisplayString(current.value.speed), 1)
+                createBaseVNode("b", _hoisted_46$1, toDisplayString(current.value.speed), 1)
               ])
             ])) : createCommentVNode("", true),
             current.value.abilities.length ? (openBlock(), createBlock(_sfc_main$u, {
               key: 2,
               abilities: current.value.abilities
-            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_46$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
-            createBaseVNode("div", _hoisted_47$1, [
+            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_47$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
+            createBaseVNode("div", _hoisted_48$1, [
               createBaseVNode("h4", null, [
                 _cache[17] || (_cache[17] = createTextVNode("Как получить ", -1)),
                 createBaseVNode("span", {
@@ -3789,7 +3794,7 @@ const _sfc_main$d = {
               ]),
               createBaseVNode("p", {
                 innerHTML: current.value.obtain || "Источник описан в разделах ниже."
-              }, null, 8, _hoisted_48$1)
+              }, null, 8, _hoisted_49$1)
             ]),
             createBaseVNode("button", {
               type: "button",
