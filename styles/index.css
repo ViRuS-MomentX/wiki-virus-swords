@@ -1,4 +1,9 @@
 
+.spin-icon { width: 100%; height: 100%; display: block;
+}
+.islot-cell .spin-icon { position: relative; z-index: 1;
+}
+
 .forms-table td[data-v-3d4fc89b] { font-size: .88em; line-height: 1.35; vertical-align: top; min-width: 9em;
 }
 .forms-table td.none[data-v-3d4fc89b] { opacity: .45; text-align: center;

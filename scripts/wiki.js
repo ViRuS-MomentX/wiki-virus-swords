@@ -1,8 +1,8 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./soft3d.js","./data.js","./model3d.js","./three.js"])))=>i.map(i=>d[i]);
 import { d as data } from "./data.js";
 import { r as reactive, c as computed, w as watch, o as onMounted, a as onBeforeUnmount, b as openBlock, d as createElementBlock, e as createBaseVNode, u as unref, f as withDirectives, v as vModelText, F as Fragment, g as renderList, h as createCommentVNode, i as createTextVNode, t as toDisplayString, n as normalizeClass, j as ref, k as withModifiers, l as renderSlot, m as normalizeStyle, p as createVNode, q as withCtx, s as vShow, x as createBlock, y as resolveDynamicComponent, z as nextTick, T as Transition, A as createStaticVNode, B as vModelSelect, C as createApp } from "./vue.js";
-const reduced = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-if (reduced && data.stills) {
+const reduced$1 = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduced$1 && data.stills) {
   const still = new Map(Object.values(data.stills));
   const walk = (node) => {
     if (Array.isArray(node)) node.forEach((v, i) => {
@@ -110,13 +110,13 @@ addEventListener("popstate", () => {
 });
 const compare = reactive({ id: null });
 const pageUrl = () => location.href.split(/[?#]/)[0];
-const _hoisted_1$w = { class: "topbar" };
+const _hoisted_1$x = { class: "topbar" };
 const _hoisted_2$s = { class: "topbar-in" };
 const _hoisted_3$q = {
   class: "brand",
   href: "#top"
 };
-const _hoisted_4$o = ["src"];
+const _hoisted_4$n = ["src"];
 const _hoisted_5$n = ["aria-expanded", "aria-activedescendant"];
 const _hoisted_6$n = ["title"];
 const _hoisted_7$n = {
@@ -134,7 +134,7 @@ const _hoisted_9$j = ["id", "aria-selected"];
 const _hoisted_10$h = ["href", "onMouseenter"];
 const _hoisted_11$f = ["src"];
 const _hoisted_12$e = ["title"];
-const _hoisted_13$c = { class: "found-kind" };
+const _hoisted_13$b = { class: "found-kind" };
 const _hoisted_14$a = {
   class: "search-hint",
   "aria-live": "polite"
@@ -154,7 +154,7 @@ const _hoisted_19$7 = {
   class: "count"
 };
 const SHOWN = 8;
-const _sfc_main$A = {
+const _sfc_main$B = {
   __name: "SideNav",
   setup(__props) {
     const sections = [
@@ -280,14 +280,14 @@ const _sfc_main$A = {
     });
     watch(current, () => setTimeout(edges2, 400));
     return (_ctx, _cache) => {
-      return openBlock(), createElementBlock("header", _hoisted_1$w, [
+      return openBlock(), createElementBlock("header", _hoisted_1$x, [
         createBaseVNode("div", _hoisted_2$s, [
           createBaseVNode("a", _hoisted_3$q, [
             createBaseVNode("img", {
               class: "brand-mark",
               src: unref(data).icons.forge_heart,
               alt: ""
-            }, null, 8, _hoisted_4$o),
+            }, null, 8, _hoisted_4$n),
             _cache[5] || (_cache[5] = createBaseVNode("span", { class: "brand-name" }, "Кодекс", -1))
           ]),
           createBaseVNode("div", {
@@ -368,7 +368,7 @@ const _sfc_main$A = {
                         class: "found-name",
                         title: i.name
                       }, toDisplayString(i.name), 9, _hoisted_12$e),
-                      createBaseVNode("span", _hoisted_13$c, toDisplayString(i.kind === "weapon" ? "клинок" : "материал"), 1)
+                      createBaseVNode("span", _hoisted_13$b, toDisplayString(i.kind === "weapon" ? "клинок" : "материал"), 1)
                     ], 42, _hoisted_10$h)
                   ], 8, _hoisted_9$j);
                 }), 128))
@@ -487,7 +487,7 @@ function rarityStyle(key) {
     animation: `shimmer ${(r.period / 20).toFixed(2)}s linear infinite`
   };
 }
-const _sfc_main$z = {
+const _sfc_main$A = {
   __name: "Paint",
   props: { rarity: { type: String, required: true } },
   setup(__props) {
@@ -501,10 +501,10 @@ const _sfc_main$z = {
     };
   }
 };
-const _hoisted_1$v = { class: "tip" };
+const _hoisted_1$w = { class: "tip" };
 const _hoisted_2$r = ["innerHTML"];
 const _hoisted_3$p = { class: "tlore" };
-const _hoisted_4$n = {
+const _hoisted_4$m = {
   key: 0,
   class: "gap"
 };
@@ -515,14 +515,14 @@ const _hoisted_6$m = {
 };
 const _hoisted_7$m = { key: 0 };
 const _hoisted_8$k = { class: "trar" };
-const _sfc_main$y = {
+const _sfc_main$z = {
   __name: "ItemTooltip",
   props: { item: { type: Object, required: true } },
   setup(__props) {
     const props = __props;
     const stats = computed(() => props.item.stats.split(/(\d+(?:\.\d+)?)/));
     return (_ctx, _cache) => {
-      return openBlock(), createElementBlock("div", _hoisted_1$v, [
+      return openBlock(), createElementBlock("div", _hoisted_1$w, [
         createBaseVNode("div", {
           class: "tname paint",
           style: normalizeStyle(unref(rarityStyle)(__props.item.rarity)),
@@ -531,7 +531,7 @@ const _sfc_main$y = {
         createBaseVNode("div", _hoisted_3$p, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(__props.item.lore, (line, i) => {
             return openBlock(), createElementBlock(Fragment, { key: i }, [
-              line === "" ? (openBlock(), createElementBlock("div", _hoisted_4$n)) : (openBlock(), createElementBlock("div", {
+              line === "" ? (openBlock(), createElementBlock("div", _hoisted_4$m)) : (openBlock(), createElementBlock("div", {
                 key: 1,
                 innerHTML: line
               }, null, 8, _hoisted_5$m))
@@ -549,7 +549,7 @@ const _sfc_main$y = {
         ])) : createCommentVNode("", true),
         createBaseVNode("div", _hoisted_8$k, [
           _cache[0] || (_cache[0] = createTextVNode("Редкость: ", -1)),
-          createVNode(_sfc_main$z, {
+          createVNode(_sfc_main$A, {
             rarity: __props.item.rarity
           }, {
             default: withCtx(() => [
@@ -569,7 +569,7 @@ const scriptRel = /* @__PURE__ */ (function detectScriptRel() {
 const assetsURL = function(dep, importerUrl) {
   return new URL(dep, importerUrl).href;
 };
-const seen = {};
+const seen$1 = {};
 const __vitePreload = function preload(baseModule, deps, importerUrl) {
   let promise = Promise.resolve();
   if (deps && deps.length > 0) {
@@ -591,8 +591,8 @@ const __vitePreload = function preload(baseModule, deps, importerUrl) {
     promise = allSettled2(
       deps.map((dep) => {
         dep = assetsURL(dep, importerUrl);
-        if (dep in seen) return;
-        seen[dep] = true;
+        if (dep in seen$1) return;
+        seen$1[dep] = true;
         const isCss = dep.endsWith(".css");
         const cssSelector = isCss ? '[rel="stylesheet"]' : "";
         const isBaseRelative = !!importerUrl;
@@ -662,14 +662,14 @@ const RUNES = [
   [".###.", "#....", "#....", ".###.", "....#", "....#", ".###."]
 ];
 const cells = (rune) => rune.flatMap((row, y) => [...row].map((c, x) => c === "#" ? [x, y] : null).filter(Boolean));
-const _hoisted_1$u = ["aria-label"];
+const _hoisted_1$v = ["aria-label"];
 const _hoisted_2$q = {
   class: "mstage-circle",
   viewBox: "-130 -130 260 260",
   "aria-hidden": "true"
 };
 const _hoisted_3$o = ["y2", "transform"];
-const _hoisted_4$m = ["transform"];
+const _hoisted_4$l = ["transform"];
 const _hoisted_5$l = ["x", "y"];
 const _hoisted_6$l = ["src"];
 const _hoisted_7$l = {
@@ -677,8 +677,8 @@ const _hoisted_7$l = {
   class: "mstage-hint",
   "aria-hidden": "true"
 };
-const SPIN = 20;
-const _sfc_main$x = {
+const SPIN$1 = 20;
+const _sfc_main$y = {
   __name: "ModelStage",
   props: {
     item: { type: Object, required: true },
@@ -704,12 +704,12 @@ const _sfc_main$x = {
     const canvas = ref(null);
     const flat = ref(true);
     const reduced2 = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let lib = null, renderer, scene, camera, holder, model, raf = 0, seen2, sizer;
+    let lib2 = null, renderer2, scene2, camera2, holder2, model2, raf2 = 0, seen2, sizer;
     let soft = null, softCtx = null, quads = null, softGrow = 1, asked = 0;
     const softCanvas = ref(null);
     const mode = ref("flat");
-    let yaw = -0.42, swing = 0, dragging = false, lastX = 0, start = 0, last = 0, turned = 0, onScreen = false;
-    function canGL() {
+    let yaw2 = -0.42, swing = 0, dragging = false, lastX = 0, start2 = 0, last2 = 0, turned = 0, onScreen = false;
+    function canGL2() {
       try {
         const c = document.createElement("canvas");
         return !!(c.getContext("webgl2") || c.getContext("webgl"));
@@ -722,56 +722,56 @@ const _sfc_main$x = {
         placeSoft();
         return;
       }
-      if (!lib) return;
-      const { build, dispose } = lib;
-      if (model) {
-        holder.remove(model);
-        dispose(model);
+      if (!lib2) return;
+      const { build, dispose } = lib2;
+      if (model2) {
+        holder2.remove(model2);
+        dispose(model2);
       }
-      model = build(props.item.id);
-      flat.value = !model;
-      if (model) {
-        holder.add(model);
-        model.scale.setScalar(0.6);
-        model.userData.grow = 0;
+      model2 = build(props.item.id);
+      flat.value = !model2;
+      if (model2) {
+        holder2.add(model2);
+        model2.scale.setScalar(0.6);
+        model2.userData.grow = 0;
       }
     }
-    function frame(now) {
+    function frame2(now) {
       var _a;
-      raf = requestAnimationFrame(frame);
-      if (!start) start = last = now;
-      const t = (now - start) / 1e3;
-      const dt = Math.min(0.1, (now - last) / 1e3);
-      last = now;
+      raf2 = requestAnimationFrame(frame2);
+      if (!start2) start2 = last2 = now;
+      const t = (now - start2) / 1e3;
+      const dt = Math.min(0.1, (now - last2) / 1e3);
+      last2 = now;
       if (!reduced2) {
-        turned = (turned + dt * 360 / SPIN) % 360;
+        turned = (turned + dt * 360 / SPIN$1) % 360;
         (_a = spin.value) == null ? void 0 : _a.setAttribute("transform", `rotate(${turned.toFixed(2)})`);
       }
-      if (!reduced2) yaw -= dt * 2 * Math.PI / SPIN;
+      if (!reduced2) yaw2 -= dt * 2 * Math.PI / SPIN$1;
       if (!dragging) {
         swing *= 0.93;
-        yaw += swing;
+        yaw2 += swing;
       }
       if (mode.value === "soft" && quads) {
         if (softGrow < 1) softGrow = Math.min(1, softGrow + 0.08);
         const c = softCanvas.value;
         softCtx.setTransform(1, 0, 0, 1, 0, 0);
         draw(c.width, c.height, t);
-      } else if (lib && model) {
-        holder.rotation.y = yaw;
-        holder.position.y = reduced2 ? 0 : Math.sin(t * 2) * 0.06;
-        if (model.userData.grow < 1) {
-          model.userData.grow = Math.min(1, model.userData.grow + 0.08);
-          const g = model.userData.grow;
-          model.scale.setScalar(0.6 + 0.4 * (1 - (1 - g) ** 3));
+      } else if (lib2 && model2) {
+        holder2.rotation.y = yaw2;
+        holder2.position.y = reduced2 ? 0 : Math.sin(t * 2) * 0.06;
+        if (model2.userData.grow < 1) {
+          model2.userData.grow = Math.min(1, model2.userData.grow + 0.08);
+          const g = model2.userData.grow;
+          model2.scale.setScalar(0.6 + 0.4 * (1 - (1 - g) ** 3));
         }
-        lib.animate(Math.floor(t * 20));
-        renderer.render(scene, camera);
+        lib2.animate(Math.floor(t * 20));
+        renderer2.render(scene2, camera2);
       }
     }
     function draw(w, h, t) {
       const g = 1 - (1 - softGrow) ** 3;
-      soft.draw(softCtx, w, h, quads, yaw, reduced2 ? 0 : Math.sin(t * 2) * 0.06, 0.6 + 0.4 * g);
+      soft.draw(softCtx, w, h, quads, yaw2, reduced2 ? 0 : Math.sin(t * 2) * 0.06, 0.6 + 0.4 * g);
     }
     async function placeSoft() {
       const id = props.item.id, ask = ++asked;
@@ -789,8 +789,8 @@ const _sfc_main$x = {
       await placeSoft();
     }
     function run() {
-      cancelAnimationFrame(raf);
-      if (onScreen && !document.hidden) raf = requestAnimationFrame(frame);
+      cancelAnimationFrame(raf2);
+      if (onScreen && !document.hidden) raf2 = requestAnimationFrame(frame2);
     }
     function down(e) {
       var _a, _b;
@@ -803,7 +803,7 @@ const _sfc_main$x = {
       const dx = e.clientX - lastX;
       lastX = e.clientX;
       swing = dx * 0.011;
-      yaw += swing;
+      yaw2 += swing;
     }
     function up() {
       dragging = false;
@@ -821,25 +821,25 @@ const _sfc_main$x = {
       }
     }
     async function setup() {
-      lib = await __vitePreload(() => import("./model3d.js"), true ? __vite__mapDeps([2,3,1]) : void 0, import.meta.url);
-      const { THREE } = lib;
-      renderer = new THREE.WebGLRenderer({ canvas: canvas.value, alpha: true, antialias: true });
-      renderer.outputColorSpace = THREE.SRGBColorSpace;
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-      scene = new THREE.Scene();
-      camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
-      camera.position.set(0, 0.35, 7.2);
-      camera.lookAt(0, 0.1, 0);
-      scene.add(new THREE.AmbientLight(16777215, 1.9));
+      lib2 = await __vitePreload(() => import("./model3d.js"), true ? __vite__mapDeps([2,3,1]) : void 0, import.meta.url);
+      const { THREE } = lib2;
+      renderer2 = new THREE.WebGLRenderer({ canvas: canvas.value, alpha: true, antialias: true });
+      renderer2.outputColorSpace = THREE.SRGBColorSpace;
+      renderer2.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      scene2 = new THREE.Scene();
+      camera2 = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+      camera2.position.set(0, 0.35, 7.2);
+      camera2.lookAt(0, 0.1, 0);
+      scene2.add(new THREE.AmbientLight(16777215, 1.9));
       const sun = new THREE.DirectionalLight(16777215, 1.5);
       sun.position.set(2, 3, 4);
-      scene.add(sun);
+      scene2.add(sun);
       const back = new THREE.DirectionalLight(16777215, 0.9);
       back.position.set(-2, 1, -4);
-      scene.add(back);
-      holder = new THREE.Group();
-      holder.position.y = 0;
-      scene.add(holder);
+      scene2.add(back);
+      holder2 = new THREE.Group();
+      holder2.position.y = 0;
+      scene2.add(holder2);
       mode.value = "gl";
       resize();
       place();
@@ -851,15 +851,15 @@ const _sfc_main$x = {
         c.height = Math.round(c.clientHeight * dpr);
         return;
       }
-      if (!renderer || !host.value) return;
+      if (!renderer2 || !host.value) return;
       const w = canvas.value.clientWidth, h = canvas.value.clientHeight;
       if (!w || !h) return;
-      renderer.setSize(w, h, false);
-      camera.aspect = w / h;
-      camera.updateProjectionMatrix();
+      renderer2.setSize(w, h, false);
+      camera2.aspect = w / h;
+      camera2.updateProjectionMatrix();
     }
     watch(() => props.item.id, () => {
-      if (lib || soft) place();
+      if (lib2 || soft) place();
     });
     onMounted(async () => {
       seen2 = new IntersectionObserver(([e]) => {
@@ -870,14 +870,14 @@ const _sfc_main$x = {
       document.addEventListener("visibilitychange", run);
       if (data.models) {
         let gl = false;
-        if (canGL()) {
+        if (canGL2()) {
           try {
             await setup();
             gl = true;
           } catch (e) {
-            renderer == null ? void 0 : renderer.dispose();
-            renderer = null;
-            lib = null;
+            renderer2 == null ? void 0 : renderer2.dispose();
+            renderer2 = null;
+            lib2 = null;
           }
         }
         if (!gl) await setupSoft();
@@ -887,12 +887,12 @@ const _sfc_main$x = {
       run();
     });
     onBeforeUnmount(() => {
-      cancelAnimationFrame(raf);
+      cancelAnimationFrame(raf2);
       seen2 == null ? void 0 : seen2.disconnect();
       sizer == null ? void 0 : sizer.disconnect();
       document.removeEventListener("visibilitychange", run);
-      if (lib && model) lib.dispose(model);
-      renderer == null ? void 0 : renderer.dispose();
+      if (lib2 && model2) lib2.dispose(model2);
+      renderer2 == null ? void 0 : renderer2.dispose();
     });
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", {
@@ -961,7 +961,7 @@ const _sfc_main$x = {
                     height: "3"
                   }, null, 8, _hoisted_5$l);
                 }), 128))
-              ], 8, _hoisted_4$m);
+              ], 8, _hoisted_4$l);
             }), 128)),
             _cache[4] || (_cache[4] = createBaseVNode("path", {
               class: "mc-star",
@@ -1003,14 +1003,169 @@ const _sfc_main$x = {
           ], -1),
           createTextVNode("Тяните, чтобы повернуть", -1)
         ])])) : createCommentVNode("", true)
-      ], 46, _hoisted_1$u);
+      ], 46, _hoisted_1$v);
+    };
+  }
+};
+const SPIN = 20;
+const FPS = 30;
+const RES = 160;
+const tiles = /* @__PURE__ */ new Map();
+let lib = null, loading = null, failed = false;
+let renderer, scene, camera, holder, raf = 0, last = 0, yaw = -0.42, start = 0;
+const models = /* @__PURE__ */ new Map();
+let seen = null;
+const reduced = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+function canGL() {
+  try {
+    const c = document.createElement("canvas");
+    return !!(c.getContext("webgl2") || c.getContext("webgl"));
+  } catch (e) {
+    return false;
+  }
+}
+const usable = () => !!data.models && !failed && !reduced && typeof document !== "undefined" && canGL();
+async function load() {
+  if (lib || loading) return loading;
+  loading = (async () => {
+    try {
+      lib = await __vitePreload(() => import("./model3d.js"), true ? __vite__mapDeps([2,3,1]) : void 0, import.meta.url);
+      const { THREE } = lib;
+      const c = document.createElement("canvas");
+      renderer = new THREE.WebGLRenderer({ canvas: c, alpha: true, antialias: true });
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.setPixelRatio(1);
+      renderer.setSize(RES, RES, false);
+      scene = new THREE.Scene();
+      camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+      camera.position.set(0, 0.25, 5.6);
+      camera.lookAt(0, 0, 0);
+      scene.add(new THREE.AmbientLight(16777215, 1.9));
+      const sun = new THREE.DirectionalLight(16777215, 1.5);
+      sun.position.set(2, 3, 4);
+      scene.add(sun);
+      const back = new THREE.DirectionalLight(16777215, 0.9);
+      back.position.set(-2, 1, -4);
+      scene.add(back);
+      holder = new THREE.Group();
+      scene.add(holder);
+    } catch (e) {
+      failed = true;
+      lib = null;
+      renderer == null ? void 0 : renderer.dispose();
+    }
+  })();
+  return loading;
+}
+function model(id) {
+  if (!models.has(id)) models.set(id, lib.build(id));
+  return models.get(id);
+}
+function frame(now) {
+  raf = 0;
+  if (document.hidden) return;
+  const on = [...tiles].filter(([, t]) => t.on);
+  if (!on.length) return;
+  raf = requestAnimationFrame(frame);
+  if (!start) start = last = now;
+  if (now - last < 1e3 / FPS - 2) return;
+  const dt = Math.min(0.1, (now - last) / 1e3);
+  last = now;
+  yaw -= dt * 2 * Math.PI / SPIN;
+  lib.animate(Math.floor((now - start) / 50));
+  holder.rotation.y = yaw;
+  const src = renderer.domElement;
+  for (const [canvas, t] of on) {
+    const m = model(t.id);
+    if (!m) continue;
+    holder.add(m);
+    renderer.render(scene, camera);
+    holder.remove(m);
+    const w = canvas.width, h = canvas.height;
+    t.ctx.clearRect(0, 0, w, h);
+    t.ctx.drawImage(src, 0, 0, RES, RES, 0, 0, w, h);
+  }
+}
+function kick() {
+  if (!raf && lib && !document.hidden) raf = requestAnimationFrame(frame);
+}
+function size(canvas) {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = Math.max(1, Math.round(canvas.clientWidth * dpr)), h = Math.max(1, Math.round(canvas.clientHeight * dpr));
+  if (canvas.width !== w || canvas.height !== h) {
+    canvas.width = w;
+    canvas.height = h;
+  }
+}
+async function attach(canvas, id, onFail) {
+  if (!seen) {
+    seen = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        const t = tiles.get(e.target);
+        if (t) {
+          t.on = e.isIntersecting;
+          if (t.on) size(e.target);
+        }
+      }
+      kick();
+    }, { rootMargin: "80px" });
+    document.addEventListener("visibilitychange", kick);
+  }
+  await load();
+  if (!lib || !lib.hasModel(id)) {
+    onFail == null ? void 0 : onFail();
+    return;
+  }
+  tiles.set(canvas, { id, ctx: canvas.getContext("2d"), on: false });
+  seen.observe(canvas);
+}
+function detach(canvas) {
+  tiles.delete(canvas);
+  seen == null ? void 0 : seen.unobserve(canvas);
+}
+const _hoisted_1$u = ["src"];
+const _sfc_main$x = {
+  __name: "SpinIcon",
+  props: { item: { type: Object, required: true } },
+  setup(__props) {
+    const props = __props;
+    const turns = (i) => i.kind === "weapon" && i.model3d;
+    const live = ref(turns(props.item) && usable());
+    const canvas = ref(null);
+    const hook = () => {
+      if (live.value && canvas.value) attach(canvas.value, props.item.id, () => {
+        live.value = false;
+      });
+    };
+    onMounted(hook);
+    watch(() => props.item.id, () => {
+      if (canvas.value) detach(canvas.value);
+      live.value = turns(props.item) && usable();
+      requestAnimationFrame(hook);
+    });
+    onBeforeUnmount(() => {
+      if (canvas.value) detach(canvas.value);
+    });
+    return (_ctx, _cache) => {
+      return live.value ? (openBlock(), createElementBlock("canvas", {
+        key: 0,
+        ref_key: "canvas",
+        ref: canvas,
+        class: "spin-icon",
+        "aria-hidden": "true"
+      }, null, 512)) : (openBlock(), createElementBlock("img", {
+        key: 1,
+        src: __props.item.icon,
+        alt: "",
+        loading: "lazy"
+      }, null, 8, _hoisted_1$u));
     };
   }
 };
 const _hoisted_1$t = { class: "hero-text" };
 const _hoisted_2$p = { class: "facts" };
 const _hoisted_3$n = { href: "#catalog" };
-const _hoisted_4$l = { href: "#catalog" };
+const _hoisted_4$k = { href: "#catalog" };
 const _hoisted_5$k = { href: "#blood" };
 const _hoisted_6$k = { href: "#trophies" };
 const _hoisted_7$k = { class: "stage" };
@@ -1021,8 +1176,7 @@ const _hoisted_9$i = {
 };
 const _hoisted_10$g = { class: "hotbar-wrap" };
 const _hoisted_11$e = ["aria-label", "aria-pressed", "onClick"];
-const _hoisted_12$d = ["src"];
-const _hoisted_13$b = {
+const _hoisted_12$d = {
   class: "hkey",
   "aria-hidden": "true"
 };
@@ -1057,7 +1211,7 @@ const _sfc_main$w = {
       else selected.value = i;
     };
     const sparks = ref(null);
-    let raf = 0, ctx, motes = [], colours = ["#8a5cff", "#6fe4dc"];
+    let raf2 = 0, ctx, motes = [], colours = ["#8a5cff", "#6fe4dc"];
     function spawn(burst) {
       const a = Math.random() * Math.PI * 2;
       const r = burst ? 40 + Math.random() * 30 : 120 + Math.random() * 40;
@@ -1072,8 +1226,8 @@ const _sfc_main$w = {
         burst
       };
     }
-    function frame() {
-      raf = requestAnimationFrame(frame);
+    function frame2() {
+      raf2 = requestAnimationFrame(frame2);
       ctx.clearRect(0, 0, SIZE, SIZE);
       const c = SIZE / 2;
       for (let i = 0; i < motes.length; i++) {
@@ -1124,14 +1278,14 @@ const _sfc_main$w = {
         return m;
       });
       seen2 = new IntersectionObserver(([e]) => {
-        cancelAnimationFrame(raf);
-        if (e.isIntersecting && !document.hidden) raf = requestAnimationFrame(frame);
+        cancelAnimationFrame(raf2);
+        if (e.isIntersecting && !document.hidden) raf2 = requestAnimationFrame(frame2);
       });
       seen2.observe(hero.value);
     });
     onBeforeUnmount(() => {
       document.removeEventListener("keydown", onKey);
-      cancelAnimationFrame(raf);
+      cancelAnimationFrame(raf2);
       seen2 == null ? void 0 : seen2.disconnect();
     });
     return (_ctx, _cache) => {
@@ -1158,7 +1312,7 @@ const _sfc_main$w = {
               ])
             ]),
             createBaseVNode("li", null, [
-              createBaseVNode("a", _hoisted_4$l, [
+              createBaseVNode("a", _hoisted_4$k, [
                 createBaseVNode("b", null, toDisplayString(unref(data).counts.materials), 1),
                 createTextVNode(toDisplayString(unref(data).words.materials), 1)
               ])
@@ -1185,7 +1339,7 @@ const _sfc_main$w = {
         ]),
         createBaseVNode("div", _hoisted_7$k, [
           createBaseVNode("div", _hoisted_8$j, [
-            createVNode(_sfc_main$x, {
+            createVNode(_sfc_main$y, {
               item: held.value,
               size: "hero"
             }, null, 8, ["item"]),
@@ -1197,7 +1351,7 @@ const _sfc_main$w = {
             }, null, 512)
           ]),
           createBaseVNode("div", _hoisted_9$i, [
-            createVNode(_sfc_main$y, { item: held.value }, null, 8, ["item"]),
+            createVNode(_sfc_main$z, { item: held.value }, null, 8, ["item"]),
             createBaseVNode("button", {
               type: "button",
               class: "text-btn",
@@ -1221,11 +1375,8 @@ const _sfc_main$w = {
                 "aria-pressed": String(i === selected.value),
                 onClick: ($event) => pick(i)
               }, [
-                createBaseVNode("img", {
-                  src: slot.icon,
-                  alt: ""
-                }, null, 8, _hoisted_12$d),
-                createBaseVNode("span", _hoisted_13$b, toDisplayString(i + 1), 1)
+                createVNode(_sfc_main$x, { item: slot }, null, 8, ["item"]),
+                createBaseVNode("span", _hoisted_12$d, toDisplayString(i + 1), 1)
               ], 10, _hoisted_11$e);
             }), 128))
           ], 32),
@@ -1241,7 +1392,7 @@ const _sfc_main$w = {
 const _hoisted_1$s = ["aria-label"];
 const _hoisted_2$o = { class: "craft-table" };
 const _hoisted_3$m = { class: "craft-grid" };
-const _hoisted_4$k = ["href", "title"];
+const _hoisted_4$j = ["href", "title"];
 const _hoisted_5$j = ["src", "alt"];
 const _hoisted_6$j = ["title"];
 const _hoisted_7$j = ["src", "alt"];
@@ -1294,7 +1445,7 @@ const _sfc_main$v = {
                     src: c.icon,
                     alt: c.name
                   }, null, 8, _hoisted_5$j)
-                ], 10, _hoisted_4$k)) : c ? (openBlock(), createElementBlock("span", {
+                ], 10, _hoisted_4$j)) : c ? (openBlock(), createElementBlock("span", {
                   key: 1,
                   class: "cslot",
                   title: c.name
@@ -1342,7 +1493,7 @@ const _hoisted_3$l = {
   key: 0,
   class: "chip"
 };
-const _hoisted_4$j = {
+const _hoisted_4$i = {
   viewBox: "0 0 16 16",
   "aria-hidden": "true"
 };
@@ -1387,7 +1538,7 @@ const _sfc_main$u = {
               createBaseVNode("h4", null, toDisplayString(a.name), 1),
               createBaseVNode("div", _hoisted_2$n, [
                 a.trigger ? (openBlock(), createElementBlock("span", _hoisted_3$l, [
-                  (openBlock(), createElementBlock("svg", _hoisted_4$j, [
+                  (openBlock(), createElementBlock("svg", _hoisted_4$i, [
                     mouse(a.kind) ? (openBlock(), createElementBlock("rect", _hoisted_5$i)) : createCommentVNode("", true),
                     createBaseVNode("path", {
                       d: ICONS[a.kind],
@@ -1436,8 +1587,7 @@ const _sfc_main$u = {
 };
 const _hoisted_1$q = ["id", "href", "title", "aria-label"];
 const _hoisted_2$m = { class: "islot-cell" };
-const _hoisted_3$k = ["src"];
-const _hoisted_4$i = {
+const _hoisted_3$k = {
   key: 0,
   class: "islot-name"
 };
@@ -1470,13 +1620,9 @@ const _sfc_main$t = {
         "aria-label": __props.item.name
       }, [
         createBaseVNode("span", _hoisted_2$m, [
-          createBaseVNode("img", {
-            src: __props.item.icon,
-            alt: "",
-            loading: "lazy"
-          }, null, 8, _hoisted_3$k)
+          createVNode(_sfc_main$x, { item: __props.item }, null, 8, ["item"])
         ]),
-        __props.named ? (openBlock(), createElementBlock("span", _hoisted_4$i, toDisplayString(__props.item.name), 1)) : createCommentVNode("", true)
+        __props.named ? (openBlock(), createElementBlock("span", _hoisted_3$k, toDisplayString(__props.item.name), 1)) : createCommentVNode("", true)
       ], 14, _hoisted_1$q);
     };
   }
@@ -1745,11 +1891,11 @@ const _sfc_main$q = {
         style: normalizeStyle(glow.value)
       }, [
         createBaseVNode("div", _hoisted_1$o, [
-          createVNode(_sfc_main$x, {
+          createVNode(_sfc_main$y, {
             item: __props.item,
             size: "card"
           }, null, 8, ["item"]),
-          createVNode(_sfc_main$y, { item: __props.item }, null, 8, ["item"])
+          createVNode(_sfc_main$z, { item: __props.item }, null, 8, ["item"])
         ]),
         rival.value ? (openBlock(), createElementBlock("div", _hoisted_2$k, [
           createBaseVNode("span", _hoisted_3$i, [
@@ -2001,11 +2147,11 @@ const _sfc_main$p = {
       if (e.key === "Tab" && panel.value) {
         const stops = [...panel.value.querySelectorAll("a[href], button:not([disabled])")];
         if (!stops.length) return;
-        const first = stops[0], last = stops[stops.length - 1];
+        const first = stops[0], last2 = stops[stops.length - 1];
         if (e.shiftKey && (document.activeElement === first || document.activeElement === panel.value)) {
           e.preventDefault();
-          last.focus();
-        } else if (!e.shiftKey && document.activeElement === last) {
+          last2.focus();
+        } else if (!e.shiftKey && document.activeElement === last2) {
           e.preventDefault();
           first.focus();
         }
@@ -2137,7 +2283,7 @@ const _sfc_main$o = {
       admin: "admin"
     };
     const canvas = ref(null);
-    let observer, raf = 0, ctx, motes = [], colours = ["#8a5cff", "#6fe4dc"], running = false;
+    let observer, raf2 = 0, ctx, motes = [], colours = ["#8a5cff", "#6fe4dc"], running = false;
     const RUNE_CELLS = RUNES.map(cells);
     const seen2 = /* @__PURE__ */ new Map();
     function pickWorld() {
@@ -2193,8 +2339,8 @@ const _sfc_main$o = {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       measure();
     }
-    function frame() {
-      raf = requestAnimationFrame(frame);
+    function frame2() {
+      raf2 = requestAnimationFrame(frame2);
       const w = innerWidth, h = innerHeight;
       ctx.clearRect(0, 0, w, h);
       for (let i = 0; i < motes.length; i++) {
@@ -2221,16 +2367,16 @@ const _sfc_main$o = {
       }
       ctx.globalAlpha = 1;
     }
-    function start() {
+    function start2() {
       if (running || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       running = true;
-      raf = requestAnimationFrame(frame);
+      raf2 = requestAnimationFrame(frame2);
     }
     function stop() {
       running = false;
-      cancelAnimationFrame(raf);
+      cancelAnimationFrame(raf2);
     }
-    const onVisibility = () => document.hidden ? stop() : start();
+    const onVisibility = () => document.hidden ? stop() : start2();
     onMounted(() => {
       observer = new IntersectionObserver((entries) => {
         entries.forEach((e) => seen2.set(e.target.id, e.isIntersecting));
@@ -2248,7 +2394,7 @@ const _sfc_main$o = {
       motes = Array.from({ length: count }, () => spawn(innerWidth, innerHeight, true));
       addEventListener("resize", resize);
       document.addEventListener("visibilitychange", onVisibility);
-      start();
+      start2();
     });
     onBeforeUnmount(() => {
       observer == null ? void 0 : observer.disconnect();
@@ -2370,7 +2516,7 @@ const _sfc_main$m = {
         "aria-hidden": "true",
         style: normalizeStyle({ left: `${tip.x}px`, top: `${tip.y}px`, transform: `translate(${tip.flipX ? "calc(-100% - 14px)" : "16px"}, ${tip.flipY ? "calc(-100% - 10px)" : "18px"})` })
       }, [
-        createVNode(_sfc_main$y, { item: current.value }, null, 8, ["item"])
+        createVNode(_sfc_main$z, { item: current.value }, null, 8, ["item"])
       ], 4)) : createCommentVNode("", true);
     };
   }
@@ -2825,7 +2971,7 @@ const _sfc_main$f = {
                   }, null, 8, _hoisted_5$c)
                 ], 8, _hoisted_4$c)) : createCommentVNode("", true),
                 createBaseVNode("span", _hoisted_6$c, [
-                  createVNode(_sfc_main$z, {
+                  createVNode(_sfc_main$A, {
                     rarity: r.const
                   }, {
                     default: withCtx(() => [
@@ -2887,28 +3033,27 @@ const _hoisted_16$7 = { "aria-hidden": "true" };
 const _hoisted_17$7 = { scope: "row" };
 const _hoisted_18$6 = ["href"];
 const _hoisted_19$5 = { class: "islot-cell sm" };
-const _hoisted_20$5 = ["src"];
+const _hoisted_20$5 = { class: "num" };
 const _hoisted_21$5 = { class: "num" };
-const _hoisted_22$4 = { class: "num" };
-const _hoisted_23$4 = { class: "rname sm" };
-const _hoisted_24$4 = {
+const _hoisted_22$4 = { class: "rname sm" };
+const _hoisted_23$4 = {
   key: 1,
   class: "lines"
 };
-const _hoisted_25$4 = ["data-key"];
-const _hoisted_26$4 = { class: "line-title" };
-const _hoisted_27$4 = { class: "line-row" };
-const _hoisted_28$4 = {
+const _hoisted_24$4 = ["data-key"];
+const _hoisted_25$4 = { class: "line-title" };
+const _hoisted_26$4 = { class: "line-row" };
+const _hoisted_27$4 = {
   key: 0,
   class: "energy",
   "aria-hidden": "true"
 };
-const _hoisted_29$3 = {
+const _hoisted_28$4 = {
   key: 1,
   class: "arrow",
   "aria-hidden": "true"
 };
-const _hoisted_30$2 = {
+const _hoisted_29$3 = {
   key: 2,
   class: "empty"
 };
@@ -3065,19 +3210,16 @@ const _sfc_main$e = {
                       href: `#w-${w.id}`
                     }, [
                       createBaseVNode("span", _hoisted_19$5, [
-                        createBaseVNode("img", {
-                          src: w.icon,
-                          alt: ""
-                        }, null, 8, _hoisted_20$5)
+                        createVNode(_sfc_main$x, { item: w }, null, 8, ["item"])
                       ]),
                       createTextVNode(toDisplayString(w.name), 1)
                     ], 8, _hoisted_18$6)
                   ]),
-                  createBaseVNode("td", _hoisted_21$5, toDisplayString(w.damage), 1),
-                  createBaseVNode("td", _hoisted_22$4, toDisplayString(w.speed), 1),
+                  createBaseVNode("td", _hoisted_20$5, toDisplayString(w.damage), 1),
+                  createBaseVNode("td", _hoisted_21$5, toDisplayString(w.speed), 1),
                   createBaseVNode("td", null, [
-                    createBaseVNode("span", _hoisted_23$4, [
-                      createVNode(_sfc_main$z, {
+                    createBaseVNode("span", _hoisted_22$4, [
+                      createVNode(_sfc_main$A, {
                         rarity: w.rarity
                       }, {
                         default: withCtx(() => [
@@ -3096,21 +3238,21 @@ const _sfc_main$e = {
               }), 128))
             ])
           ])
-        ])) : (openBlock(), createElementBlock("div", _hoisted_24$4, [
+        ])) : (openBlock(), createElementBlock("div", _hoisted_23$4, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(visible.value, (chain) => {
             return openBlock(), createElementBlock("div", {
               key: chain.key,
               class: "line",
               "data-key": chain.key
             }, [
-              createBaseVNode("h3", _hoisted_26$4, toDisplayString(chain.title), 1),
-              createBaseVNode("div", _hoisted_27$4, [
+              createBaseVNode("h3", _hoisted_25$4, toDisplayString(chain.title), 1),
+              createBaseVNode("div", _hoisted_26$4, [
                 (openBlock(true), createElementBlock(Fragment, null, renderList(chain.entries, (e, i) => {
                   return openBlock(), createElementBlock("span", {
                     key: i,
                     class: "chain-step"
                   }, [
-                    e.sep === "→" ? (openBlock(), createElementBlock("span", _hoisted_28$4)) : e.sep ? (openBlock(), createElementBlock("span", _hoisted_29$3, toDisplayString(e.sep), 1)) : createCommentVNode("", true),
+                    e.sep === "→" ? (openBlock(), createElementBlock("span", _hoisted_27$4)) : e.sep ? (openBlock(), createElementBlock("span", _hoisted_28$4, toDisplayString(e.sep), 1)) : createCommentVNode("", true),
                     createVNode(_sfc_main$t, {
                       item: e.item,
                       anchor: e.anchor,
@@ -3120,10 +3262,10 @@ const _sfc_main$e = {
                   ]);
                 }), 128))
               ])
-            ], 8, _hoisted_25$4);
+            ], 8, _hoisted_24$4);
           }), 128))
         ])),
-        (view.value === "table" ? !sorted.value.length : !visible.value.length) ? (openBlock(), createElementBlock("p", _hoisted_30$2, "Ни одного клинка — попробуйте другое слово или линию «Все».")) : createCommentVNode("", true)
+        (view.value === "table" ? !sorted.value.length : !visible.value.length) ? (openBlock(), createElementBlock("p", _hoisted_29$3, "Ни одного клинка — попробуйте другое слово или линию «Все».")) : createCommentVNode("", true)
       ]);
     };
   }
@@ -3171,52 +3313,51 @@ const _hoisted_27$3 = {
   "aria-hidden": "true"
 };
 const _hoisted_28$3 = ["aria-selected", "data-tip", "onClick"];
-const _hoisted_29$2 = ["src"];
-const _hoisted_30$1 = { class: "sr-only" };
-const _hoisted_31$1 = {
+const _hoisted_29$2 = { class: "sr-only" };
+const _hoisted_30$1 = {
   key: 0,
   class: "cat-empty",
   role: "status"
 };
-const _hoisted_32$1 = { class: "cv-head" };
-const _hoisted_33$1 = { class: "cv-tags" };
+const _hoisted_31$1 = { class: "cv-head" };
+const _hoisted_32$1 = { class: "cv-tags" };
+const _hoisted_33$1 = { class: "cv-tag" };
 const _hoisted_34$1 = { class: "cv-tag" };
-const _hoisted_35$1 = { class: "cv-tag" };
-const _hoisted_36$1 = {
+const _hoisted_35$1 = {
   key: 0,
+  class: "cv-tag"
+};
+const _hoisted_36$1 = {
+  key: 1,
   class: "cv-tag"
 };
 const _hoisted_37$1 = {
-  key: 1,
-  class: "cv-tag"
-};
-const _hoisted_38$1 = {
   key: 0,
   class: "cv-lore"
 };
-const _hoisted_39$1 = ["innerHTML"];
-const _hoisted_40$1 = {
+const _hoisted_38$1 = ["innerHTML"];
+const _hoisted_39$1 = {
   key: 1,
   class: "cv-stats statbars"
 };
-const _hoisted_41$1 = { class: "statbar" };
-const _hoisted_42$1 = {
+const _hoisted_40$1 = { class: "statbar" };
+const _hoisted_41$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_43$1 = { class: "statbar-value" };
-const _hoisted_44$1 = { class: "statbar" };
-const _hoisted_45$1 = {
+const _hoisted_42$1 = { class: "statbar-value" };
+const _hoisted_43$1 = { class: "statbar" };
+const _hoisted_44$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_46$1 = { class: "statbar-value" };
-const _hoisted_47$1 = {
+const _hoisted_45$1 = { class: "statbar-value" };
+const _hoisted_46$1 = {
   key: 3,
   class: "no-abil"
 };
-const _hoisted_48$1 = { class: "cv-obtain" };
-const _hoisted_49$1 = ["innerHTML"];
+const _hoisted_47$1 = { class: "cv-obtain" };
+const _hoisted_48$1 = ["innerHTML"];
 const _sfc_main$d = {
   __name: "CatalogSection",
   setup(__props) {
@@ -3432,7 +3573,7 @@ const _sfc_main$d = {
                         style: normalizeStyle(unref(rarityStyle)(r.const)),
                         "aria-hidden": "true"
                       }, null, 4),
-                      createVNode(_sfc_main$z, {
+                      createVNode(_sfc_main$A, {
                         rarity: r.const
                       }, {
                         default: withCtx(() => [
@@ -3535,12 +3676,8 @@ const _sfc_main$d = {
                     "data-tip": i.id,
                     onClick: ($event) => pick(i.id)
                   }, [
-                    createBaseVNode("img", {
-                      src: i.icon,
-                      alt: "",
-                      loading: "lazy"
-                    }, null, 8, _hoisted_29$2),
-                    createBaseVNode("span", _hoisted_30$1, toDisplayString(i.name), 1),
+                    createVNode(_sfc_main$x, { item: i }, null, 8, ["item"]),
+                    createBaseVNode("span", _hoisted_29$2, toDisplayString(i.name), 1),
                     i.blood ? (openBlock(), createElementBlock("span", {
                       key: 0,
                       class: "catslot-blood",
@@ -3553,7 +3690,7 @@ const _sfc_main$d = {
             ], 544), [
               [vShow, shown.value.length]
             ]),
-            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_31$1, [
+            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_30$1, [
               _cache[13] || (_cache[13] = createBaseVNode("span", {
                 class: "cat-empty-slot",
                 "aria-hidden": "true"
@@ -3577,18 +3714,18 @@ const _sfc_main$d = {
             style: normalizeStyle(glow.value),
             "aria-live": "polite"
           }, [
-            createVNode(_sfc_main$x, {
+            createVNode(_sfc_main$y, {
               item: current.value,
               size: "panel"
             }, null, 8, ["item"]),
-            createBaseVNode("header", _hoisted_32$1, [
+            createBaseVNode("header", _hoisted_31$1, [
               createBaseVNode("h3", {
                 class: "cv-name paint",
                 style: normalizeStyle(unref(rarityStyle)(current.value.rarity))
               }, toDisplayString(current.value.name), 5),
-              createBaseVNode("p", _hoisted_33$1, [
-                createBaseVNode("span", _hoisted_34$1, [
-                  createVNode(_sfc_main$z, {
+              createBaseVNode("p", _hoisted_32$1, [
+                createBaseVNode("span", _hoisted_33$1, [
+                  createVNode(_sfc_main$A, {
                     rarity: current.value.rarity
                   }, {
                     default: withCtx(() => [
@@ -3597,8 +3734,8 @@ const _sfc_main$d = {
                     _: 1
                   }, 8, ["rarity"])
                 ]),
-                createBaseVNode("span", _hoisted_35$1, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
-                owner.value ? (openBlock(), createElementBlock("span", _hoisted_36$1, [
+                createBaseVNode("span", _hoisted_34$1, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
+                owner.value ? (openBlock(), createElementBlock("span", _hoisted_35$1, [
                   createVNode(_sfc_main$r, {
                     colour: owner.value.colour
                   }, null, 8, ["colour"]),
@@ -3606,44 +3743,44 @@ const _sfc_main$d = {
                   current.value.form ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                     createTextVNode(", " + toDisplayString(formText(current.value.form)), 1)
                   ], 64)) : createCommentVNode("", true)
-                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_37$1, "Любая кровь")) : createCommentVNode("", true)
+                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_36$1, "Любая кровь")) : createCommentVNode("", true)
               ])
             ]),
-            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_38$1, [
+            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_37$1, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(plain2.value, (l, k) => {
                 return openBlock(), createElementBlock("p", {
                   key: k,
                   innerHTML: l
-                }, null, 8, _hoisted_39$1);
+                }, null, 8, _hoisted_38$1);
               }), 128))
             ])) : createCommentVNode("", true),
-            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_40$1, [
-              createBaseVNode("div", _hoisted_41$1, [
+            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_39$1, [
+              createBaseVNode("div", _hoisted_40$1, [
                 _cache[15] || (_cache[15] = createBaseVNode("span", { class: "statbar-label" }, "Урон", -1)),
-                createBaseVNode("span", _hoisted_42$1, [
+                createBaseVNode("span", _hoisted_41$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.damage / MAX.damage * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_43$1, toDisplayString(current.value.damage), 1)
+                createBaseVNode("b", _hoisted_42$1, toDisplayString(current.value.damage), 1)
               ]),
-              createBaseVNode("div", _hoisted_44$1, [
+              createBaseVNode("div", _hoisted_43$1, [
                 _cache[16] || (_cache[16] = createBaseVNode("span", { class: "statbar-label" }, "Скорость", -1)),
-                createBaseVNode("span", _hoisted_45$1, [
+                createBaseVNode("span", _hoisted_44$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.speed / MAX.speed * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_46$1, toDisplayString(current.value.speed), 1)
+                createBaseVNode("b", _hoisted_45$1, toDisplayString(current.value.speed), 1)
               ])
             ])) : createCommentVNode("", true),
             current.value.abilities.length ? (openBlock(), createBlock(_sfc_main$u, {
               key: 2,
               abilities: current.value.abilities
-            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_47$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
-            createBaseVNode("div", _hoisted_48$1, [
+            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_46$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
+            createBaseVNode("div", _hoisted_47$1, [
               createBaseVNode("h4", null, [
                 _cache[17] || (_cache[17] = createTextVNode("Как получить ", -1)),
                 createBaseVNode("span", {
@@ -3652,7 +3789,7 @@ const _sfc_main$d = {
               ]),
               createBaseVNode("p", {
                 innerHTML: current.value.obtain || "Источник описан в разделах ниже."
-              }, null, 8, _hoisted_49$1)
+              }, null, 8, _hoisted_48$1)
             ]),
             createBaseVNode("button", {
               type: "button",
@@ -6107,7 +6244,7 @@ const _sfc_main$3 = {
                   class: "blood-gem",
                   "aria-hidden": "true"
                 }, null, -1)),
-                b.id === "steel" ? (openBlock(), createBlock(_sfc_main$z, {
+                b.id === "steel" ? (openBlock(), createBlock(_sfc_main$A, {
                   key: 0,
                   rarity: "TERRA"
                 }, {
@@ -6271,13 +6408,13 @@ const _sfc_main$2 = {
   __name: "TrophiesSection",
   setup(__props) {
     const FRAMES = [["all", "Все"], ["task", "Задачи"], ["goal", "Цели"], ["challenge", "Испытания"]];
-    const frame = ref("all");
+    const frame2 = ref("all");
     const TOAST = { task: "Достижение получено!", goal: "Цель достигнута!", challenge: "Испытание завершено!" };
     const counts = computed(() => {
       const all = achievementGroups.value.flatMap((g) => g.cards);
       return Object.fromEntries(FRAMES.map(([key]) => [key, key === "all" ? all.length : all.filter((a) => a.frame === key).length]));
     });
-    const cards = computed(() => achievementGroups.value.flatMap((g) => g.cards).filter((a) => frame.value === "all" || a.frame === frame.value));
+    const cards = computed(() => achievementGroups.value.flatMap((g) => g.cards).filter((a) => frame2.value === "all" || a.frame === frame2.value));
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("section", _hoisted_1$2, [
         createVNode(_sfc_main$h, {
@@ -6295,8 +6432,8 @@ const _sfc_main$2 = {
               key,
               type: "button",
               class: "chip",
-              "aria-pressed": String(frame.value === key),
-              onClick: ($event) => frame.value = key
+              "aria-pressed": String(frame2.value === key),
+              onClick: ($event) => frame2.value = key
             }, [
               createTextVNode(toDisplayString(title), 1),
               createBaseVNode("span", _hoisted_4$1, toDisplayString(counts.value[key]), 1)
@@ -6471,7 +6608,7 @@ const _sfc_main = {
           class: "skip",
           href: "#main"
         }, "Перейти к содержанию", -1)),
-        createVNode(_sfc_main$A),
+        createVNode(_sfc_main$B),
         createBaseVNode("div", _hoisted_1, [
           createBaseVNode("main", _hoisted_2, [
             createVNode(_sfc_main$w),
