@@ -3,7 +3,7 @@ const counts = {
   materials: 43,
   trophies: 55
 };
-const built = "2026-11-28";
+const built = "2026-11-29";
 const words = {
   weapons: "клинков",
   materials: "материала",
@@ -1950,8 +1950,8 @@ const items = [
         colour: "#FFAA00",
         trigger: "Shift + правый клик",
         kind: "other",
-        rest: "45 с",
-        text: "<span>Четыре луча гарды улетают дронами:</span> <span>каждый берёт врага, на цель под взглядом —</span> <span>двое. 8 секунд режут лазером: 2 урона</span> <span>4 раза в секунду, убитого меняют на</span> <span>ближайшего. Потом возвращаются в гарду.</span>"
+        rest: "60 с",
+        text: "<span>Четыре луча гарды улетают дронами:</span> <span>каждый берёт врага, на цель под взглядом —</span> <span>двое. 8 секунд режут лазером: 1 урон</span> <span>4 раза в секунду, убитого меняют на</span> <span>ближайшего. Потом возвращаются в гарду.</span>"
       }
     ],
     stats: "Урон 15 · Скорость 1.6",
@@ -2006,7 +2006,7 @@ const items = [
     stats: "Урон 14 · Скорость 1.6",
     damage: 14,
     speed: 1.6,
-    icon: "images/other/18411fd5af.png",
+    icon: "images/other/444b2d32b7.png",
     obtain: "Сборка у алтаря Незеритовой кузни, пепельная кровь 3-й формы: гарда, рукоять и лезвие Спарды",
     blood: "ember",
     form: 3,
@@ -3124,7 +3124,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Сундуки любого бастиона, 10%: только пепельная кровь, один раз за жизнь",
-    icon: "images/other/e18932d23b.png",
+    icon: "images/other/e538efe10a.png",
     method: "loot",
     methodLabel: "Находка",
     recipe: false,
@@ -3149,7 +3149,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Сундуки крепости Незера, 10%: только пепельная кровь, один раз за жизнь",
-    icon: "images/other/611f3f82eb.png",
+    icon: "images/other/a619be9958.png",
     method: "loot",
     methodLabel: "Находка",
     recipe: false,
@@ -3173,7 +3173,7 @@ const items = [
     abilities: [],
     stats: "",
     obtain: "Сокровищница Проклятого замка, 50%: любая кровь, один раз за жизнь (в других замках там Призрачный страж)",
-    icon: "images/other/fd8ae68cc4.png",
+    icon: "images/other/2410011558.png",
     method: "loot",
     methodLabel: "Находка",
     recipe: false,
@@ -4758,7 +4758,7 @@ const achievements = [
         frame: "goal",
         frameLabel: "Цель",
         condition: "",
-        icon: "images/other/18411fd5af.png",
+        icon: "images/other/444b2d32b7.png",
         caption: "Спарда"
       },
       {
@@ -4908,7 +4908,7 @@ const blood = [
       {
         id: "sparda",
         name: "Спарда",
-        icon: "images/other/18411fd5af.png",
+        icon: "images/other/444b2d32b7.png",
         form: 3,
         crown: false
       },
