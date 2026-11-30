@@ -2221,7 +2221,11 @@ const items = [
       '<span style="color:#AAAAAA">Вплавляется в клинок и меняет его природу —</span>',
       '<span style="color:#AAAAAA">на верстаке или у алтаря Незеритовой кузни.</span>',
       '<span style="color:#AAAAAA">Брошенная на крыше Незера, показывает путь</span>',
-      '<span style="color:#AAAAAA">к Проклятому замку — кровь любой формы.</span>'
+      '<span style="color:#AAAAAA">к Проклятому замку — кровь любой формы.</span>',
+      "",
+      '<span style="color:#AAAAAA">Брошенная в верхнем мире, взлетает</span>',
+      '<span style="color:#AAAAAA">и взрывается в небе: Проклятый король</span>',
+      '<span style="color:#AAAAAA">пошлёт войско на базу вашего клана.</span>'
     ],
     abilities: [],
     stats: "",
