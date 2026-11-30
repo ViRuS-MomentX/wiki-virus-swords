@@ -4892,7 +4892,7 @@ const _sfc_main$7 = {
                 createBaseVNode("span", { class: "pill" }, "верхний мир")
               ], -1)),
               createBaseVNode("dl", _hoisted_26$1, [
-                _cache[23] || (_cache[23] = createStaticVNode("<div><dt>Где</dt><dd>летающий остров высоко в небе</dd></div><div><dt>Внутри</dt><dd>колоннада, неф с колокольнями и ротонда с алтарём</dd></div><div><dt>Путь наверх</dt><dd>поток ветра у Врат ветра</dd></div><div><dt>Стража</dt><dd>зимогоры и поборники в золоте; зимогоры стреляют дважды в секунду</dd></div><div><dt>Алтарь</dt><dd>испытания, ковка, заточка и пробуждение небесных клинков</dd></div>", 5)),
+                _cache[23] || (_cache[23] = createStaticVNode("<div><dt>Где</dt><dd>летающий остров высоко в небе</dd></div><div><dt>Внутри</dt><dd>колоннада, неф с колокольнями и ротонда с алтарём</dd></div><div><dt>Путь наверх</dt><dd>поток ветра у Врат ветра</dd></div><div><dt>Стража</dt><dd>поборники в золоте и зимогоры — каждый третий; зимогор стреляет раз в 0,7 секунды</dd></div><div><dt>Алтарь</dt><dd>испытания, ковка, заточка и пробуждение небесных клинков</dd></div>", 5)),
                 createBaseVNode("div", null, [
                   _cache[19] || (_cache[19] = createBaseVNode("dt", null, "Добыча", -1)),
                   createBaseVNode("dd", _hoisted_27$1, [
