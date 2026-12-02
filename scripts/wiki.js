@@ -149,7 +149,7 @@ const _hoisted_17$9 = {
   class: "search-hint"
 };
 const _hoisted_18$8 = ["href", "aria-current"];
-const _hoisted_19$7 = {
+const _hoisted_19$8 = {
   key: 0,
   class: "count"
 };
@@ -436,7 +436,7 @@ const _sfc_main$B = {
                   "aria-current": current.value === id ? "location" : void 0
                 }, [
                   createBaseVNode("span", null, toDisplayString(title), 1),
-                  count ? (openBlock(), createElementBlock("span", _hoisted_19$7, toDisplayString(count), 1)) : createCommentVNode("", true)
+                  count ? (openBlock(), createElementBlock("span", _hoisted_19$8, toDisplayString(count), 1)) : createCommentVNode("", true)
                 ], 10, _hoisted_18$8);
               }), 64))
             ], 544),
@@ -1799,25 +1799,25 @@ const _hoisted_15$8 = { class: "obtain-head" };
 const _hoisted_16$8 = ["href"];
 const _hoisted_17$8 = ["innerHTML"];
 const _hoisted_18$7 = ["innerHTML"];
-const _hoisted_19$6 = {
+const _hoisted_19$7 = {
   key: 5,
   class: "card-chain"
 };
-const _hoisted_20$6 = { class: "chain-row" };
-const _hoisted_21$6 = ["data-key"];
-const _hoisted_22$5 = { class: "chain-row" };
-const _hoisted_23$5 = {
+const _hoisted_20$7 = { class: "chain-row" };
+const _hoisted_21$7 = ["data-key"];
+const _hoisted_22$6 = { class: "chain-row" };
+const _hoisted_23$6 = {
   key: 0,
   class: "energy",
   "aria-hidden": "true"
 };
-const _hoisted_24$5 = {
+const _hoisted_24$6 = {
   key: 1,
   class: "arrow",
   "aria-hidden": "true"
 };
-const _hoisted_25$5 = { class: "card-give" };
-const _hoisted_26$5 = {
+const _hoisted_25$6 = { class: "card-give" };
+const _hoisted_26$6 = {
   class: "sr-only",
   "aria-live": "polite"
 };
@@ -1993,9 +1993,9 @@ const _sfc_main$q = {
             innerHTML: __props.item.obtain
           }, null, 8, _hoisted_18$7)) : createCommentVNode("", true)
         ]),
-        usedIn.value.length ? (openBlock(), createElementBlock("div", _hoisted_19$6, [
+        usedIn.value.length ? (openBlock(), createElementBlock("div", _hoisted_19$7, [
           _cache[4] || (_cache[4] = createBaseVNode("h3", null, "Нужен для", -1)),
-          createBaseVNode("div", _hoisted_20$6, [
+          createBaseVNode("div", _hoisted_20$7, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(usedIn.value, (u) => {
               return openBlock(), createBlock(_sfc_main$t, {
                 key: u.id,
@@ -2011,22 +2011,22 @@ const _sfc_main$q = {
             "data-key": c.key
           }, [
             createBaseVNode("h3", null, toDisplayString(c.title), 1),
-            createBaseVNode("div", _hoisted_22$5, [
+            createBaseVNode("div", _hoisted_22$6, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(c.entries, (e, i) => {
                 return openBlock(), createElementBlock("span", {
                   key: i,
                   class: "chain-step"
                 }, [
-                  e.sep === "→" ? (openBlock(), createElementBlock("span", _hoisted_23$5)) : e.sep ? (openBlock(), createElementBlock("span", _hoisted_24$5, toDisplayString(e.sep), 1)) : createCommentVNode("", true),
+                  e.sep === "→" ? (openBlock(), createElementBlock("span", _hoisted_23$6)) : e.sep ? (openBlock(), createElementBlock("span", _hoisted_24$6, toDisplayString(e.sep), 1)) : createCommentVNode("", true),
                   createVNode(_sfc_main$t, {
                     item: unref(item)(e.id)
                   }, null, 8, ["item"])
                 ]);
               }), 128))
             ])
-          ], 8, _hoisted_21$6);
+          ], 8, _hoisted_21$7);
         }), 128)),
-        createBaseVNode("div", _hoisted_25$5, [
+        createBaseVNode("div", _hoisted_25$6, [
           _cache[5] || (_cache[5] = createBaseVNode("span", { class: "card-give-label" }, "Выдать (оператор)", -1)),
           createBaseVNode("code", null, toDisplayString(command.value), 1),
           createBaseVNode("button", {
@@ -2034,7 +2034,7 @@ const _sfc_main$q = {
             class: "term-copy",
             onClick: copyCommand
           }, toDisplayString(given.value ? "Скопировано" : "Копировать"), 1),
-          createBaseVNode("span", _hoisted_26$5, toDisplayString(given.value ? "Команда скопирована" : ""), 1)
+          createBaseVNode("span", _hoisted_26$6, toDisplayString(given.value ? "Команда скопирована" : ""), 1)
         ])
       ], 4);
     };
@@ -3032,28 +3032,28 @@ const _hoisted_15$7 = ["aria-sort"];
 const _hoisted_16$7 = { "aria-hidden": "true" };
 const _hoisted_17$7 = { scope: "row" };
 const _hoisted_18$6 = ["href"];
-const _hoisted_19$5 = { class: "islot-cell sm" };
-const _hoisted_20$5 = { class: "num" };
-const _hoisted_21$5 = { class: "num" };
-const _hoisted_22$4 = { class: "rname sm" };
-const _hoisted_23$4 = {
+const _hoisted_19$6 = { class: "islot-cell sm" };
+const _hoisted_20$6 = { class: "num" };
+const _hoisted_21$6 = { class: "num" };
+const _hoisted_22$5 = { class: "rname sm" };
+const _hoisted_23$5 = {
   key: 1,
   class: "lines"
 };
-const _hoisted_24$4 = ["data-key"];
-const _hoisted_25$4 = { class: "line-title" };
-const _hoisted_26$4 = { class: "line-row" };
-const _hoisted_27$4 = {
+const _hoisted_24$5 = ["data-key"];
+const _hoisted_25$5 = { class: "line-title" };
+const _hoisted_26$5 = { class: "line-row" };
+const _hoisted_27$5 = {
   key: 0,
   class: "energy",
   "aria-hidden": "true"
 };
-const _hoisted_28$4 = {
+const _hoisted_28$5 = {
   key: 1,
   class: "arrow",
   "aria-hidden": "true"
 };
-const _hoisted_29$4 = {
+const _hoisted_29$5 = {
   key: 2,
   class: "empty"
 };
@@ -3209,16 +3209,16 @@ const _sfc_main$e = {
                       class: "wname",
                       href: `#w-${w.id}`
                     }, [
-                      createBaseVNode("span", _hoisted_19$5, [
+                      createBaseVNode("span", _hoisted_19$6, [
                         createVNode(_sfc_main$x, { item: w }, null, 8, ["item"])
                       ]),
                       createTextVNode(toDisplayString(w.name), 1)
                     ], 8, _hoisted_18$6)
                   ]),
-                  createBaseVNode("td", _hoisted_20$5, toDisplayString(w.damage), 1),
-                  createBaseVNode("td", _hoisted_21$5, toDisplayString(w.speed), 1),
+                  createBaseVNode("td", _hoisted_20$6, toDisplayString(w.damage), 1),
+                  createBaseVNode("td", _hoisted_21$6, toDisplayString(w.speed), 1),
                   createBaseVNode("td", null, [
-                    createBaseVNode("span", _hoisted_22$4, [
+                    createBaseVNode("span", _hoisted_22$5, [
                       createVNode(_sfc_main$A, {
                         rarity: w.rarity
                       }, {
@@ -3238,21 +3238,21 @@ const _sfc_main$e = {
               }), 128))
             ])
           ])
-        ])) : (openBlock(), createElementBlock("div", _hoisted_23$4, [
+        ])) : (openBlock(), createElementBlock("div", _hoisted_23$5, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(visible.value, (chain) => {
             return openBlock(), createElementBlock("div", {
               key: chain.key,
               class: "line",
               "data-key": chain.key
             }, [
-              createBaseVNode("h3", _hoisted_25$4, toDisplayString(chain.title), 1),
-              createBaseVNode("div", _hoisted_26$4, [
+              createBaseVNode("h3", _hoisted_25$5, toDisplayString(chain.title), 1),
+              createBaseVNode("div", _hoisted_26$5, [
                 (openBlock(true), createElementBlock(Fragment, null, renderList(chain.entries, (e, i) => {
                   return openBlock(), createElementBlock("span", {
                     key: i,
                     class: "chain-step"
                   }, [
-                    e.sep === "→" ? (openBlock(), createElementBlock("span", _hoisted_27$4)) : e.sep ? (openBlock(), createElementBlock("span", _hoisted_28$4, toDisplayString(e.sep), 1)) : createCommentVNode("", true),
+                    e.sep === "→" ? (openBlock(), createElementBlock("span", _hoisted_27$5)) : e.sep ? (openBlock(), createElementBlock("span", _hoisted_28$5, toDisplayString(e.sep), 1)) : createCommentVNode("", true),
                     createVNode(_sfc_main$t, {
                       item: e.item,
                       anchor: e.anchor,
@@ -3262,10 +3262,10 @@ const _sfc_main$e = {
                   ]);
                 }), 128))
               ])
-            ], 8, _hoisted_24$4);
+            ], 8, _hoisted_24$5);
           }), 128))
         ])),
-        (view.value === "table" ? !sorted.value.length : !visible.value.length) ? (openBlock(), createElementBlock("p", _hoisted_29$4, "Ни одного клинка — попробуйте другое слово или линию «Все».")) : createCommentVNode("", true)
+        (view.value === "table" ? !sorted.value.length : !visible.value.length) ? (openBlock(), createElementBlock("p", _hoisted_29$5, "Ни одного клинка — попробуйте другое слово или линию «Все».")) : createCommentVNode("", true)
       ]);
     };
   }
@@ -3292,47 +3292,47 @@ const _hoisted_15$6 = ["aria-pressed"];
 const _hoisted_16$6 = { class: "facet" };
 const _hoisted_17$6 = ["aria-pressed", "onClick"];
 const _hoisted_18$5 = { class: "facet" };
-const _hoisted_19$4 = ["aria-pressed"];
-const _hoisted_20$4 = { class: "facet" };
-const _hoisted_21$4 = { class: "cat-count" };
-const _hoisted_22$3 = { "aria-live": "polite" };
-const _hoisted_23$3 = {
+const _hoisted_19$5 = ["aria-pressed"];
+const _hoisted_20$5 = { class: "facet" };
+const _hoisted_21$5 = { class: "cat-count" };
+const _hoisted_22$4 = { "aria-live": "polite" };
+const _hoisted_23$4 = {
   class: "sr-only",
   "aria-live": "polite"
 };
-const _hoisted_24$3 = { class: "cat-order" };
-const _hoisted_25$3 = ["value"];
-const _hoisted_26$3 = {
+const _hoisted_24$4 = { class: "cat-order" };
+const _hoisted_25$4 = ["value"];
+const _hoisted_26$4 = {
   key: 0,
   class: "catsep first",
   "aria-hidden": "true"
 };
-const _hoisted_27$3 = {
+const _hoisted_27$4 = {
   key: 1,
   class: "catsep",
   "aria-hidden": "true"
 };
-const _hoisted_28$3 = ["aria-selected", "data-tip", "onClick"];
-const _hoisted_29$3 = ["src"];
-const _hoisted_30$2 = { class: "sr-only" };
-const _hoisted_31$1 = {
+const _hoisted_28$4 = ["aria-selected", "data-tip", "onClick"];
+const _hoisted_29$4 = ["src"];
+const _hoisted_30$3 = { class: "sr-only" };
+const _hoisted_31$2 = {
   key: 0,
   class: "cat-empty",
   role: "status"
 };
-const _hoisted_32$1 = { class: "cv-head" };
-const _hoisted_33$1 = { class: "cv-tags" };
-const _hoisted_34$1 = { class: "cv-tag" };
-const _hoisted_35$1 = { class: "cv-tag" };
-const _hoisted_36$1 = {
+const _hoisted_32$2 = { class: "cv-head" };
+const _hoisted_33$2 = { class: "cv-tags" };
+const _hoisted_34$2 = { class: "cv-tag" };
+const _hoisted_35$2 = { class: "cv-tag" };
+const _hoisted_36$2 = {
   key: 0,
   class: "cv-tag"
 };
-const _hoisted_37$1 = {
+const _hoisted_37$2 = {
   key: 1,
   class: "cv-tag"
 };
-const _hoisted_38$1 = {
+const _hoisted_38$2 = {
   key: 0,
   class: "cv-lore"
 };
@@ -3621,12 +3621,12 @@ const _sfc_main$d = {
                     onClick: _cache[2] || (_cache[2] = ($event) => blood.value = blood.value === "none" ? "any" : "none")
                   }, [
                     _cache[10] || (_cache[10] = createTextVNode("Ничьи клинки", -1)),
-                    createBaseVNode("span", _hoisted_20$4, toDisplayString(facets.value.blood.none), 1)
-                  ], 10, _hoisted_19$4)
+                    createBaseVNode("span", _hoisted_20$5, toDisplayString(facets.value.blood.none), 1)
+                  ], 10, _hoisted_19$5)
                 ])
               ]),
-              createBaseVNode("p", _hoisted_21$4, [
-                createBaseVNode("span", _hoisted_22$3, toDisplayString(shown.value.length) + " из " + toDisplayString(unref(items).length), 1),
+              createBaseVNode("p", _hoisted_21$5, [
+                createBaseVNode("span", _hoisted_22$4, toDisplayString(shown.value.length) + " из " + toDisplayString(unref(items).length), 1),
                 busy.value ? (openBlock(), createElementBlock("button", {
                   key: 0,
                   type: "button",
@@ -3638,8 +3638,8 @@ const _sfc_main$d = {
                   class: "text-btn cat-link",
                   onClick: copyLink
                 }, toDisplayString(linked.value ? "Ссылка скопирована" : "Ссылка на отбор"), 1),
-                createBaseVNode("span", _hoisted_23$3, toDisplayString(linked.value ? "Ссылка на отбор скопирована" : ""), 1),
-                createBaseVNode("label", _hoisted_24$3, [
+                createBaseVNode("span", _hoisted_23$4, toDisplayString(linked.value ? "Ссылка на отбор скопирована" : ""), 1),
+                createBaseVNode("label", _hoisted_24$4, [
                   _cache[12] || (_cache[12] = createTextVNode("Порядок ", -1)),
                   withDirectives(createBaseVNode("select", {
                     "onUpdate:modelValue": _cache[3] || (_cache[3] = ($event) => order2.value = $event)
@@ -3648,7 +3648,7 @@ const _sfc_main$d = {
                       return createBaseVNode("option", {
                         key: k,
                         value: k
-                      }, toDisplayString(label), 9, _hoisted_25$3);
+                      }, toDisplayString(label), 9, _hoisted_25$4);
                     }), 64))
                   ], 512), [
                     [vModelSelect, order2.value]
@@ -3667,8 +3667,8 @@ const _sfc_main$d = {
                 return openBlock(), createElementBlock(Fragment, {
                   key: i.id
                 }, [
-                  firstMaterial.value && i === shown.value[0] ? (openBlock(), createElementBlock("span", _hoisted_26$3, "Клинки")) : createCommentVNode("", true),
-                  i.id === firstMaterial.value ? (openBlock(), createElementBlock("span", _hoisted_27$3, "Материалы")) : createCommentVNode("", true),
+                  firstMaterial.value && i === shown.value[0] ? (openBlock(), createElementBlock("span", _hoisted_26$4, "Клинки")) : createCommentVNode("", true),
+                  i.id === firstMaterial.value ? (openBlock(), createElementBlock("span", _hoisted_27$4, "Материалы")) : createCommentVNode("", true),
                   createBaseVNode("button", {
                     type: "button",
                     role: "option",
@@ -3681,21 +3681,21 @@ const _sfc_main$d = {
                       src: i.icon,
                       alt: "",
                       loading: "lazy"
-                    }, null, 8, _hoisted_29$3),
-                    createBaseVNode("span", _hoisted_30$2, toDisplayString(i.name), 1),
+                    }, null, 8, _hoisted_29$4),
+                    createBaseVNode("span", _hoisted_30$3, toDisplayString(i.name), 1),
                     i.blood ? (openBlock(), createElementBlock("span", {
                       key: 0,
                       class: "catslot-blood",
                       style: normalizeStyle({ background: unref(bloodOf)[i.blood].colour }),
                       "aria-hidden": "true"
                     }, null, 4)) : createCommentVNode("", true)
-                  ], 10, _hoisted_28$3)
+                  ], 10, _hoisted_28$4)
                 ], 64);
               }), 128))
             ], 544), [
               [vShow, shown.value.length]
             ]),
-            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_31$1, [
+            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_31$2, [
               _cache[13] || (_cache[13] = createBaseVNode("span", {
                 class: "cat-empty-slot",
                 "aria-hidden": "true"
@@ -3723,13 +3723,13 @@ const _sfc_main$d = {
               item: current.value,
               size: "panel"
             }, null, 8, ["item"]),
-            createBaseVNode("header", _hoisted_32$1, [
+            createBaseVNode("header", _hoisted_32$2, [
               createBaseVNode("h3", {
                 class: "cv-name paint",
                 style: normalizeStyle(unref(rarityStyle)(current.value.rarity))
               }, toDisplayString(current.value.name), 5),
-              createBaseVNode("p", _hoisted_33$1, [
-                createBaseVNode("span", _hoisted_34$1, [
+              createBaseVNode("p", _hoisted_33$2, [
+                createBaseVNode("span", _hoisted_34$2, [
                   createVNode(_sfc_main$A, {
                     rarity: current.value.rarity
                   }, {
@@ -3739,8 +3739,8 @@ const _sfc_main$d = {
                     _: 1
                   }, 8, ["rarity"])
                 ]),
-                createBaseVNode("span", _hoisted_35$1, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
-                owner.value ? (openBlock(), createElementBlock("span", _hoisted_36$1, [
+                createBaseVNode("span", _hoisted_35$2, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
+                owner.value ? (openBlock(), createElementBlock("span", _hoisted_36$2, [
                   createVNode(_sfc_main$r, {
                     colour: owner.value.colour
                   }, null, 8, ["colour"]),
@@ -3748,10 +3748,10 @@ const _sfc_main$d = {
                   current.value.form ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                     createTextVNode(", " + toDisplayString(formText(current.value.form)), 1)
                   ], 64)) : createCommentVNode("", true)
-                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_37$1, "Любая кровь")) : createCommentVNode("", true)
+                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_37$2, "Любая кровь")) : createCommentVNode("", true)
               ])
             ]),
-            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_38$1, [
+            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_38$2, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(plain2.value, (l, k) => {
                 return openBlock(), createElementBlock("p", {
                   key: k,
@@ -3966,17 +3966,17 @@ const _hoisted_15$5 = { class: "set set-nightking" };
 const _hoisted_16$5 = { class: "slot" };
 const _hoisted_17$5 = ["src"];
 const _hoisted_18$4 = { class: "set set-terra" };
-const _hoisted_19$3 = { class: "slot" };
-const _hoisted_20$3 = ["src"];
-const _hoisted_21$3 = { class: "set set-celestial" };
-const _hoisted_22$2 = { class: "slot" };
-const _hoisted_23$2 = ["src"];
-const _hoisted_24$2 = { class: "set set-demon" };
-const _hoisted_25$2 = { class: "slot" };
-const _hoisted_26$2 = ["src"];
-const _hoisted_27$2 = { class: "prices" };
-const _hoisted_28$2 = { class: "prices" };
-const _hoisted_29$2 = { class: "prices" };
+const _hoisted_19$4 = { class: "slot" };
+const _hoisted_20$4 = ["src"];
+const _hoisted_21$4 = { class: "set set-celestial" };
+const _hoisted_22$3 = { class: "slot" };
+const _hoisted_23$3 = ["src"];
+const _hoisted_24$3 = { class: "set set-demon" };
+const _hoisted_25$3 = { class: "slot" };
+const _hoisted_26$3 = ["src"];
+const _hoisted_27$3 = { class: "prices" };
+const _hoisted_28$3 = { class: "prices" };
+const _hoisted_29$3 = { class: "prices" };
 const _sfc_main$a = {
   __name: "GrowthSection",
   setup(__props) {
@@ -4078,11 +4078,11 @@ const _sfc_main$a = {
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_18$4, [
-            createBaseVNode("span", _hoisted_19$3, [
+            createBaseVNode("span", _hoisted_19$4, [
               createBaseVNode("img", {
                 src: unref(data).icons.terra_helmet,
                 alt: ""
-              }, null, 8, _hoisted_20$3)
+              }, null, 8, _hoisted_20$4)
             ]),
             _cache[8] || (_cache[8] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Терра-доспех"),
@@ -4090,12 +4090,12 @@ const _sfc_main$a = {
               createBaseVNode("p", { class: "set-bonus" }, "+4 сердца. Никакие вредные эффекты не действуют: яд, слабость, замедление и другие.")
             ], -1))
           ]),
-          createBaseVNode("article", _hoisted_21$3, [
-            createBaseVNode("span", _hoisted_22$2, [
+          createBaseVNode("article", _hoisted_21$4, [
+            createBaseVNode("span", _hoisted_22$3, [
               createBaseVNode("img", {
                 src: unref(data).icons.celestial_helmet,
                 alt: ""
-              }, null, 8, _hoisted_23$2)
+              }, null, 8, _hoisted_23$3)
             ]),
             _cache[9] || (_cache[9] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Целестиальный доспех"),
@@ -4103,12 +4103,12 @@ const _sfc_main$a = {
               createBaseVNode("p", { class: "set-bonus" }, "+5 сердец, вредные эффекты не действуют, днём под открытым небом — регенерация. Полный комплект раскрывает крылья за спиной.")
             ], -1))
           ]),
-          createBaseVNode("article", _hoisted_24$2, [
-            createBaseVNode("span", _hoisted_25$2, [
+          createBaseVNode("article", _hoisted_24$3, [
+            createBaseVNode("span", _hoisted_25$3, [
               createBaseVNode("img", {
                 src: unref(data).icons.demon_helmet,
                 alt: ""
-              }, null, 8, _hoisted_26$2)
+              }, null, 8, _hoisted_26$3)
             ]),
             _cache[10] || (_cache[10] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Демонический доспех"),
@@ -4123,7 +4123,7 @@ const _sfc_main$a = {
         _cache[13] || (_cache[13] = createBaseVNode("p", { class: "small" }, "Душа лорда остаётся там, где пало Горнило третьего испытания кузни, — одна за победу.", -1)),
         _cache[14] || (_cache[14] = createBaseVNode("h3", null, "Небесная ковка", -1)),
         _cache[15] || (_cache[15] = createBaseVNode("p", null, "Небесные клинки куют у алтаря Небесного храма: небесные осколки, Перо серафима и свой взнос. Золотой феникс вырастает из Сумрачной секиры, Призрачный страж лежит в сокровищнице Проклятого замка, Солнцестояние — в сокровищницах бастионов.", -1)),
-        createBaseVNode("div", _hoisted_27$2, [
+        createBaseVNode("div", _hoisted_27$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Небесный храм"), (e, i) => {
             return openBlock(), createBlock(_sfc_main$s, {
               key: i,
@@ -4140,7 +4140,7 @@ const _sfc_main$a = {
           createBaseVNode("b", null, "Стражем безлунья"),
           createTextVNode(": его стая кружит рядом, пока вы не укажете ей цель взглядом.")
         ], -1)),
-        createBaseVNode("div", _hoisted_28$2, [
+        createBaseVNode("div", _hoisted_28$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Тёмный храм"), (e, i) => {
             return openBlock(), createBlock(_sfc_main$s, {
               key: i,
@@ -4151,7 +4151,7 @@ const _sfc_main$a = {
         ]),
         _cache[18] || (_cache[18] = createBaseVNode("h3", null, "Ковка в джунглях", -1)),
         _cache[19] || (_cache[19] = createBaseVNode("p", null, "Эти клинки куёт алтарь Храма джунглей.", -1)),
-        createBaseVNode("div", _hoisted_29$2, [
+        createBaseVNode("div", _hoisted_29$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Храм джунглей"), (e, i) => {
             return openBlock(), createBlock(_sfc_main$s, {
               key: i,
@@ -4237,9 +4237,9 @@ const _hoisted_15$4 = { class: "atlas-ruler right" };
 const _hoisted_16$4 = ["y1", "y2"];
 const _hoisted_17$4 = ["y"];
 const _hoisted_18$3 = ["href"];
-const _hoisted_19$2 = ["transform"];
-const _hoisted_20$2 = ["href"];
-const _hoisted_21$2 = {
+const _hoisted_19$3 = ["transform"];
+const _hoisted_20$3 = ["href"];
+const _hoisted_21$3 = {
   y: "40",
   class: "pin-label"
 };
@@ -4516,9 +4516,9 @@ const _sfc_main$8 = {
                     width: "22",
                     height: "22",
                     class: "pin-icon"
-                  }, null, 8, _hoisted_20$2),
-                  createBaseVNode("text", _hoisted_21$2, toDisplayString(p.name), 1)
-                ], 8, _hoisted_19$2)
+                  }, null, 8, _hoisted_20$3),
+                  createBaseVNode("text", _hoisted_21$3, toDisplayString(p.name), 1)
+                ], 8, _hoisted_19$3)
               ], 12, _hoisted_18$3);
             }), 64))
           ]))
@@ -4555,32 +4555,32 @@ const _hoisted_15$3 = { class: "sanctum-body" };
 const _hoisted_16$3 = { class: "sanctum-info" };
 const _hoisted_17$3 = { class: "kv" };
 const _hoisted_18$2 = { class: "inline-icons" };
-const _hoisted_19$1 = ["src"];
-const _hoisted_20$1 = ["src"];
-const _hoisted_21$1 = { class: "boss" };
-const _hoisted_22$1 = {
+const _hoisted_19$2 = ["src"];
+const _hoisted_20$2 = ["src"];
+const _hoisted_21$2 = { class: "boss" };
+const _hoisted_22$2 = {
   class: "sanctum",
   id: "temple"
 };
-const _hoisted_23$1 = ["src"];
-const _hoisted_24$1 = { class: "sanctum-body" };
-const _hoisted_25$1 = { class: "sanctum-info" };
-const _hoisted_26$1 = { class: "kv" };
-const _hoisted_27$1 = { class: "inline-icons" };
-const _hoisted_28$1 = ["src"];
-const _hoisted_29$1 = ["src"];
-const _hoisted_30$1 = { class: "inline-icons" };
-const _hoisted_31 = ["src"];
-const _hoisted_32 = { class: "boss" };
-const _hoisted_33 = {
+const _hoisted_23$2 = ["src"];
+const _hoisted_24$2 = { class: "sanctum-body" };
+const _hoisted_25$2 = { class: "sanctum-info" };
+const _hoisted_26$2 = { class: "kv" };
+const _hoisted_27$2 = { class: "inline-icons" };
+const _hoisted_28$2 = ["src"];
+const _hoisted_29$2 = ["src"];
+const _hoisted_30$2 = { class: "inline-icons" };
+const _hoisted_31$1 = ["src"];
+const _hoisted_32$1 = { class: "boss" };
+const _hoisted_33$1 = {
   class: "sanctum",
   id: "jungle"
 };
-const _hoisted_34 = ["src"];
-const _hoisted_35 = { class: "sanctum-body" };
-const _hoisted_36 = { class: "sanctum-info" };
-const _hoisted_37 = { class: "kv" };
-const _hoisted_38 = { class: "inline-icons" };
+const _hoisted_34$1 = ["src"];
+const _hoisted_35$1 = { class: "sanctum-body" };
+const _hoisted_36$1 = { class: "sanctum-info" };
+const _hoisted_37$1 = { class: "kv" };
+const _hoisted_38$1 = { class: "inline-icons" };
 const _hoisted_39 = ["src"];
 const _hoisted_40 = ["src"];
 const _hoisted_41 = { class: "boss" };
@@ -4853,18 +4853,18 @@ const _sfc_main$7 = {
                     createBaseVNode("img", {
                       src: unref(data).icons.soul_shard,
                       alt: ""
-                    }, null, 8, _hoisted_19$1),
+                    }, null, 8, _hoisted_19$2),
                     _cache[9] || (_cache[9] = createTextVNode("Осколки души · ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.forge_heart,
                       alt: ""
-                    }, null, 8, _hoisted_20$1),
+                    }, null, 8, _hoisted_20$2),
                     _cache[10] || (_cache[10] = createTextVNode("Сердце кузни", -1))
                   ])
                 ])
               ])
             ]),
-            createBaseVNode("div", _hoisted_21$1, [
+            createBaseVNode("div", _hoisted_21$2, [
               createVNode(_sfc_main$9, {
                 name: "Горнило, кузнец Преисподней",
                 colour: "red"
@@ -4873,7 +4873,7 @@ const _sfc_main$7 = {
             ])
           ])
         ]),
-        createBaseVNode("article", _hoisted_22$1, [
+        createBaseVNode("article", _hoisted_22$2, [
           createBaseVNode("figure", null, [
             _cache[15] || (_cache[15] = createBaseVNode("span", {
               class: "figure-title",
@@ -4882,46 +4882,46 @@ const _sfc_main$7 = {
             createBaseVNode("img", {
               src: unref(data).images.temple,
               alt: "Небесный храм: вид снаружи, разрез и план"
-            }, null, 8, _hoisted_23$1),
+            }, null, 8, _hoisted_23$2),
             _cache[16] || (_cache[16] = createBaseVNode("figcaption", null, "Снаружи · разрез · план", -1))
           ]),
-          createBaseVNode("div", _hoisted_24$1, [
-            createBaseVNode("div", _hoisted_25$1, [
+          createBaseVNode("div", _hoisted_24$2, [
+            createBaseVNode("div", _hoisted_25$2, [
               _cache[24] || (_cache[24] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Небесный храм"),
                 createBaseVNode("span", { class: "pill" }, "верхний мир")
               ], -1)),
-              createBaseVNode("dl", _hoisted_26$1, [
+              createBaseVNode("dl", _hoisted_26$2, [
                 _cache[23] || (_cache[23] = createStaticVNode("<div><dt>Где</dt><dd>летающий остров высоко в небе</dd></div><div><dt>Внутри</dt><dd>колоннада, неф с колокольнями и ротонда с алтарём</dd></div><div><dt>Путь наверх</dt><dd>поток ветра у Врат ветра</dd></div><div><dt>Стража</dt><dd>поборники в золоте и зимогоры — каждый третий; при зачистке поборников на двух меньше, и бьют они на 4 слабее; зимогор стреляет раз в 0,7 секунды</dd></div><div><dt>Алтарь</dt><dd>испытания, ковка, заточка и пробуждение небесных клинков</dd></div>", 5)),
                 createBaseVNode("div", null, [
                   _cache[19] || (_cache[19] = createBaseVNode("dt", null, "Добыча", -1)),
-                  createBaseVNode("dd", _hoisted_27$1, [
+                  createBaseVNode("dd", _hoisted_27$2, [
                     createBaseVNode("img", {
                       src: unref(data).icons.celestial_shard,
                       alt: ""
-                    }, null, 8, _hoisted_28$1),
+                    }, null, 8, _hoisted_28$2),
                     _cache[17] || (_cache[17] = createTextVNode("Небесные осколки · ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.seraph_feather,
                       alt: ""
-                    }, null, 8, _hoisted_29$1),
+                    }, null, 8, _hoisted_29$2),
                     _cache[18] || (_cache[18] = createTextVNode("Перо серафима", -1))
                   ])
                 ]),
                 createBaseVNode("div", null, [
                   _cache[22] || (_cache[22] = createBaseVNode("dt", null, "Печать ночи", -1)),
-                  createBaseVNode("dd", _hoisted_30$1, [
+                  createBaseVNode("dd", _hoisted_30$2, [
                     createBaseVNode("img", {
                       src: unref(data).icons.night_seal,
                       alt: ""
-                    }, null, 8, _hoisted_31),
+                    }, null, 8, _hoisted_31$1),
                     _cache[20] || (_cache[20] = createTextVNode("куётся у алтаря на 3-й форме; сломанная в храме — срывает крышу и призывает ", -1)),
                     _cache[21] || (_cache[21] = createBaseVNode("a", { href: "#tribunal" }, "Небесного Трибунала", -1))
                   ])
                 ])
               ])
             ]),
-            createBaseVNode("div", _hoisted_32, [
+            createBaseVNode("div", _hoisted_32$1, [
               createVNode(_sfc_main$9, {
                 name: "Серафим Падшего Рассвета",
                 colour: "white"
@@ -4930,7 +4930,7 @@ const _sfc_main$7 = {
             ])
           ])
         ]),
-        createBaseVNode("article", _hoisted_33, [
+        createBaseVNode("article", _hoisted_33$1, [
           createBaseVNode("figure", null, [
             _cache[26] || (_cache[26] = createBaseVNode("span", {
               class: "figure-title",
@@ -4939,20 +4939,20 @@ const _sfc_main$7 = {
             createBaseVNode("img", {
               src: unref(data).images.jungle,
               alt: "Храм джунглей: вид снаружи, разрез и план"
-            }, null, 8, _hoisted_34),
+            }, null, 8, _hoisted_34$1),
             _cache[27] || (_cache[27] = createBaseVNode("figcaption", null, "Снаружи · разрез · план", -1))
           ]),
-          createBaseVNode("div", _hoisted_35, [
-            createBaseVNode("div", _hoisted_36, [
+          createBaseVNode("div", _hoisted_35$1, [
+            createBaseVNode("div", _hoisted_36$1, [
               _cache[32] || (_cache[32] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Храм джунглей"),
                 createBaseVNode("span", { class: "pill" }, "джунгли")
               ], -1)),
-              createBaseVNode("dl", _hoisted_37, [
+              createBaseVNode("dl", _hoisted_37$1, [
                 _cache[31] || (_cache[31] = createStaticVNode("<div><dt>Где</dt><dd>обнесённый стеной храм на поляне в джунглях: зал колонн, двор для игры в мяч и пирамида, на вершине которой растёт огромное Древо. На крышах — зубцы, ажурные гребни, маленькие святилища с нефритовыми идолами, бассейны с лилиями и деревья, на стенах двора — храмики-колоннады</dd></div><div><dt>Внутри</dt><dd>зал колонн со стражей → двор-арена под открытым небом, с каменными кольцами в стенах и мозаикой на полу → врата под каменной маской → зал алтаря, куда свисают корни Древа. На вершину к Древу ведёт лестница с задней стороны пирамиды</dd></div><div><dt>Стража</dt><dd>болотники, пещерные пауки, пауки, ведьмы</dd></div><div><dt>Алтарь</dt><dd>испытания, ковка Терра-блейда и эволюция в Энигму, ключи Забытого мира, заточка и пробуждение терра-клинков, третья форма Терра крови за Терра-сущность</dd></div>", 4)),
                 createBaseVNode("div", null, [
                   _cache[30] || (_cache[30] = createBaseVNode("dt", null, "Добыча", -1)),
-                  createBaseVNode("dd", _hoisted_38, [
+                  createBaseVNode("dd", _hoisted_38$1, [
                     createBaseVNode("img", {
                       src: unref(data).icons.jungle_shard,
                       alt: ""
@@ -5724,33 +5724,33 @@ const _hoisted_17$1 = {
   href: "#w-soul_shard"
 };
 const _hoisted_18$1 = ["src"];
-const _hoisted_19 = {
+const _hoisted_19$1 = {
   class: "raid-prize",
   href: "#w-wither_soul"
 };
-const _hoisted_20 = ["src"];
-const _hoisted_21 = {
+const _hoisted_20$1 = ["src"];
+const _hoisted_21$1 = {
   class: "raid-prize",
   href: "#w-fire_pouch"
 };
-const _hoisted_22 = ["src"];
-const _hoisted_23 = { class: "raid-rare" };
-const _hoisted_24 = {
+const _hoisted_22$1 = ["src"];
+const _hoisted_23$1 = { class: "raid-rare" };
+const _hoisted_24$1 = {
   class: "raid-prize rare",
   href: "#w-crimson"
 };
-const _hoisted_25 = ["src"];
-const _hoisted_26 = {
+const _hoisted_25$1 = ["src"];
+const _hoisted_26$1 = {
   class: "raid-prize rare",
   href: "#w-sky_harp"
 };
-const _hoisted_27 = ["src"];
-const _hoisted_28 = {
+const _hoisted_27$1 = ["src"];
+const _hoisted_28$1 = {
   class: "raid-prize rare",
   href: "#w-sower"
 };
-const _hoisted_29 = ["src"];
-const _hoisted_30 = { class: "tbl" };
+const _hoisted_29$1 = ["src"];
+const _hoisted_30$1 = { class: "tbl" };
 const _sfc_main$5 = {
   __name: "PiglinRaidSection",
   setup(__props) {
@@ -5912,21 +5912,21 @@ const _sfc_main$5 = {
                 createBaseVNode("small", null, "с каждого моба войска; хоглины не в счёт")
               ], -1))
             ]),
-            createBaseVNode("a", _hoisted_19, [
+            createBaseVNode("a", _hoisted_19$1, [
               createBaseVNode("img", {
                 src: icon("wither_soul"),
                 alt: ""
-              }, null, 8, _hoisted_20),
+              }, null, 8, _hoisted_20$1),
               _cache[13] || (_cache[13] = createBaseVNode("span", null, [
                 createBaseVNode("b", null, "Душа Иссушителя"),
                 createBaseVNode("small", null, "с иссушителя — всегда")
               ], -1))
             ]),
-            createBaseVNode("a", _hoisted_21, [
+            createBaseVNode("a", _hoisted_21$1, [
               createBaseVNode("img", {
                 src: icon("fire_pouch"),
                 alt: ""
-              }, null, 8, _hoisted_22),
+              }, null, 8, _hoisted_22$1),
               _cache[14] || (_cache[14] = createBaseVNode("span", null, [
                 createBaseVNode("b", null, "Огненный мешочек"),
                 createBaseVNode("small", null, "каждому участнику победы — по 5")
@@ -5934,39 +5934,39 @@ const _sfc_main$5 = {
             ])
           ]),
           _cache[20] || (_cache[20] = createBaseVNode("p", { class: "small" }, "Участник — тот, кто был в 300 блоках от базы, пока шёл рейд, или бил войско. Каждый получает 5 мешочков; кто был не в сети, получит их, когда зайдёт. Мешочек открывается правым кликом; каждая строка разыгрывается отдельно, пустым он не бывает.", -1)),
-          createBaseVNode("div", _hoisted_23, [
-            createBaseVNode("a", _hoisted_24, [
+          createBaseVNode("div", _hoisted_23$1, [
+            createBaseVNode("a", _hoisted_24$1, [
               createBaseVNode("img", {
                 src: icon("crimson"),
                 alt: ""
-              }, null, 8, _hoisted_25),
+              }, null, 8, _hoisted_25$1),
               _cache[15] || (_cache[15] = createBaseVNode("span", null, [
                 createBaseVNode("b", null, "Кримсон"),
                 createBaseVNode("small", null, "0,5% — главный приз мешочка")
               ], -1))
             ]),
-            createBaseVNode("a", _hoisted_26, [
+            createBaseVNode("a", _hoisted_26$1, [
               createBaseVNode("img", {
                 src: icon("sky_harp"),
                 alt: ""
-              }, null, 8, _hoisted_27),
+              }, null, 8, _hoisted_27$1),
               _cache[16] || (_cache[16] = createBaseVNode("span", null, [
                 createBaseVNode("b", null, "Небесная арфа"),
                 createBaseVNode("small", null, "3%")
               ], -1))
             ]),
-            createBaseVNode("a", _hoisted_28, [
+            createBaseVNode("a", _hoisted_28$1, [
               createBaseVNode("img", {
                 src: icon("sower"),
                 alt: ""
-              }, null, 8, _hoisted_29),
+              }, null, 8, _hoisted_29$1),
               _cache[17] || (_cache[17] = createBaseVNode("span", null, [
                 createBaseVNode("b", null, "Сеятель"),
                 createBaseVNode("small", null, "3% — клинок Терра крови с 3-й формы")
               ], -1))
             ])
           ]),
-          createBaseVNode("div", _hoisted_30, [
+          createBaseVNode("div", _hoisted_30$1, [
             createBaseVNode("table", null, [
               _cache[18] || (_cache[18] = createBaseVNode("thead", null, [
                 createBaseVNode("tr", null, [
@@ -6182,10 +6182,42 @@ const _hoisted_11$2 = { class: "tbl forms-table" };
 const _hoisted_12$1 = { scope: "row" };
 const _hoisted_13 = { class: "muted small forms-home" };
 const _hoisted_14 = ["data-label", "innerHTML"];
-const _hoisted_15 = { class: "tbl" };
-const _hoisted_16 = { scope: "row" };
-const _hoisted_17 = { class: "inline-icons" };
-const _hoisted_18 = ["src"];
+const _hoisted_15 = { class: "chipx-groups" };
+const _hoisted_16 = { class: "chipx-strip" };
+const _hoisted_17 = ["title"];
+const _hoisted_18 = ["src", "alt"];
+const _hoisted_19 = { class: "muted small" };
+const _hoisted_20 = { class: "small" };
+const _hoisted_21 = { class: "tbl" };
+const _hoisted_22 = { class: "tbl" };
+const _hoisted_23 = { class: "chipx-kinds" };
+const _hoisted_24 = { scope: "row" };
+const _hoisted_25 = ["src"];
+const _hoisted_26 = { class: "chipx-gcol" };
+const _hoisted_27 = { class: "chipx-span" };
+const _hoisted_28 = { class: "chipx-what" };
+const _hoisted_29 = { class: "chipx-abilities" };
+const _hoisted_30 = ["src"];
+const _hoisted_31 = {
+  key: 0,
+  class: "small"
+};
+const _hoisted_32 = {
+  key: 1,
+  class: "small"
+};
+const _hoisted_33 = {
+  key: 2,
+  class: "small"
+};
+const _hoisted_34 = {
+  key: 3,
+  class: "small"
+};
+const _hoisted_35 = { class: "tbl" };
+const _hoisted_36 = { scope: "row" };
+const _hoisted_37 = { class: "inline-icons" };
+const _hoisted_38 = ["src"];
 const _sfc_main$3 = {
   __name: "BloodSection",
   setup(__props) {
@@ -6237,6 +6269,50 @@ const _sfc_main$3 = {
         "—"
       ] }
     ].map((r) => ({ ...r, colour: colourOf(r.id) }));
+    const RARITIES = [
+      { id: "common", title: "обычная", colour: "#b2b2be" },
+      { id: "uncommon", title: "необычная", colour: "#66e05a" },
+      { id: "rare", title: "редкая", colour: "#62aaff" },
+      { id: "epic", title: "эпическая", colour: "#bc74ff" },
+      { id: "legendary", title: "легендарная", colour: "#ffc63c" }
+    ];
+    const chipPic = (kind, rarity) => {
+      var _a;
+      return (_a = data.chips) == null ? void 0 : _a[`${kind}_${rarity}`];
+    };
+    const chipGroups = [
+      { title: "Атака", kind: "attack_damage", note: "урон, скорость, дальность, огонь, молния" },
+      { title: "Защита", kind: "armor", note: "броня, здоровье, регенерация, стойкости" }
+    ];
+    const chipPrices = [
+      ["обычная", "10 деталей, 16 железа", "10 деталей, 16 золота", "—"],
+      ["необычная", "20 деталей, 32 железа", "20 деталей, 32 золота", "40 деталей, 16 алмазов"],
+      ["редкая", "40 деталей, 64 железа", "40 деталей, 64 золота", "80 деталей, 32 алмаза"],
+      ["эпическая", "80 деталей, 128 железа", "80 деталей, 128 золота", "160 деталей, 64 алмаза"],
+      ["легендарная", "160 деталей, 256 железа", "160 деталей, 256 золота", "320 деталей, 128 алмазов и незеритовый слиток"]
+    ];
+    const chipKinds = [
+      { kind: "attack_damage", name: "Урон атаки", group: "атака", from: 0, to: 4, what: "+1 / +2 / +3 / +4 / +5 к урону" },
+      { kind: "attack_speed", name: "Скорость атаки", group: "атака", from: 0, to: 4, what: "+5% / +10% / +15% / +20% / +25%" },
+      { kind: "reach", name: "Дальность атаки", group: "атака", from: 2, to: 4, what: "+0,5 / +1 / +1,5 блока" },
+      { kind: "fire", name: "Огонь", group: "атака", from: 1, to: 4, what: "поджигает на 3 / 4 / 5 / 6 с, огонь жжёт ×1 / ×1,5 / ×2 / ×2,5" },
+      { kind: "lightning", name: "Молния", group: "атака", from: 2, to: 4, what: "10% / 20% / 30% — молния в цель, 5 урона" },
+      { kind: "armor", name: "Броня", group: "защита", from: 0, to: 4, what: "+2 / +3 / +4 / +5 / +6 брони" },
+      { kind: "health", name: "Здоровье", group: "защита", from: 0, to: 4, what: "+2 / +3 / +4 / +5 / +6 ❤" },
+      { kind: "regeneration", name: "Регенерация", group: "защита", from: 1, to: 4, what: "+1 / +1,5 / +2 / +3 ❤ каждые 10 с" },
+      { kind: "fire_resistance", name: "Огнестойкость", group: "защита", from: 1, to: 1, what: "огонь и лава не ранят" },
+      { kind: "poison_resistance", name: "Стойкость к яду", group: "защита", from: 1, to: 1, what: "яд не действует" },
+      { kind: "wither_resistance", name: "Стойкость к иссушению", group: "защита", from: 1, to: 1, what: "иссушение не действует" },
+      { kind: "boots", name: "Реактивные сапоги", group: "способность", from: 3, to: 4, what: "тяга 2,5 / 4 с" },
+      { kind: "drone", name: "Дрон", group: "способность", from: 3, to: 4, what: "лазер 3 / 5 урона, кормит" },
+      { kind: "transport", name: "Транспорт", group: "способность", from: 4, to: 4, what: "лодка-вертолёт на поводке у дрона" },
+      { kind: "phasing", name: "Фазирование", group: "способность", from: 1, to: 4, what: "насквозь каждая 5-я / 4-я / 3-я / 2-я атака" }
+    ].map((k) => ({
+      ...k,
+      pic: chipPic(k.kind, RARITIES[k.from].id),
+      span: k.from === k.to ? `только ${RARITIES[k.from].title}` : `${RARITIES[k.from].title} — ${RARITIES[k.to].title}`
+    }));
+    const abilityChips = ["boots", "drone", "transport", "phasing"].map((k) => chipKinds.find((c) => c.kind === k)).map((c) => ({ ...c, pic: chipPic(c.kind, RARITIES[c.to].id) }));
     const icon = (id) => {
       var _a;
       return (_a = data.items.find((i) => i.id === id)) == null ? void 0 : _a.icon;
@@ -6265,7 +6341,7 @@ const _sfc_main$3 = {
           ])]),
           _: 1
         }),
-        _cache[8] || (_cache[8] = createStaticVNode("<h3 data-v-de83cc6d>Клинки крови</h3><p data-v-de83cc6d>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-de83cc6d>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-de83cc6d>четвёртой форме</b>; корона Терра крови — <b data-v-de83cc6d>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-de83cc6d>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-de83cc6d>две короны</b>: <b data-v-de83cc6d>Империум</b> — с четвёртой формы, <b data-v-de83cc6d>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
+        _cache[14] || (_cache[14] = createStaticVNode("<h3 data-v-d0ae32b6>Клинки крови</h3><p data-v-d0ae32b6>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-d0ae32b6>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-d0ae32b6>четвёртой форме</b>; корона Терра крови — <b data-v-d0ae32b6>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-d0ae32b6>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-d0ae32b6>две короны</b>: <b data-v-d0ae32b6>Империум</b> — с четвёртой формы, <b data-v-d0ae32b6>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
         createBaseVNode("div", _hoisted_2$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(data).blood, (b) => {
             return openBlock(), createElementBlock("article", {
@@ -6365,12 +6441,157 @@ const _sfc_main$3 = {
           ]),
           _cache[6] || (_cache[6] = createBaseVNode("p", { class: "small muted" }, "Сменить кровь (снова с 1-й формы) можно у алтаря святилища новой крови за 20 его осколков — кроме ночной, бездны и техноорганической.", -1))
         ]),
-        _cache[9] || (_cache[9] = createStaticVNode('<p data-v-de83cc6d><b data-v-de83cc6d>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-de83cc6d><b data-v-de83cc6d>Крылья</b> растут не от формы, а от <b data-v-de83cc6d>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — крылья Целестиала: всё это объёмные модели, которые стоят за спиной и поворачиваются вместе с телом. У Демонического доспеха крылья багрово-чёрные, как у элитр. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-de83cc6d>С <b data-v-de83cc6d>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-de83cc6d>Четвёртая форма</b> открывает корону крови и свой <b data-v-de83cc6d>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-de83cc6d>«Четвёртая форма»</a>.</p><h3 data-v-de83cc6d>Дерево родословных</h3>', 4)),
+        _cache[15] || (_cache[15] = createStaticVNode('<p data-v-d0ae32b6><b data-v-d0ae32b6>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-d0ae32b6><b data-v-d0ae32b6>Крылья</b> растут не от формы, а от <b data-v-d0ae32b6>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — крылья Целестиала: всё это объёмные модели, которые стоят за спиной и поворачиваются вместе с телом. У Демонического доспеха крылья багрово-чёрные, как у элитр. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-d0ae32b6>С <b data-v-d0ae32b6>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-d0ae32b6>Четвёртая форма</b> открывает корону крови и свой <b data-v-d0ae32b6>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-d0ae32b6>«Четвёртая форма»</a>.</p><h3 data-v-d0ae32b6>Дерево родословных</h3>', 4)),
         createVNode(_sfc_main$4),
-        _cache[10] || (_cache[10] = createStaticVNode('<p class="small muted" data-v-de83cc6d>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-de83cc6d><b data-v-de83cc6d>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-de83cc6d>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-de83cc6d>короны своей крови</b> (у пепельной — из Империума или Люцифера) и <b data-v-de83cc6d>Чёрной души</b> у алтаря <b data-v-de83cc6d>своего</b> храма — и храм за это <b data-v-de83cc6d>гневается</b>. С носителем бездны <b data-v-de83cc6d>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-de83cc6d>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-de83cc6d><b data-v-de83cc6d>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-de83cc6d>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-de83cc6d>Энцефало-клинок</b>, а затем в <b data-v-de83cc6d>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-de83cc6d>Алтарь фабрики собирает своей крови <b data-v-de83cc6d>призывные машины</b>: медного голема, малого Предвестника и Сборочный купол. В строю одновременно — не больше 10 медных големов и 3 малых Предвестников. Медного голема и малого Предвестника — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-de83cc6d>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-de83cc6d><b data-v-de83cc6d>Медный шахтёр.</b> Дайте своему купленному медному голему (из Призывного медного голема, не из клинка) кирку (ПКМ киркой), потом покажите, что искать, — любой ресурс шахты: алмаз, сырое железо, уголь, слиток, блок руды, а также камень, глубинный сланец, туф, гранит, кальцит, аметист, обсидиан, гравий, глину, в Незере — кварц, незерак, базальт, чернит. Голем уйдёт под землю на 10 минут. Сквозь камень он не видит: роет наугад ходы высотой в блок, спускаясь к глубине этой руды, и замечает только ту руду, что открылась в стене хода или в пещере, — её и выкапывает вместе с жилой. Слышно его, пока он в 15 блоках от вас. Лаву обходит, построенное игроками не ломает. Потом вернётся к вам с полной сумкой — камень в ней тоже. ПКМ пустой рукой — его сумка и кнопки «Снова за…», «Забрать всё», «Отпустить». Кирка решает, что ему по силам: за алмазами — железная и лучше.</p><p class="small" data-v-de83cc6d><b data-v-de83cc6d>Настройки шахтёра</b> — Shift + ПКМ пустой рукой, кнопка «Настройки» в сумке или <b data-v-de83cc6d>Портативный терминал → «Медные шахтёры»</b> (откуда угодно). <b data-v-de83cc6d>Один поход или цикл</b>: в цикле он сдаёт добычу и сам уходит на новую смену за той же рудой, пока три смены подряд не окажутся пустыми. <b data-v-de83cc6d>Добычу — в медный сундук</b>: привяжите любой свой медный сундук — шахтёр подойдёт к нему, откроет крышку и выложит всё, как ванильный медный голем; в режиме «один поход» после этого он ждёт у сундука и в шахту больше не идёт. <b data-v-de83cc6d>Поиск кирки</b>: сломалась — шахтёр обходит сундуки, которые <i data-v-de83cc6d>видит</i> (свои, клана и ничьи, без рентгена), открывает каждый, берёт лучшую кирку и оставляет там старую; «Беречь кирку» меняет её ещё до поломки. А ещё: длина смены (5–20 минут), «Брать камень», рация (слышно везде), <b data-v-de83cc6d>журнал смены</b> (книга с итогами), <b data-v-de83cc6d>факелы</b> в тёмных ходах каждые 8 шагов, <b data-v-de83cc6d>медная нить</b> — его последний ход, видимый только вам, и «Ждать здесь».</p><h3 id="titles" data-v-de83cc6d>Звания</h3><p data-v-de83cc6d>Кто прошёл свою кровь до конца — <b data-v-de83cc6d>последняя форма</b>, <b data-v-de83cc6d>свой доспех целиком</b> и <b data-v-de83cc6d>корона крови</b> в инвентаре, — получает её звание. Весь сервер видит в чате: <i data-v-de83cc6d>«ViRuS стал Королём в Чёрном»</i>, а звание навсегда встаёт перед ником префиксом и переливается цветами редкостей короны и доспеха.</p>', 8)),
+        _cache[16] || (_cache[16] = createStaticVNode('<p class="small muted" data-v-d0ae32b6>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-d0ae32b6><b data-v-d0ae32b6>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-d0ae32b6>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-d0ae32b6>короны своей крови</b> (у пепельной — из Империума или Люцифера) и <b data-v-d0ae32b6>Чёрной души</b> у алтаря <b data-v-d0ae32b6>своего</b> храма — и храм за это <b data-v-d0ae32b6>гневается</b>. С носителем бездны <b data-v-d0ae32b6>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-d0ae32b6>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-d0ae32b6><b data-v-d0ae32b6>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-d0ae32b6>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-d0ae32b6>Энцефало-клинок</b>, а затем в <b data-v-d0ae32b6>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-d0ae32b6>Алтарь фабрики собирает своей крови <b data-v-d0ae32b6>призывные машины</b>: медного голема, малого Предвестника и Сборочный купол. В строю одновременно — не больше 10 медных големов и 3 малых Предвестников. Медного голема и малого Предвестника — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-d0ae32b6>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-d0ae32b6><b data-v-d0ae32b6>Медный шахтёр.</b> Дайте своему купленному медному голему (из Призывного медного голема, не из клинка) кирку (ПКМ киркой), потом покажите, что искать, — любой ресурс шахты: алмаз, сырое железо, уголь, слиток, блок руды, а также камень, глубинный сланец, туф, гранит, кальцит, аметист, обсидиан, гравий, глину, в Незере — кварц, незерак, базальт, чернит. Голем уйдёт под землю на 10 минут. Сквозь камень он не видит: роет наугад ходы высотой в блок, спускаясь к глубине этой руды, и замечает только ту руду, что открылась в стене хода или в пещере, — её и выкапывает вместе с жилой. Слышно его, пока он в 15 блоках от вас. Лаву обходит, построенное игроками не ломает. Потом вернётся к вам с полной сумкой — камень в ней тоже. ПКМ пустой рукой — его сумка и кнопки «Снова за…», «Забрать всё», «Отпустить». Кирка решает, что ему по силам: за алмазами — железная и лучше.</p><p class="small" data-v-d0ae32b6><b data-v-d0ae32b6>Настройки шахтёра</b> — Shift + ПКМ пустой рукой, кнопка «Настройки» в сумке или <b data-v-d0ae32b6>Портативный терминал → «Медные шахтёры»</b> (откуда угодно). <b data-v-d0ae32b6>Один поход или цикл</b>: в цикле он сдаёт добычу и сам уходит на новую смену за той же рудой, пока три смены подряд не окажутся пустыми. <b data-v-d0ae32b6>Добычу — в медный сундук</b>: привяжите любой свой медный сундук — шахтёр подойдёт к нему, откроет крышку и выложит всё, как ванильный медный голем; в режиме «один поход» после этого он ждёт у сундука и в шахту больше не идёт. <b data-v-d0ae32b6>Поиск кирки</b>: сломалась — шахтёр обходит сундуки, которые <i data-v-d0ae32b6>видит</i> (свои, клана и ничьи, без рентгена), открывает каждый, берёт лучшую кирку и оставляет там старую; «Беречь кирку» меняет её ещё до поломки. А ещё: длина смены (5–20 минут), «Брать камень», рация (слышно везде), <b data-v-d0ae32b6>журнал смены</b> (книга с итогами), <b data-v-d0ae32b6>факелы</b> в тёмных ходах каждые 8 шагов, <b data-v-d0ae32b6>медная нить</b> — его последний ход, видимый только вам, и «Ждать здесь».</p><h3 id="chips" data-v-d0ae32b6>Чипы технокрови</h3><p data-v-d0ae32b6>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-d0ae32b6>чипы</b>. Каждая форма открывает <b data-v-d0ae32b6>гнездо</b>: на первой — одно, на второй — два, на третьей — три, на четвёртой — четыре. Чипы собирают и улучшают только у <b data-v-d0ae32b6>терминала Древней фабрики</b> или в <b data-v-d0ae32b6>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-d0ae32b6>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-d0ae32b6>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 8)),
         createBaseVNode("div", _hoisted_15, [
+          (openBlock(), createElementBlock(Fragment, null, renderList(chipGroups, (g) => {
+            return createBaseVNode("figure", {
+              key: g.kind,
+              class: "chipx-group"
+            }, [
+              createBaseVNode("div", _hoisted_16, [
+                (openBlock(), createElementBlock(Fragment, null, renderList(RARITIES, (r) => {
+                  return createBaseVNode("span", {
+                    key: r.id,
+                    class: "chipx-cell",
+                    title: r.title
+                  }, [
+                    chipPic(g.kind, r.id) ? (openBlock(), createElementBlock("img", {
+                      key: 0,
+                      src: chipPic(g.kind, r.id),
+                      alt: `${g.title}, ${r.title}`,
+                      class: "chipx-pic"
+                    }, null, 8, _hoisted_18)) : createCommentVNode("", true)
+                  ], 8, _hoisted_17);
+                }), 64))
+              ]),
+              createBaseVNode("figcaption", null, [
+                createBaseVNode("b", null, toDisplayString(g.title), 1),
+                _cache[7] || (_cache[7] = createTextVNode()),
+                createBaseVNode("span", _hoisted_19, "— " + toDisplayString(g.note) + ": все чипы группы выглядят одинаково, с редкостью меняется только фон", 1)
+              ])
+            ]);
+          }), 64))
+        ]),
+        _cache[17] || (_cache[17] = createBaseVNode("p", { class: "small" }, [
+          createTextVNode("Два одинаковых чипа не встают: необычное и эпическое здоровье вместе — нельзя, броня и здоровье — можно. "),
+          createBaseVNode("b", null, "Способность — только одна."),
+          createTextVNode(" Снятый чип забирает своё сразу: дрон улетает, лодка исчезает.")
+        ], -1)),
+        createBaseVNode("p", _hoisted_20, [
+          _cache[8] || (_cache[8] = createTextVNode("Редкости — ", -1)),
+          (openBlock(), createElementBlock(Fragment, null, renderList(RARITIES, (r, i) => {
+            return createBaseVNode("span", {
+              key: r.id
+            }, [
+              createBaseVNode("span", {
+                style: normalizeStyle({ color: r.colour })
+              }, toDisplayString(r.title), 5),
+              createTextVNode(toDisplayString(i + 1 === RARITIES.length ? "" : ", "), 1)
+            ]);
+          }), 64)),
+          _cache[9] || (_cache[9] = createTextVNode(". Каждая следующая вдвое дороже предыдущей; улучшение до редкости стоит столько же, сколько чип этой редкости. Детали — древние детали фабрики.", -1))
+        ]),
+        createBaseVNode("div", _hoisted_21, [
           createBaseVNode("table", null, [
-            _cache[7] || (_cache[7] = createBaseVNode("thead", null, [
+            _cache[10] || (_cache[10] = createBaseVNode("thead", null, [
+              createBaseVNode("tr", null, [
+                createBaseVNode("th", null, "Редкость"),
+                createBaseVNode("th", null, "Атака"),
+                createBaseVNode("th", null, "Защита"),
+                createBaseVNode("th", null, "Способность")
+              ])
+            ], -1)),
+            createBaseVNode("tbody", null, [
+              (openBlock(), createElementBlock(Fragment, null, renderList(chipPrices, (row, i) => {
+                return createBaseVNode("tr", { key: i }, [
+                  createBaseVNode("th", {
+                    scope: "row",
+                    style: normalizeStyle({ color: RARITIES[i].colour })
+                  }, toDisplayString(row[0]), 5),
+                  createBaseVNode("td", null, toDisplayString(row[1]), 1),
+                  createBaseVNode("td", null, toDisplayString(row[2]), 1),
+                  createBaseVNode("td", {
+                    class: normalizeClass({ none: row[3] === "—" })
+                  }, toDisplayString(row[3]), 3)
+                ]);
+              }), 64))
+            ])
+          ])
+        ]),
+        createBaseVNode("div", _hoisted_22, [
+          createBaseVNode("table", _hoisted_23, [
+            _cache[11] || (_cache[11] = createBaseVNode("thead", null, [
+              createBaseVNode("tr", null, [
+                createBaseVNode("th", null, "Чип"),
+                createBaseVNode("th", { class: "chipx-gcol" }, "Группа"),
+                createBaseVNode("th", null, "Редкости"),
+                createBaseVNode("th", null, "По редкостям, от первой")
+              ])
+            ], -1)),
+            createBaseVNode("tbody", null, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chipKinds), (k) => {
+                return openBlock(), createElementBlock("tr", {
+                  key: k.kind
+                }, [
+                  createBaseVNode("th", _hoisted_24, [
+                    k.pic ? (openBlock(), createElementBlock("img", {
+                      key: 0,
+                      src: k.pic,
+                      alt: "",
+                      class: "chipx-pic chipx-small"
+                    }, null, 8, _hoisted_25)) : createCommentVNode("", true),
+                    createTextVNode(toDisplayString(k.name), 1)
+                  ]),
+                  createBaseVNode("td", _hoisted_26, toDisplayString(k.group), 1),
+                  createBaseVNode("td", _hoisted_27, toDisplayString(k.span), 1),
+                  createBaseVNode("td", _hoisted_28, toDisplayString(k.what), 1)
+                ]);
+              }), 128))
+            ])
+          ])
+        ]),
+        _cache[18] || (_cache[18] = createBaseVNode("p", { class: "small muted" }, "Огонь и молния срабатывают от удара в ближнем бою; удары способностей их не будят.", -1)),
+        createBaseVNode("div", _hoisted_29, [
+          (openBlock(true), createElementBlock(Fragment, null, renderList(unref(abilityChips), (c) => {
+            return openBlock(), createElementBlock("article", {
+              key: c.kind,
+              class: "chipx-ability"
+            }, [
+              c.pic ? (openBlock(), createElementBlock("img", {
+                key: 0,
+                src: c.pic,
+                alt: "",
+                class: "chipx-pic"
+              }, null, 8, _hoisted_30)) : createCommentVNode("", true),
+              createBaseVNode("div", null, [
+                createBaseVNode("h4", null, toDisplayString(c.name), 1),
+                c.kind === "boots" ? (openBlock(), createElementBlock("p", _hoisted_31, "Прыгните, в воздухе нажмите прыжок ещё раз и держите — из-под ног бьёт огонь, сапоги поднимают, разгоняясь до 10 блоков/с, WASD ведут. Тяга — 2,5 секунды (у легендарных — 4); тратится, только пока сапоги работают, и заряжается всё остальное время. Шкала — над хотбаром.")) : c.kind === "drone" ? (openBlock(), createElementBlock("p", _hoisted_32, "Квадрокоптер над левым плечом. Раз в 8 секунд возвращает деление голода, раз в 1,5 секунды бьёт красным лазером ближайшего враждебного моба в 10 блоках — 3 урона (легендарный — 5). Убить его нельзя.")) : c.kind === "transport" ? (openBlock(), createElementBlock("p", _hoisted_33, [..._cache[12] || (_cache[12] = [
+                  createTextVNode("Пустой рукой держите ПКМ по блоку ", -1),
+                  createBaseVNode("b", null, "4 секунды", -1),
+                  createTextVNode(" — внизу заполняется шкала. Прилетает дрон, на поводке у него двухместная лодка. Первый севший — пилот: WASD — куда смотрите, вдвое быстрее счастливого гаста; ПКМ или пробел — вверх, Shift — вниз. Выйти можно только у земли или на воде. Лодка исчезает, если снять чип или выйти из игры.", -1)
+                ])])) : (openBlock(), createElementBlock("p", _hoisted_34, "Каждая N-я атака по вам — удар или снаряд — проходит насквозь: ни урона, ни отбрасывания. Необычный чип — каждая 5-я, редкий — 4-я, эпический — 3-я, легендарный — 2-я."))
+              ])
+            ]);
+          }), 128))
+        ]),
+        _cache[19] || (_cache[19] = createBaseVNode("p", { class: "small muted" }, "Легендарная способность, собранная или улучшенная, требует ещё и незеритовый слиток. Транспорт бывает только легендарным.", -1)),
+        _cache[20] || (_cache[20] = createBaseVNode("h3", { id: "titles" }, "Звания", -1)),
+        _cache[21] || (_cache[21] = createBaseVNode("p", null, [
+          createTextVNode("Кто прошёл свою кровь до конца — "),
+          createBaseVNode("b", null, "последняя форма"),
+          createTextVNode(", "),
+          createBaseVNode("b", null, "свой доспех целиком"),
+          createTextVNode(" и "),
+          createBaseVNode("b", null, "корона крови"),
+          createTextVNode(" в инвентаре, — получает её звание. Весь сервер видит в чате: "),
+          createBaseVNode("i", null, "«ViRuS стал Королём в Чёрном»"),
+          createTextVNode(", а звание навсегда встаёт перед ником префиксом и переливается цветами редкостей короны и доспеха.")
+        ], -1)),
+        createBaseVNode("div", _hoisted_35, [
+          createBaseVNode("table", null, [
+            _cache[13] || (_cache[13] = createBaseVNode("thead", null, [
               createBaseVNode("tr", null, [
                 createBaseVNode("th", null, "Звание"),
                 createBaseVNode("th", null, "Кровь"),
@@ -6384,7 +6605,7 @@ const _sfc_main$3 = {
                 return openBlock(), createElementBlock("tr", {
                   key: t.name
                 }, [
-                  createBaseVNode("th", _hoisted_16, [
+                  createBaseVNode("th", _hoisted_36, [
                     createBaseVNode("span", {
                       class: "btitle",
                       style: normalizeStyle(t.style)
@@ -6396,12 +6617,12 @@ const _sfc_main$3 = {
                     }, null, 8, ["colour"]),
                     createTextVNode(toDisplayString(t.line.title), 1)
                   ]),
-                  createBaseVNode("td", _hoisted_17, [
+                  createBaseVNode("td", _hoisted_37, [
                     t.icon ? (openBlock(), createElementBlock("img", {
                       key: 0,
                       src: t.icon,
                       alt: ""
-                    }, null, 8, _hoisted_18)) : createCommentVNode("", true),
+                    }, null, 8, _hoisted_38)) : createCommentVNode("", true),
                     createTextVNode(toDisplayString((_a = t.item) == null ? void 0 : _a.name), 1)
                   ]),
                   createBaseVNode("td", null, toDisplayString(t.armour), 1)
@@ -6410,12 +6631,12 @@ const _sfc_main$3 = {
             ])
           ])
         ]),
-        _cache[11] || (_cache[11] = createStaticVNode('<p class="small muted" data-v-de83cc6d>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-de83cc6d>Путеводитель</h3><p data-v-de83cc6d>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-de83cc6d><table data-v-de83cc6d><thead data-v-de83cc6d><tr data-v-de83cc6d><th data-v-de83cc6d>Голос</th><th data-v-de83cc6d>Какой</th><th data-v-de83cc6d>Что знает</th></tr></thead><tbody data-v-de83cc6d><tr data-v-de83cc6d><td data-v-de83cc6d>Путеводитель</td><td data-v-de83cc6d>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-de83cc6d>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-de83cc6d><td data-v-de83cc6d>ZorahM-GPT</td><td data-v-de83cc6d>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-de83cc6d>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-de83cc6d><td data-v-de83cc6d>Наблюдатель</td><td data-v-de83cc6d>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-de83cc6d>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-de83cc6d>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-de83cc6d>Книги</h3><p data-v-de83cc6d>Выбрав кровь, игрок получает <b data-v-de83cc6d>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-de83cc6d>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
+        _cache[22] || (_cache[22] = createStaticVNode('<p class="small muted" data-v-d0ae32b6>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-d0ae32b6>Путеводитель</h3><p data-v-d0ae32b6>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-d0ae32b6><table data-v-d0ae32b6><thead data-v-d0ae32b6><tr data-v-d0ae32b6><th data-v-d0ae32b6>Голос</th><th data-v-d0ae32b6>Какой</th><th data-v-d0ae32b6>Что знает</th></tr></thead><tbody data-v-d0ae32b6><tr data-v-d0ae32b6><td data-v-d0ae32b6>Путеводитель</td><td data-v-d0ae32b6>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-d0ae32b6>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-d0ae32b6><td data-v-d0ae32b6>ZorahM-GPT</td><td data-v-d0ae32b6>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-d0ae32b6>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-d0ae32b6><td data-v-d0ae32b6>Наблюдатель</td><td data-v-d0ae32b6>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-d0ae32b6>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-d0ae32b6>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-d0ae32b6>Книги</h3><p data-v-d0ae32b6>Выбрав кровь, игрок получает <b data-v-d0ae32b6>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-d0ae32b6>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
       ]);
     };
   }
 };
-const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-de83cc6d"]]);
+const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-d0ae32b6"]]);
 const _hoisted_1$2 = { id: "trophies" };
 const _hoisted_2$2 = {
   class: "filters",

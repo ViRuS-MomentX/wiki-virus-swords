@@ -4,29 +4,73 @@
 .islot-cell .spin-icon { position: relative; z-index: 1;
 }
 
-.forms-table td[data-v-de83cc6d] { font-size: .88em; line-height: 1.35; vertical-align: top; min-width: 9em;
+.forms-table td[data-v-d0ae32b6] { font-size: .88em; line-height: 1.35; vertical-align: top; min-width: 9em;
 }
-.forms-table td.none[data-v-de83cc6d] { opacity: .45; text-align: center;
+.forms-table td.none[data-v-d0ae32b6] { opacity: .45; text-align: center;
 }
-.forms-table th[scope=row][data-v-de83cc6d] { white-space: nowrap; vertical-align: top;
+.forms-table th[scope=row][data-v-d0ae32b6] { white-space: nowrap; vertical-align: top;
 }
-.forms-home[data-v-de83cc6d] { display: block; font-weight: normal; margin-top: .15em;
+.forms-home[data-v-d0ae32b6] { display: block; font-weight: normal; margin-top: .15em;
+}
+/* The chips: pixel pictures, kept sharp. */
+.chipx-pic[data-v-d0ae32b6] { image-rendering: pixelated; width: 48px; height: 48px; display: block;
+}
+.chipx-small[data-v-d0ae32b6] { width: 28px; height: 28px; display: inline-block; vertical-align: middle; margin-right: .45em;
+}
+.chipx-groups[data-v-d0ae32b6] { display: flex; flex-wrap: wrap; gap: 14px 28px; margin: .6em 0 .4em;
+}
+.chipx-group[data-v-d0ae32b6] { margin: 0;
+}
+.chipx-strip[data-v-d0ae32b6] { display: flex; gap: 6px;
+}
+.chipx-cell[data-v-d0ae32b6] { display: block; padding: 3px; border-radius: 6px; background: rgba(255,255,255,.05);
+}
+.chipx-group figcaption[data-v-d0ae32b6] { margin-top: .35em; max-width: 22em;
+}
+.chipx-kinds th[scope=row][data-v-d0ae32b6] { white-space: nowrap;
+}
+/* A phone: each chip a card - its name, its rarities, what it gives; the group is plain from the picture. */
+@media (max-width: 720px) {
+.chipx-kinds[data-v-d0ae32b6], .chipx-kinds tbody[data-v-d0ae32b6], .chipx-kinds tr[data-v-d0ae32b6], .chipx-kinds td[data-v-d0ae32b6], .chipx-kinds th[scope=row][data-v-d0ae32b6] { display: block; width: auto;
+}
+.chipx-kinds thead[data-v-d0ae32b6], .chipx-kinds .chipx-gcol[data-v-d0ae32b6] { display: none;
+}
+.chipx-kinds tr[data-v-d0ae32b6] { padding: .55em .2em .65em; border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.chipx-kinds th[scope=row][data-v-d0ae32b6] { white-space: normal; padding-bottom: .2em; min-width: 0; max-width: none; position: static; background: none; box-shadow: none; border-bottom: 0;
+}
+.chipx-kinds td[data-v-d0ae32b6] { border-bottom: 0;
+}
+.chipx-kinds td[data-v-d0ae32b6] { padding: .1em 0 .1em calc(28px + .45em);
+}
+.chipx-kinds .chipx-span[data-v-d0ae32b6] { opacity: .65; font-size: .88em;
+}
+}
+.chipx-abilities[data-v-d0ae32b6] { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: .6em 0;
+}
+.chipx-ability[data-v-d0ae32b6] { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid rgba(63,217,192,.25);
+}
+.chipx-ability h4[data-v-d0ae32b6] { margin: 0 0 .25em; color: #3fd9c0;
+}
+.chipx-ability p[data-v-d0ae32b6] { margin: 0;
+}
+td.none[data-v-d0ae32b6] { opacity: .45;
 }
 /* A phone: each blood a card of its own, its forms one under another, each with its number. */
 @media (max-width: 720px) {
-.forms-table table[data-v-de83cc6d], .forms-table tbody[data-v-de83cc6d], .forms-table tr[data-v-de83cc6d], .forms-table td[data-v-de83cc6d], .forms-table th[scope=row][data-v-de83cc6d] { display: block; width: auto;
+.forms-table table[data-v-d0ae32b6], .forms-table tbody[data-v-d0ae32b6], .forms-table tr[data-v-d0ae32b6], .forms-table td[data-v-d0ae32b6], .forms-table th[scope=row][data-v-d0ae32b6] { display: block; width: auto;
 }
-.forms-table thead[data-v-de83cc6d] { display: none;
+.forms-table thead[data-v-d0ae32b6] { display: none;
 }
-.forms-table tr[data-v-de83cc6d] { padding: .6em .2em .8em; border-bottom: 1px solid rgba(255,255,255,.08);
+.forms-table tr[data-v-d0ae32b6] { padding: .6em .2em .8em; border-bottom: 1px solid rgba(255,255,255,.08);
 }
-.forms-table th[scope=row][data-v-de83cc6d] { white-space: normal; padding-bottom: .3em;
+.forms-table th[scope=row][data-v-d0ae32b6] { white-space: normal; padding-bottom: .3em;
 }
-.forms-table td[data-v-de83cc6d] { min-width: 0; padding: .3em 0 .3em 6.2em; position: relative;
+.forms-table td[data-v-d0ae32b6] { min-width: 0; padding: .3em 0 .3em 6.2em; position: relative;
 }
-.forms-table td[data-v-de83cc6d]::before { content: attr(data-label); position: absolute; left: 0; top: .3em; width: 5.8em; opacity: .6; font-size: .85em;
+.forms-table td[data-v-d0ae32b6]::before { content: attr(data-label); position: absolute; left: 0; top: .3em; width: 5.8em; opacity: .6; font-size: .85em;
 }
-.forms-table td.none[data-v-de83cc6d] { display: none;
+.forms-table td.none[data-v-d0ae32b6] { display: none;
 }
 }
 /*

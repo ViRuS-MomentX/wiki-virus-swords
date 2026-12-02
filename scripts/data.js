@@ -220,6 +220,54 @@ const images = {
   night: "images/places/night.webp",
   castle: "images/places/castle.webp"
 };
+const chips = {
+  armor_common: "images/other/d109e7c879.png",
+  armor_epic: "images/other/4fb40ddf40.png",
+  armor_legendary: "images/other/76f9cf89ac.png",
+  armor_rare: "images/other/6972fb7f91.png",
+  armor_uncommon: "images/other/6ee24b1dc9.png",
+  attack_damage_common: "images/other/2dcffc32c9.png",
+  attack_damage_epic: "images/other/1e269eeda7.png",
+  attack_damage_legendary: "images/other/4e4c143902.png",
+  attack_damage_rare: "images/other/8b7450e527.png",
+  attack_damage_uncommon: "images/other/73e0251212.png",
+  attack_speed_common: "images/other/2dcffc32c9.png",
+  attack_speed_epic: "images/other/1e269eeda7.png",
+  attack_speed_legendary: "images/other/4e4c143902.png",
+  attack_speed_rare: "images/other/8b7450e527.png",
+  attack_speed_uncommon: "images/other/73e0251212.png",
+  boots_epic: "images/other/8b700a6023.png",
+  boots_legendary: "images/other/76e4cfd2e1.png",
+  drone_epic: "images/other/c3a134fec0.png",
+  drone_legendary: "images/other/85b788cccc.png",
+  fire_epic: "images/other/1e269eeda7.png",
+  fire_legendary: "images/other/4e4c143902.png",
+  fire_rare: "images/other/8b7450e527.png",
+  fire_resistance_uncommon: "images/other/6ee24b1dc9.png",
+  fire_uncommon: "images/other/73e0251212.png",
+  health_common: "images/other/d109e7c879.png",
+  health_epic: "images/other/4fb40ddf40.png",
+  health_legendary: "images/other/76f9cf89ac.png",
+  health_rare: "images/other/6972fb7f91.png",
+  health_uncommon: "images/other/6ee24b1dc9.png",
+  lightning_epic: "images/other/1e269eeda7.png",
+  lightning_legendary: "images/other/4e4c143902.png",
+  lightning_rare: "images/other/8b7450e527.png",
+  phasing_epic: "images/other/cd2f4bc7db.png",
+  phasing_legendary: "images/other/7e94be03f3.png",
+  phasing_rare: "images/other/7de8936d95.png",
+  phasing_uncommon: "images/other/200aa6a007.png",
+  poison_resistance_uncommon: "images/other/6ee24b1dc9.png",
+  reach_epic: "images/other/1e269eeda7.png",
+  reach_legendary: "images/other/4e4c143902.png",
+  reach_rare: "images/other/8b7450e527.png",
+  regeneration_epic: "images/other/4fb40ddf40.png",
+  regeneration_legendary: "images/other/76f9cf89ac.png",
+  regeneration_rare: "images/other/6972fb7f91.png",
+  regeneration_uncommon: "images/other/6ee24b1dc9.png",
+  transport_legendary: "images/other/491eb8e3ba.png",
+  wither_resistance_uncommon: "images/other/6ee24b1dc9.png"
+};
 const rarities = [
   {
     "const": "COMMON",
@@ -5325,10 +5373,10 @@ const blood = [
     colour: "#3FD9C0",
     motto: "В ней течёт ток. Металл ей родня.",
     perks: [
-      "Яд не действует; падение ранит вдвое слабее.",
-      "+4 брони; клинки фабрики в ваших руках бьют на 2 сильнее.",
-      "Удар показывает здоровье цели; реактивные сапоги на 2,5 с.",
-      "Режим убийцы ниже половины здоровья: скорость III, таран с взрывом."
+      "Одно гнездо для чипа: урон, защита или способность.",
+      "Гнёзд для чипов — два.",
+      "Гнёзд для чипов — три.",
+      "Гнёзд для чипов — четыре."
     ],
     formless: false,
     sanctum: "Древняя фабрика",
@@ -5774,6 +5822,236 @@ const models = {
       src: "images/models/c28d9c698c.png",
       w: 64,
       h: 64
+    },
+    {
+      src: "images/other/d109e7c879.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4fb40ddf40.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/76f9cf89ac.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6972fb7f91.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/2dcffc32c9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/1e269eeda7.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4e4c143902.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/8b7450e527.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/73e0251212.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/2dcffc32c9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/1e269eeda7.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4e4c143902.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/8b7450e527.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/73e0251212.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/8b700a6023.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/76e4cfd2e1.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/c3a134fec0.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/85b788cccc.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/1e269eeda7.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4e4c143902.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/8b7450e527.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/73e0251212.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/d109e7c879.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4fb40ddf40.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/76f9cf89ac.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6972fb7f91.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/1e269eeda7.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4e4c143902.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/8b7450e527.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/cd2f4bc7db.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/7e94be03f3.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/7de8936d95.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/200aa6a007.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/1e269eeda7.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4e4c143902.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/8b7450e527.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4fb40ddf40.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/76f9cf89ac.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6972fb7f91.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/491eb8e3ba.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
     },
     {
       src: "images/models/f8da73eb88.png",
@@ -6552,6 +6830,11 @@ const models = {
         2,
         2
       ]
+    },
+    {
+      src: "images/models/58f67279e3.png",
+      w: 16,
+      h: 16
     },
     {
       src: "images/models/49f82bca36.png",
@@ -87401,8 +87684,8 @@ const models = {
     },
     crimson: {
       t: [
-        28,
-        29
+        74,
+        75
       ],
       e: [
         [
@@ -88630,7 +88913,7 @@ const models = {
     },
     cutter: {
       t: [
-        30
+        76
       ],
       e: [
         [
@@ -96225,7 +96508,7 @@ const models = {
     },
     demon_slayer: {
       t: [
-        37
+        83
       ],
       e: [
         [
@@ -105640,13 +105923,13 @@ const models = {
     },
     demon_soul: {
       t: [
-        38
+        84
       ],
       g: 1
     },
     demon_will: {
       t: [
-        39
+        85
       ],
       e: [
         [
@@ -116296,7 +116579,7 @@ const models = {
     },
     demonic_cutter: {
       t: [
-        40
+        86
       ],
       e: [
         [
@@ -118950,7 +119233,7 @@ const models = {
     },
     doom: {
       t: [
-        41
+        87
       ],
       e: [
         [
@@ -125635,7 +125918,7 @@ const models = {
     },
     encephalo_blade: {
       t: [
-        32
+        78
       ],
       e: [
         [
@@ -130435,7 +130718,7 @@ const models = {
     },
     encephalo_sword: {
       t: [
-        31
+        77
       ],
       e: [
         [
@@ -133805,7 +134088,7 @@ const models = {
     },
     enigma: {
       t: [
-        42
+        88
       ],
       e: [
         [
@@ -139452,19 +139735,19 @@ const models = {
     },
     fire_pouch: {
       t: [
-        44
+        90
       ],
       g: 1
     },
     forge_heart: {
       t: [
-        45
+        91
       ],
       g: 1
     },
     forgotten_key: {
       t: [
-        46
+        92
       ],
       e: [
         [
@@ -140202,7 +140485,7 @@ const models = {
     },
     forgotten_key_moss: {
       t: [
-        47
+        93
       ],
       e: [
         [
@@ -140940,7 +141223,7 @@ const models = {
     },
     golden_phoenix: {
       t: [
-        64
+        110
       ],
       e: [
         [
@@ -159520,14 +159803,14 @@ const models = {
     },
     harbinger_core: {
       t: [
-        66
+        112
       ],
       g: 1
     },
     hell_essence: {
       t: [
-        67,
-        68
+        113,
+        114
       ],
       e: [
         [
@@ -159947,7 +160230,7 @@ const models = {
     },
     hyperion: {
       t: [
-        69
+        115
       ],
       e: [
         [
@@ -180347,9 +180630,9 @@ const models = {
     },
     imperium: {
       t: [
-        70,
-        71,
-        72
+        116,
+        117,
+        118
       ],
       e: [
         [
@@ -185086,32 +185369,32 @@ const models = {
     },
     jungle_box: {
       t: [
-        73
+        119
       ],
       g: 1
     },
     jungle_heart: {
       t: [
-        74
+        120
       ],
       g: 1
     },
     jungle_shard: {
       t: [
-        75
+        121
       ],
       g: 1
     },
     lord_soul: {
       t: [
-        88
+        134
       ],
       g: 1
     },
     lucifer: {
       t: [
-        89,
-        90
+        135,
+        136
       ],
       e: [
         [
@@ -200831,8 +201114,8 @@ const models = {
     },
     magmoros: {
       t: [
-        28,
-        29
+        74,
+        75
       ],
       e: [
         [
@@ -202680,8 +202963,8 @@ const models = {
     },
     material_destroyer: {
       t: [
-        91,
-        92
+        137,
+        138
       ],
       e: [
         [
@@ -203070,7 +203353,7 @@ const models = {
     },
     moonless_guard: {
       t: [
-        97
+        143
       ],
       e: [
         [
@@ -219638,7 +219921,7 @@ const models = {
     },
     night_fury: {
       t: [
-        98
+        144
       ],
       e: [
         [
@@ -238023,13 +238306,13 @@ const models = {
     },
     night_seal: {
       t: [
-        103
+        149
       ],
       g: 1
     },
     phantom_guard: {
       t: [
-        108
+        154
       ],
       e: [
         [
@@ -251409,13 +251692,13 @@ const models = {
     },
     portable_terminal: {
       t: [
-        109
+        155
       ],
       g: 1
     },
     rebel: {
       t: [
-        110
+        156
       ],
       e: [
         [
@@ -260206,7 +260489,7 @@ const models = {
     },
     requiem: {
       t: [
-        115
+        161
       ],
       e: [
         [
@@ -279108,13 +279391,13 @@ const models = {
     },
     rewind_gear: {
       t: [
-        116
+        162
       ],
       g: 1
     },
     royal_clock: {
       t: [
-        117
+        163
       ],
       e: [
         [
@@ -280091,13 +280374,13 @@ const models = {
     },
     seraph_feather: {
       t: [
-        118
+        164
       ],
       g: 1
     },
     sky_harp: {
       t: [
-        119
+        165
       ],
       e: [
         [
@@ -283361,13 +283644,13 @@ const models = {
     },
     smoke_mushroom: {
       t: [
-        121
+        167
       ],
       g: 1
     },
     solstice: {
       t: [
-        122
+        168
       ],
       e: [
         [
@@ -296357,7 +296640,7 @@ const models = {
     },
     soul_collector: {
       t: [
-        65
+        111
       ],
       e: [
         [
@@ -309997,13 +310280,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        123
+        169
       ],
       g: 1
     },
     sower: {
       t: [
-        124
+        170
       ],
       e: [
         [
@@ -320159,7 +320442,7 @@ const models = {
     },
     sparda: {
       t: [
-        111
+        157
       ],
       e: [
         [
@@ -358295,7 +358578,7 @@ const models = {
     },
     sparda_blade: {
       t: [
-        112
+        158
       ],
       e: [
         [
@@ -384382,7 +384665,7 @@ const models = {
     },
     sparda_guard: {
       t: [
-        113
+        159
       ],
       e: [
         [
@@ -391138,7 +391421,7 @@ const models = {
     },
     sparda_hilt: {
       t: [
-        114
+        160
       ],
       e: [
         [
@@ -396938,8 +397221,8 @@ const models = {
     },
     stars_edge: {
       t: [
-        126,
-        127
+        172,
+        173
       ],
       e: [
         [
@@ -399482,25 +399765,25 @@ const models = {
     },
     tarot_hierophant: {
       t: [
-        128
+        174
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        129
+        175
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        130
+        176
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        131
+        178
       ],
       e: [
         [
@@ -404300,13 +404583,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        134
+        181
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        135
+        182
       ],
       e: [
         [
@@ -410536,8 +410819,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        136,
-        137
+        183,
+        184
       ],
       e: [
         [
@@ -410957,21 +411240,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        139
+        186
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        141
+        188
       ],
       g: 1
     },
     true_excalibur: {
       t: [
-        142,
-        143,
-        144
+        189,
+        190,
+        191
       ],
       e: [
         [
@@ -416046,7 +416329,7 @@ const models = {
     },
     twilight_axe: {
       t: [
-        63
+        109
       ],
       e: [
         [
@@ -429881,7 +430164,7 @@ const models = {
     },
     verdict: {
       t: [
-        145
+        192
       ],
       e: [
         [
@@ -434085,7 +434368,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        146
+        193
       ],
       e: [
         [
@@ -434990,25 +435273,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        152
+        199
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        158
+        205
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        164
+        211
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        165
+        212
       ],
       e: [
         [
@@ -440755,6 +441038,7 @@ const data = {
   guideIcons,
   stills,
   images,
+  chips,
   rarities,
   items,
   altar,
