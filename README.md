@@ -29,6 +29,7 @@
 | [Рост клинка](https://virus-momentx.github.io/wiki-virus-swords/#growth) | мастерство, заточка до ★5 и пробуждение |
 | [Святилища](https://virus-momentx.github.io/wiki-virus-swords/#sanctums) | храмы, их стража, боссы, Проклятый замок, Терра-подземелье и Забытый мир |
 | [Испытания](https://virus-momentx.github.io/wiki-virus-swords/#raids) | пять волн святилища, уровни и награды |
+| [Угасание](https://virus-momentx.github.io/wiki-virus-swords/#apocalypse) | конец света: шестнадцать суток темноты, Сад погасших звёзд и Чёрный колодец |
 | [Родословные](https://virus-momentx.github.io/wiki-virus-swords/#blood) | шесть кровей, формы, полёт и дары крови |
 | [Достижения](https://virus-momentx.github.io/wiki-virus-swords/#trophies) | все достижения и как их получить |
 | [Для администратора](https://virus-momentx.github.io/wiki-virus-swords/#admin) | установка, ресурспак и настройки |
