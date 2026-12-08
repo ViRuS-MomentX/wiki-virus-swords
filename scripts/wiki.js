@@ -2952,6 +2952,14 @@ const _sfc_main$h = {
             ]
           },
           {
+            title: "Святилища зачищаются один раз",
+            link: "#sanctums",
+            points: [
+              "Если стража святилища пала, она больше не встаёт: ни через время, ни после переезда святилища, ни после перезапуска сервера. Касается и Древней фабрики.",
+              "Страж святилища и Предвестник при этом остаются, как были."
+            ]
+          },
+          {
             title: "Тессеракт: карта граней",
             link: "#wanderer-cube",
             points: [
@@ -3120,7 +3128,7 @@ const _sfc_main$h = {
     };
   }
 };
-const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-a8ba8d4d"]]);
+const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-ab418142"]]);
 const _hoisted_1$g = { id: "rarity" };
 const _hoisted_2$g = { class: "rarities" };
 const _hoisted_3$e = { class: "rhead" };
@@ -4949,7 +4957,7 @@ const _sfc_main$8 = {
           _: 1
         }),
         createVNode(_sfc_main$9),
-        _cache[146] || (_cache[146] = createStaticVNode('<div class="flow" aria-label="Путь через святилище"><div class="step"><b>Вход</b><span>туннель, ступени или ворота</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Три комнаты</b><span>в каждой стража; с неё падают осколки</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Алтарь</b><span>откроется, когда падёт вся стража: эволюция, заточка, испытания</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Арена</b><span>испытание: пять волн, в пятой — страж</span></div></div><h3>Пять святилищ коротко</h3><div class="tbl"><table><thead><tr><th>Святилище</th><th>Где</th><th>Чем искать</th><th>Страж</th><th>Кочует</th><th>Кровь</th></tr></thead><tbody><tr><th scope="row"><a href="#forge">Незеритовая кузня</a></th><td>Незер, в толще незерака</td><td>Компас кузни</td><td>Горнило</td><td>да</td><td>пепельная</td></tr><tr><th scope="row"><a href="#temple">Небесный храм</a></th><td>верхний мир, остров на высоте 200</td><td>Компас воздуха</td><td>Серафим Падшего Рассвета</td><td>да, и рушится от Печати ночи</td><td>небесная</td></tr><tr><th scope="row"><a href="#jungle">Храм джунглей</a></th><td>джунгли</td><td>Компас джунглей</td><td>Древний страж джунглей</td><td>да</td><td>предков</td></tr><tr><th scope="row"><a href="#night">Тёмный храм</a></th><td>верхний мир, только в полнолуние</td><td>Ночной компас</td><td>Пустотный Серафим (платформа)</td><td>каждую ночь на новом месте</td><td>ночная небесная</td></tr><tr><th scope="row"><a href="#factory">Древняя фабрика</a></th><td>глубоко под землёй</td><td>Неизвестный компас</td><td>Предвестник</td><td>нет</td><td>техноорганическая</td></tr></tbody></table></div><h3>Как найти святилище</h3><p>Каждое святилище ищется своим компасом. Компас ведёт к святилищу, где бы то ни стояло, и поворачивается за ним, когда оно переезжает. Пока святилища нет — или ночной компас днём, — стрелка кружится. Прежние Карта кузни и Карта джунглей стали компасами: старые карты превращаются в них сами, стоит взять их в руку.</p>', 5)),
+        _cache[146] || (_cache[146] = createStaticVNode('<div class="flow" aria-label="Путь через святилище"><div class="step"><b>Вход</b><span>туннель, ступени или ворота</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Три комнаты</b><span>в каждой стража; с неё падают осколки. Зачистили один раз — больше она не встанет</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Алтарь</b><span>откроется, когда падёт вся стража: эволюция, заточка, испытания</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Арена</b><span>испытание: пять волн, в пятой — страж</span></div></div><h3>Пять святилищ коротко</h3><div class="tbl"><table><thead><tr><th>Святилище</th><th>Где</th><th>Чем искать</th><th>Страж</th><th>Кочует</th><th>Кровь</th></tr></thead><tbody><tr><th scope="row"><a href="#forge">Незеритовая кузня</a></th><td>Незер, в толще незерака</td><td>Компас кузни</td><td>Горнило</td><td>да</td><td>пепельная</td></tr><tr><th scope="row"><a href="#temple">Небесный храм</a></th><td>верхний мир, остров на высоте 200</td><td>Компас воздуха</td><td>Серафим Падшего Рассвета</td><td>да, и рушится от Печати ночи</td><td>небесная</td></tr><tr><th scope="row"><a href="#jungle">Храм джунглей</a></th><td>джунгли</td><td>Компас джунглей</td><td>Древний страж джунглей</td><td>да</td><td>предков</td></tr><tr><th scope="row"><a href="#night">Тёмный храм</a></th><td>верхний мир, только в полнолуние</td><td>Ночной компас</td><td>Пустотный Серафим (платформа)</td><td>каждую ночь на новом месте</td><td>ночная небесная</td></tr><tr><th scope="row"><a href="#factory">Древняя фабрика</a></th><td>глубоко под землёй</td><td>Неизвестный компас</td><td>Предвестник</td><td>нет</td><td>техноорганическая</td></tr></tbody></table></div><h3>Как найти святилище</h3><p>Каждое святилище ищется своим компасом. Компас ведёт к святилищу, где бы то ни стояло, и поворачивается за ним, когда оно переезжает. Пока святилища нет — или ночной компас днём, — стрелка кружится. Прежние Карта кузни и Карта джунглей стали компасами: старые карты превращаются в них сами, стоит взять их в руку.</p>', 5)),
         createBaseVNode("div", _hoisted_2$8, [
           createBaseVNode("div", _hoisted_3$7, [
             createVNode(_sfc_main$x, {

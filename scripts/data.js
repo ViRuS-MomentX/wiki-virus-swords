@@ -3,7 +3,7 @@ const counts = {
   materials: 44,
   trophies: 56
 };
-const built = "2026-12-07";
+const built = "2026-12-08";
 const words = {
   weapons: "клинков",
   materials: "материала",
