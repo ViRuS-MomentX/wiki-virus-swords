@@ -4,31 +4,31 @@
 .islot-cell .spin-icon { position: relative; z-index: 1;
 }
 
-.patchx[data-v-28263cf2] { margin: 1em 0 1.6em; padding: 14px 16px 6px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
+.patchx[data-v-393e4a14] { margin: 1em 0 1.6em; padding: 14px 16px 6px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
 }
-.patchx-head[data-v-28263cf2] { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3em 1em; margin-bottom: .4em;
+.patchx-head[data-v-393e4a14] { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3em 1em; margin-bottom: .4em;
 }
-.patchx-head h3[data-v-28263cf2] { margin: 0;
+.patchx-head h3[data-v-393e4a14] { margin: 0;
 }
-.patchx-notes[data-v-28263cf2] { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4px 24px;
+.patchx-notes[data-v-393e4a14] { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4px 24px;
 }
-.patchx-note h4[data-v-28263cf2] { margin: .6em 0 .3em;
+.patchx-note h4[data-v-393e4a14] { margin: .6em 0 .3em;
 }
-.patchx-note h4 a[data-v-28263cf2] { color: var(--w1, inherit); text-decoration: none;
+.patchx-note h4 a[data-v-393e4a14] { color: var(--w1, inherit); text-decoration: none;
 }
-.patchx-note h4 a[data-v-28263cf2]:hover { text-decoration: underline;
+.patchx-note h4 a[data-v-393e4a14]:hover { text-decoration: underline;
 }
-.patchx-note ul[data-v-28263cf2] { margin: 0 0 .6em; padding-left: 1.1em;
+.patchx-note ul[data-v-393e4a14] { margin: 0 0 .6em; padding-left: 1.1em;
 }
-.patchx-note li[data-v-28263cf2] { margin: .25em 0; line-height: 1.45;
+.patchx-note li[data-v-393e4a14] { margin: .25em 0; line-height: 1.45;
 }
 
 /* The days are ranges here, not single numbers: wider boxes, the range on one line. */
-.stages .wave[data-v-dc76fdad] { width: 104px; padding-inline: 6px;
+.stages .wave[data-v-befb4523] { width: 104px; padding-inline: 6px;
 }
-.stages .wave-n[data-v-dc76fdad] { font-size: 1.3rem; white-space: nowrap;
+.stages .wave-n[data-v-befb4523] { font-size: 1.3rem; white-space: nowrap;
 }
-.stages .wave-t[data-v-dc76fdad] { text-align: center;
+.stages .wave-t[data-v-befb4523] { text-align: center;
 }
 
 .forms-table td[data-v-d0ae32b6] { font-size: .88em; line-height: 1.35; vertical-align: top; min-width: 9em;
