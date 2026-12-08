@@ -3518,63 +3518,73 @@ const _hoisted_23$4 = {
 };
 const _hoisted_24$4 = { class: "cat-order" };
 const _hoisted_25$4 = ["value"];
-const _hoisted_26$4 = {
-  key: 0,
-  class: "catsep first",
-  "aria-hidden": "true"
-};
-const _hoisted_27$4 = {
-  key: 1,
-  class: "catsep",
-  "aria-hidden": "true"
-};
-const _hoisted_28$4 = ["aria-selected", "data-tip", "onClick"];
-const _hoisted_29$4 = ["src"];
-const _hoisted_30$3 = { class: "sr-only" };
-const _hoisted_31$2 = {
+const _hoisted_26$4 = ["aria-selected", "data-tip", "onClick"];
+const _hoisted_27$4 = ["src"];
+const _hoisted_28$4 = { class: "sr-only" };
+const _hoisted_29$4 = {
   key: 0,
   class: "cat-empty",
   role: "status"
 };
-const _hoisted_32$2 = { class: "cv-head" };
-const _hoisted_33$2 = { class: "cv-tags" };
-const _hoisted_34$2 = { class: "cv-tag" };
-const _hoisted_35$2 = { class: "cv-tag" };
-const _hoisted_36$2 = {
+const _hoisted_30$3 = { class: "cv-head" };
+const _hoisted_31$2 = { class: "cv-tags" };
+const _hoisted_32$2 = { class: "cv-tag" };
+const _hoisted_33$2 = { class: "cv-tag" };
+const _hoisted_34$2 = {
   key: 0,
+  class: "cv-tag"
+};
+const _hoisted_35$2 = {
+  key: 1,
+  class: "cv-tag"
+};
+const _hoisted_36$2 = {
+  key: 2,
   class: "cv-tag"
 };
 const _hoisted_37$2 = {
-  key: 1,
-  class: "cv-tag"
-};
-const _hoisted_38$2 = {
   key: 0,
   class: "cv-lore"
 };
-const _hoisted_39$1 = ["innerHTML"];
-const _hoisted_40$1 = {
+const _hoisted_38$2 = ["innerHTML"];
+const _hoisted_39$1 = {
   key: 1,
   class: "cv-stats statbars"
 };
-const _hoisted_41$1 = { class: "statbar" };
-const _hoisted_42$1 = {
+const _hoisted_40$1 = { class: "statbar" };
+const _hoisted_41$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_43$1 = { class: "statbar-value" };
-const _hoisted_44$1 = { class: "statbar" };
-const _hoisted_45$1 = {
+const _hoisted_42$1 = { class: "statbar-value" };
+const _hoisted_43$1 = { class: "statbar" };
+const _hoisted_44$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_46$1 = { class: "statbar-value" };
-const _hoisted_47$1 = {
-  key: 3,
+const _hoisted_45$1 = { class: "statbar-value" };
+const _hoisted_46$1 = {
+  key: 2,
+  class: "cv-stats statbars"
+};
+const _hoisted_47$1 = { class: "statbar" };
+const _hoisted_48$1 = {
+  class: "statbar-track",
+  "aria-hidden": "true"
+};
+const _hoisted_49$1 = { class: "statbar-value" };
+const _hoisted_50$1 = { class: "statbar" };
+const _hoisted_51$1 = {
+  class: "statbar-track",
+  "aria-hidden": "true"
+};
+const _hoisted_52$1 = { class: "statbar-value" };
+const _hoisted_53$1 = {
+  key: 4,
   class: "no-abil"
 };
-const _hoisted_48$1 = { class: "cv-obtain" };
-const _hoisted_49$1 = ["innerHTML"];
+const _hoisted_54$1 = { class: "cv-obtain" };
+const _hoisted_55$1 = ["innerHTML"];
 const _sfc_main$e = {
   __name: "CatalogSection",
   setup(__props) {
@@ -3588,7 +3598,7 @@ const _sfc_main$e = {
     const query = ref("");
     const order2 = ref("rarity");
     const ORDERS = [["rarity", "По редкости"], ["name", "По названию"], ["damage", "По урону"]];
-    const KINDS = [["all", "Всё"], ["weapon", "Клинки"], ["material", "Материалы"]].filter(([k]) => k === "all" || items.some((i) => i.kind === k));
+    const KINDS = [["all", "Всё"], ["weapon", "Клинки"], ["armour", "Броня"], ["material", "Материалы"]].filter(([k]) => k === "all" || items.some((i) => i.kind === k));
     const toggleRarity = (key) => {
       const next = new Set(rarity.value);
       next.has(key) ? next.delete(key) : next.add(key);
@@ -3604,7 +3614,8 @@ const _sfc_main$e = {
     const rank = Object.fromEntries(data.rarities.map((r, i) => [r.const, i]));
     const text = (i) => norm([i.name, i.rarityLabel, i.obtain, i.lore.join(" ").replace(/<[^>]+>/g, ""), i.abilities.map((a) => a.name).join(" ")].join(" "));
     const byName = (a, b) => a.name.localeCompare(b.name, "ru");
-    const kindFirst = (a, b) => a.kind === b.kind ? 0 : a.kind === "weapon" ? -1 : 1;
+    const KIND_RANK = { weapon: 0, armour: 1, material: 2 };
+    const kindFirst = (a, b) => KIND_RANK[a.kind] - KIND_RANK[b.kind];
     const ORDER_BY = {
       rarity: (a, b) => kindFirst(a, b) || rank[b.rarity] - rank[a.rarity] || byName(a, b),
       name: byName,
@@ -3618,11 +3629,16 @@ const _sfc_main$e = {
       return (i) => !q || text(i).includes(q);
     });
     const shown = computed(() => items.filter((i) => byKind(i, kind.value) && byRarity(i, rarity.value) && byBlood(i, blood.value) && byQuery.value(i)).sort(ORDER_BY[order2.value]));
-    const firstMaterial = computed(() => {
-      if (order2.value === "name") return null;
+    const KIND_LABEL = { weapon: "Клинки", armour: "Броня", material: "Материалы" };
+    const heads = computed(() => {
+      if (order2.value === "name") return {};
       const list = shown.value;
-      const at = list.findIndex((i) => i.kind === "material");
-      return at > 0 ? list[at].id : null;
+      if (new Set(list.map((i) => i.kind)).size < 2) return {};
+      const out = {};
+      list.forEach((i, k) => {
+        if (!k || list[k - 1].kind !== i.kind) out[i.id] = KIND_LABEL[i.kind];
+      });
+      return out;
     });
     const facets = computed(() => {
       const q = byQuery.value;
@@ -3702,6 +3718,8 @@ const _sfc_main$e = {
     }
     const blades = items.filter((i) => i.kind === "weapon");
     const MAX = { damage: Math.max(...blades.map((b) => b.damage)), speed: Math.max(...blades.map((b) => b.speed)) };
+    const suits = items.filter((i) => i.kind === "armour");
+    const ARMOUR_MAX = { armour: Math.max(1, ...suits.map((s) => s.armour)), toughness: Math.max(1, ...suits.map((s) => s.toughness)) };
     const owner = computed(() => current.value.blood ? bloodOf[current.value.blood] : null);
     const formText = (f) => f > 1 ? `с ${f}-й формы` : "с первой формы";
     const light = (hex) => {
@@ -3883,8 +3901,11 @@ const _sfc_main$e = {
                 return openBlock(), createElementBlock(Fragment, {
                   key: i.id
                 }, [
-                  firstMaterial.value && i === shown.value[0] ? (openBlock(), createElementBlock("span", _hoisted_26$4, "Клинки")) : createCommentVNode("", true),
-                  i.id === firstMaterial.value ? (openBlock(), createElementBlock("span", _hoisted_27$4, "Материалы")) : createCommentVNode("", true),
+                  heads.value[i.id] ? (openBlock(), createElementBlock("span", {
+                    key: 0,
+                    class: normalizeClass(["catsep", { first: i === shown.value[0] }]),
+                    "aria-hidden": "true"
+                  }, toDisplayString(heads.value[i.id]), 3)) : createCommentVNode("", true),
                   createBaseVNode("button", {
                     type: "button",
                     role: "option",
@@ -3897,21 +3918,21 @@ const _sfc_main$e = {
                       src: i.icon,
                       alt: "",
                       loading: "lazy"
-                    }, null, 8, _hoisted_29$4),
-                    createBaseVNode("span", _hoisted_30$3, toDisplayString(i.name), 1),
+                    }, null, 8, _hoisted_27$4),
+                    createBaseVNode("span", _hoisted_28$4, toDisplayString(i.name), 1),
                     i.blood ? (openBlock(), createElementBlock("span", {
                       key: 0,
                       class: "catslot-blood",
                       style: normalizeStyle({ background: unref(bloodOf)[i.blood].colour }),
                       "aria-hidden": "true"
                     }, null, 4)) : createCommentVNode("", true)
-                  ], 10, _hoisted_28$4)
+                  ], 10, _hoisted_26$4)
                 ], 64);
               }), 128))
             ], 544), [
               [vShow, shown.value.length]
             ]),
-            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_31$2, [
+            !shown.value.length ? (openBlock(), createElementBlock("div", _hoisted_29$4, [
               _cache[13] || (_cache[13] = createBaseVNode("span", {
                 class: "cat-empty-slot",
                 "aria-hidden": "true"
@@ -3939,13 +3960,13 @@ const _sfc_main$e = {
               item: current.value,
               size: "panel"
             }, null, 8, ["item"]),
-            createBaseVNode("header", _hoisted_32$2, [
+            createBaseVNode("header", _hoisted_30$3, [
               createBaseVNode("h3", {
                 class: "cv-name paint",
                 style: normalizeStyle(unref(rarityStyle)(current.value.rarity))
               }, toDisplayString(current.value.name), 5),
-              createBaseVNode("p", _hoisted_33$2, [
-                createBaseVNode("span", _hoisted_34$2, [
+              createBaseVNode("p", _hoisted_31$2, [
+                createBaseVNode("span", _hoisted_32$2, [
                   createVNode(_sfc_main$C, {
                     rarity: current.value.rarity
                   }, {
@@ -3955,8 +3976,8 @@ const _sfc_main$e = {
                     _: 1
                   }, 8, ["rarity"])
                 ]),
-                createBaseVNode("span", _hoisted_35$2, toDisplayString(current.value.kind === "weapon" ? "Клинок" : "Материал"), 1),
-                owner.value ? (openBlock(), createElementBlock("span", _hoisted_36$2, [
+                createBaseVNode("span", _hoisted_33$2, toDisplayString({ weapon: "Клинок", armour: "Комплект брони", material: "Материал" }[current.value.kind]), 1),
+                owner.value ? (openBlock(), createElementBlock("span", _hoisted_34$2, [
                   createVNode(_sfc_main$t, {
                     colour: owner.value.colour
                   }, null, 8, ["colour"]),
@@ -3964,59 +3985,88 @@ const _sfc_main$e = {
                   current.value.form ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                     createTextVNode(", " + toDisplayString(formText(current.value.form)), 1)
                   ], 64)) : createCommentVNode("", true)
-                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_37$2, "Любая кровь")) : createCommentVNode("", true)
+                ])) : createCommentVNode("", true),
+                current.value.id === "armour_paladin" ? (openBlock(), createElementBlock("span", _hoisted_35$2, [
+                  createVNode(_sfc_main$t, {
+                    colour: unref(bloodOf).night.colour
+                  }, null, 8, ["colour"]),
+                  createTextVNode(toDisplayString(unref(bloodOf).night.title), 1)
+                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_36$2, "Любая кровь")) : createCommentVNode("", true)
               ])
             ]),
-            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_38$2, [
+            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_37$2, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(plain2.value, (l, k) => {
                 return openBlock(), createElementBlock("p", {
                   key: k,
                   innerHTML: l
-                }, null, 8, _hoisted_39$1);
+                }, null, 8, _hoisted_38$2);
               }), 128))
             ])) : createCommentVNode("", true),
-            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_40$1, [
-              createBaseVNode("div", _hoisted_41$1, [
+            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_39$1, [
+              createBaseVNode("div", _hoisted_40$1, [
                 _cache[15] || (_cache[15] = createBaseVNode("span", { class: "statbar-label" }, "Урон", -1)),
-                createBaseVNode("span", _hoisted_42$1, [
+                createBaseVNode("span", _hoisted_41$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.damage / MAX.damage * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_43$1, toDisplayString(current.value.damage), 1)
+                createBaseVNode("b", _hoisted_42$1, toDisplayString(current.value.damage), 1)
               ]),
-              createBaseVNode("div", _hoisted_44$1, [
+              createBaseVNode("div", _hoisted_43$1, [
                 _cache[16] || (_cache[16] = createBaseVNode("span", { class: "statbar-label" }, "Скорость", -1)),
-                createBaseVNode("span", _hoisted_45$1, [
+                createBaseVNode("span", _hoisted_44$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.speed / MAX.speed * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_46$1, toDisplayString(current.value.speed), 1)
+                createBaseVNode("b", _hoisted_45$1, toDisplayString(current.value.speed), 1)
+              ])
+            ])) : createCommentVNode("", true),
+            current.value.kind === "armour" ? (openBlock(), createElementBlock("div", _hoisted_46$1, [
+              createBaseVNode("div", _hoisted_47$1, [
+                _cache[17] || (_cache[17] = createBaseVNode("span", { class: "statbar-label" }, "Броня", -1)),
+                createBaseVNode("span", _hoisted_48$1, [
+                  createBaseVNode("span", {
+                    class: "statbar-fill",
+                    style: normalizeStyle({ width: `${Math.round(current.value.armour / ARMOUR_MAX.armour * 100)}%` })
+                  }, null, 4)
+                ]),
+                createBaseVNode("b", _hoisted_49$1, toDisplayString(current.value.armour), 1)
+              ]),
+              createBaseVNode("div", _hoisted_50$1, [
+                _cache[18] || (_cache[18] = createBaseVNode("span", { class: "statbar-label" }, "Твёрдость", -1)),
+                createBaseVNode("span", _hoisted_51$1, [
+                  createBaseVNode("span", {
+                    class: "statbar-fill",
+                    style: normalizeStyle({ width: `${Math.round(current.value.toughness / ARMOUR_MAX.toughness * 100)}%` })
+                  }, null, 4)
+                ]),
+                createBaseVNode("b", _hoisted_52$1, toDisplayString(current.value.toughness), 1)
               ])
             ])) : createCommentVNode("", true),
             current.value.abilities.length ? (openBlock(), createBlock(_sfc_main$w, {
-              key: 2,
+              key: 3,
               abilities: current.value.abilities
-            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_47$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
-            createBaseVNode("div", _hoisted_48$1, [
+            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_53$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
+            createBaseVNode("div", _hoisted_54$1, [
               createBaseVNode("h4", null, [
-                _cache[17] || (_cache[17] = createTextVNode("Как получить ", -1)),
+                _cache[19] || (_cache[19] = createTextVNode("Как получить ", -1)),
                 createBaseVNode("span", {
                   class: normalizeClass(["mbadge", `m-${current.value.method}`])
                 }, toDisplayString(current.value.methodLabel), 3)
               ]),
               createBaseVNode("p", {
                 innerHTML: current.value.obtain || "Источник описан в разделах ниже."
-              }, null, 8, _hoisted_49$1)
+              }, null, 8, _hoisted_55$1)
             ]),
-            createBaseVNode("button", {
+            current.value.kind !== "armour" ? (openBlock(), createElementBlock("button", {
+              key: 5,
               type: "button",
               class: "cv-more",
               onClick: _cache[4] || (_cache[4] = ($event) => unref(openItem)(current.value.id))
-            }, "Полная карточка: цены, рецепты, линии →")
+            }, "Полная карточка: цены, рецепты, линии →")) : createCommentVNode("", true)
           ], 6)
         ])
       ]);
