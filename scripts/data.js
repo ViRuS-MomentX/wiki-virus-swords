@@ -3,7 +3,7 @@ const counts = {
   materials: 44,
   trophies: 56
 };
-const built = "2026-12-09";
+const built = "2026-12-10";
 const words = {
   weapons: "клинков",
   materials: "материала",
@@ -2017,8 +2017,8 @@ const items = [
       {
         name: "Пришествие",
         colour: "#FFAA00",
-        trigger: "Зажать ПКМ",
-        kind: "hold",
+        trigger: "Shift + удерживать правый клик",
+        kind: "other",
         rest: "45 с. Падение не ранит",
         text: "<span>Пока держите, до 6 секунд, вы медленно</span> <span>возноситесь в нимбе красных молний: каждые</span> <span>полсекунды разряд бьёт трёх ближайших врагов</span> <span>в 10 блоках, по 12 урона, и копит «Нет предела</span> <span>совершенству». Отпустите — удар о землю в</span> <span>5 блоках: 10 урона и +1,5 за каждый блок</span> <span>подъёма, до 20, и отброс.</span>"
       },
@@ -6866,6 +6866,31 @@ const models = {
         10,
         11
       ]
+    },
+    {
+      src: "images/models/50afba9d4c.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/a500984631.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/75a5d51934.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/e983a1c445.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/138c3e5ad2.png",
+      w: 32,
+      h: 32
     },
     {
       src: "images/models/10d942791c.png",
@@ -238684,7 +238709,7 @@ const models = {
     },
     phantom_guard: {
       t: [
-        155
+        160
       ],
       e: [
         [
@@ -252064,13 +252089,13 @@ const models = {
     },
     portable_terminal: {
       t: [
-        156
+        161
       ],
       g: 1
     },
     rebel: {
       t: [
-        157
+        162
       ],
       e: [
         [
@@ -260861,7 +260886,7 @@ const models = {
     },
     requiem: {
       t: [
-        162
+        167
       ],
       e: [
         [
@@ -279763,13 +279788,13 @@ const models = {
     },
     rewind_gear: {
       t: [
-        163
+        168
       ],
       g: 1
     },
     royal_clock: {
       t: [
-        164
+        169
       ],
       e: [
         [
@@ -280746,13 +280771,13 @@ const models = {
     },
     seraph_feather: {
       t: [
-        165
+        170
       ],
       g: 1
     },
     sky_harp: {
       t: [
-        166
+        171
       ],
       e: [
         [
@@ -284016,13 +284041,13 @@ const models = {
     },
     smoke_mushroom: {
       t: [
-        168
+        173
       ],
       g: 1
     },
     solstice: {
       t: [
-        169
+        174
       ],
       e: [
         [
@@ -310652,13 +310677,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        170
+        175
       ],
       g: 1
     },
     sower: {
       t: [
-        171
+        176
       ],
       e: [
         [
@@ -320814,7 +320839,7 @@ const models = {
     },
     sparda: {
       t: [
-        158
+        163
       ],
       e: [
         [
@@ -358950,7 +358975,7 @@ const models = {
     },
     sparda_blade: {
       t: [
-        159
+        164
       ],
       e: [
         [
@@ -385037,7 +385062,7 @@ const models = {
     },
     sparda_guard: {
       t: [
-        160
+        165
       ],
       e: [
         [
@@ -391793,7 +391818,7 @@ const models = {
     },
     sparda_hilt: {
       t: [
-        161
+        166
       ],
       e: [
         [
@@ -397593,8 +397618,8 @@ const models = {
     },
     stars_edge: {
       t: [
-        173,
-        174
+        178,
+        179
       ],
       e: [
         [
@@ -400137,25 +400162,25 @@ const models = {
     },
     tarot_hierophant: {
       t: [
-        175
+        180
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        176
+        181
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        177
+        182
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        179
+        184
       ],
       e: [
         [
@@ -404955,13 +404980,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        182
+        187
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        183
+        188
       ],
       e: [
         [
@@ -411191,8 +411216,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        184,
-        185
+        189,
+        190
       ],
       e: [
         [
@@ -411612,21 +411637,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        187
+        192
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        189
+        194
       ],
       g: 1
     },
     true_excalibur: {
       t: [
-        190,
-        191,
-        192
+        195,
+        196,
+        197
       ],
       e: [
         [
@@ -430536,7 +430561,7 @@ const models = {
     },
     verdict: {
       t: [
-        193
+        198
       ],
       e: [
         [
@@ -434740,7 +434765,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        194
+        199
       ],
       e: [
         [
@@ -435645,25 +435670,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        200
+        205
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        206
+        211
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        212
+        217
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        213
+        218
       ],
       e: [
         [
@@ -441402,9 +441427,9 @@ const models = {
     },
     armour_molten: {
       t: [
-        216,
-        217,
-        218
+        221,
+        222,
+        223
       ],
       e: [
         [
@@ -442539,9 +442564,9 @@ const models = {
     },
     armour_paladin: {
       t: [
-        216,
-        219,
-        220
+        221,
+        224,
+        225
       ],
       e: [
         [
@@ -443676,9 +443701,9 @@ const models = {
     },
     armour_night_king: {
       t: [
-        216,
         221,
-        222
+        226,
+        227
       ],
       e: [
         [
@@ -444813,9 +444838,9 @@ const models = {
     },
     armour_terra: {
       t: [
-        216,
-        223,
-        224
+        221,
+        228,
+        229
       ],
       e: [
         [
@@ -445950,9 +445975,9 @@ const models = {
     },
     armour_celestial: {
       t: [
-        216,
-        225,
-        226
+        221,
+        230,
+        231
       ],
       e: [
         [
@@ -447087,9 +447112,9 @@ const models = {
     },
     armour_demon: {
       t: [
-        216,
-        227,
-        228
+        221,
+        232,
+        233
       ],
       e: [
         [
