@@ -2964,6 +2964,7 @@ const _sfc_main$h = {
             link: "#factory",
             points: [
               "После конца аренды шахтёра ящик стойла ещё два игровых дня ваш. Не забрали — добыча достанется следующему арендатору.",
+              "ПКМ по чужому или свободному шахтёру больше не прячет кирку у него из рук.",
               "Рейд: скелеты-автоматоны носят только шлем и слабее на треть, Перцептрон бьёт вдвое реже и реже включает приёмы, свиты с ним меньше."
             ]
           }
@@ -3396,7 +3397,7 @@ const _sfc_main$h = {
     };
   }
 };
-const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-087eb1b4"]]);
+const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-5af94d7f"]]);
 const _hoisted_1$g = { id: "rarity" };
 const _hoisted_2$g = { class: "rarities" };
 const _hoisted_3$e = { class: "rhead" };
