@@ -2945,9 +2945,10 @@ const _sfc_main$h = {
         dates: "13 декабря 2026",
         notes: [
           {
-            title: "Титулы",
+            title: "Титулы и чипы",
             link: "#titles",
             points: [
+              "Чипы складываются в стопку до 64 и помещаются в мешок — по 64 в один.",
               "Экран /titles листается: достижения идут страницами по 36, внизу стрелки и номер страницы — новые титулы больше не теряются."
             ]
           },
@@ -3397,7 +3398,7 @@ const _sfc_main$h = {
     };
   }
 };
-const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-5af94d7f"]]);
+const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-5ab0379b"]]);
 const _hoisted_1$g = { id: "rarity" };
 const _hoisted_2$g = { class: "rarities" };
 const _hoisted_3$e = { class: "rhead" };
