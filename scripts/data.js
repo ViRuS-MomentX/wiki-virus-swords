@@ -265,10 +265,10 @@ const chips = {
   lightning_epic: "images/other/1e269eeda7.png",
   lightning_legendary: "images/other/4e4c143902.png",
   lightning_rare: "images/other/8b7450e527.png",
-  phasing_epic: "images/other/cd2f4bc7db.png",
-  phasing_legendary: "images/other/7e94be03f3.png",
-  phasing_rare: "images/other/7de8936d95.png",
-  phasing_uncommon: "images/other/200aa6a007.png",
+  phasing_epic: "images/other/4fb40ddf40.png",
+  phasing_legendary: "images/other/76f9cf89ac.png",
+  phasing_rare: "images/other/6972fb7f91.png",
+  phasing_uncommon: "images/other/6ee24b1dc9.png",
   poison_resistance_uncommon: "images/other/6ee24b1dc9.png",
   reach_epic: "images/other/1e269eeda7.png",
   reach_legendary: "images/other/4e4c143902.png",
@@ -277,6 +277,9 @@ const chips = {
   regeneration_legendary: "images/other/76f9cf89ac.png",
   regeneration_rare: "images/other/6972fb7f91.png",
   regeneration_uncommon: "images/other/6ee24b1dc9.png",
+  stasis_epic: "images/other/ba7ef9c144.png",
+  stasis_legendary: "images/other/e2875ae79f.png",
+  stasis_rare: "images/other/4539952dac.png",
   transport_legendary: "images/other/491eb8e3ba.png",
   wither_resistance_uncommon: "images/other/6ee24b1dc9.png"
 };
@@ -3447,12 +3450,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у железной брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/f3bcf1e37b.png",
@@ -3473,13 +3482,21 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>'
+      '<span style="color:#AAAAAA">Защита — как у железной брони, прочность — вдвое выше.</span>'
     ],
     abilities: [
       {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: ""
+      },
+      {
         name: "Чипы технокрови",
         colour: "#55FFFF",
-        trigger: "2 гнезда",
+        trigger: "3 гнезда",
         kind: "other",
         rest: null,
         text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
@@ -3505,12 +3522,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у железной брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/3f6f522c7a.png",
@@ -3531,12 +3554,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у железной брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/c8369fa375.png",
@@ -3557,12 +3586,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у алмазной брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/4fd759e8f7.png",
@@ -3583,13 +3618,21 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>'
+      '<span style="color:#AAAAAA">Защита — как у алмазной брони, прочность — вдвое выше.</span>'
     ],
     abilities: [
       {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: ""
+      },
+      {
         name: "Чипы технокрови",
         colour: "#55FFFF",
-        trigger: "3 гнезда",
+        trigger: "4 гнезда",
         kind: "other",
         rest: null,
         text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
@@ -3615,12 +3658,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у алмазной брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/c8d97c1d54.png",
@@ -3641,12 +3690,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у алмазной брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/599b51e887.png",
@@ -3667,12 +3722,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у незеритовой брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/040232415e.png",
@@ -3693,13 +3754,21 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>'
+      '<span style="color:#AAAAAA">Защита — как у незеритовой брони, прочность — вдвое выше.</span>'
     ],
     abilities: [
       {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: ""
+      },
+      {
         name: "Чипы технокрови",
         colour: "#55FFFF",
-        trigger: "4 гнезда",
+        trigger: "5 гнёзд",
         kind: "other",
         rest: null,
         text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
@@ -3725,12 +3794,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у незеритовой брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/a3a7efe733.png",
@@ -3751,12 +3826,18 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
       '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
-      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>',
-      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
-      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
-      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+      '<span style="color:#AAAAAA">Защита — как у незеритовой брони, прочность — вдвое выше.</span>'
     ],
-    abilities: [],
+    abilities: [
+      {
+        name: "Двойной прыжок",
+        colour: "#55FFFF",
+        trigger: "Весь комплект",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
     stats: "",
     obtain: "",
     icon: "images/other/102781bde5.png",
@@ -6099,9 +6180,9 @@ const blood = [
     motto: "В ней течёт ток. Металл ей родня.",
     perks: [
       "Терминал фабрики слушается: машины, устройства, чипы — в нагрудник Боевого костюма.",
-      "Рецепт Боевого костюма: собирается у терминала, в нагруднике 2 гнезда для чипов.",
-      "Костюм улучшается до «+1»: защита как у алмазной брони, 3 гнезда.",
-      "Костюм улучшается до «+2»: защита как у незеритовой, 4 гнезда. Отвечает Антихрист.",
+      "Рецепт Боевого костюма (у терминала): двойной прыжок, прочность вдвое выше, 3 гнезда для чипов в нагруднике.",
+      "Костюм улучшается до «+1»: защита как у алмазной брони, 4 гнезда.",
+      "Костюм улучшается до «+2»: защита как у незеритовой, 5 гнёзд. Отвечает Антихрист.",
       "Отвечает X-Calibre, куётся чип «Транспорт»; титул «Бог из Машины»."
     ],
     formless: false,
@@ -6724,22 +6805,22 @@ const models = {
       h: 32
     },
     {
-      src: "images/other/cd2f4bc7db.png",
+      src: "images/other/4fb40ddf40.png",
       w: 32,
       h: 32
     },
     {
-      src: "images/other/7e94be03f3.png",
+      src: "images/other/76f9cf89ac.png",
       w: 32,
       h: 32
     },
     {
-      src: "images/other/7de8936d95.png",
+      src: "images/other/6972fb7f91.png",
       w: 32,
       h: 32
     },
     {
-      src: "images/other/200aa6a007.png",
+      src: "images/other/6ee24b1dc9.png",
       w: 32,
       h: 32
     },
@@ -6780,6 +6861,21 @@ const models = {
     },
     {
       src: "images/other/6ee24b1dc9.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/ba7ef9c144.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/e2875ae79f.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/other/4539952dac.png",
       w: 32,
       h: 32
     },
@@ -88634,80 +88730,80 @@ const models = {
     },
     combat_suit_boots: {
       t: [
-        75
+        78
       ],
       g: 1
     },
     combat_suit_chestplate: {
       t: [
-        76
+        79
       ],
       g: 1
     },
     combat_suit_helmet: {
       t: [
-        77
+        80
       ],
       g: 1
     },
     combat_suit_leggings: {
       t: [
-        78
+        81
       ],
       g: 1
     },
     combat_suit_plus1_boots: {
       t: [
-        79
+        82
       ],
       g: 1
     },
     combat_suit_plus1_chestplate: {
       t: [
-        80
+        83
       ],
       g: 1
     },
     combat_suit_plus1_helmet: {
       t: [
-        81
+        84
       ],
       g: 1
     },
     combat_suit_plus1_leggings: {
       t: [
-        82
+        85
       ],
       g: 1
     },
     combat_suit_plus2_boots: {
       t: [
-        83
+        86
       ],
       g: 1
     },
     combat_suit_plus2_chestplate: {
       t: [
-        84
+        87
       ],
       g: 1
     },
     combat_suit_plus2_helmet: {
       t: [
-        85
+        88
       ],
       g: 1
     },
     combat_suit_plus2_leggings: {
       t: [
-        86
+        89
       ],
       g: 1
     },
     crimson: {
       t: [
-        87,
-        88
+        90,
+        91
       ],
       e: [
         [
@@ -89935,7 +90031,7 @@ const models = {
     },
     cutter: {
       t: [
-        89
+        92
       ],
       e: [
         [
@@ -97530,7 +97626,7 @@ const models = {
     },
     demon_slayer: {
       t: [
-        96
+        99
       ],
       e: [
         [
@@ -106945,13 +107041,13 @@ const models = {
     },
     demon_soul: {
       t: [
-        97
+        100
       ],
       g: 1
     },
     demon_will: {
       t: [
-        98
+        101
       ],
       e: [
         [
@@ -117601,7 +117697,7 @@ const models = {
     },
     demonic_cutter: {
       t: [
-        99
+        102
       ],
       e: [
         [
@@ -120255,7 +120351,7 @@ const models = {
     },
     doom: {
       t: [
-        100
+        103
       ],
       e: [
         [
@@ -126940,7 +127036,7 @@ const models = {
     },
     encephalo_blade: {
       t: [
-        91
+        94
       ],
       e: [
         [
@@ -131740,7 +131836,7 @@ const models = {
     },
     encephalo_sword: {
       t: [
-        90
+        93
       ],
       e: [
         [
@@ -135110,13 +135206,13 @@ const models = {
     },
     energy_turret: {
       t: [
-        101
+        104
       ],
       g: 1
     },
     enigma: {
       t: [
-        102
+        105
       ],
       e: [
         [
@@ -140763,19 +140859,19 @@ const models = {
     },
     fire_pouch: {
       t: [
-        104
+        107
       ],
       g: 1
     },
     forge_heart: {
       t: [
-        105
+        108
       ],
       g: 1
     },
     forgotten_key: {
       t: [
-        106
+        109
       ],
       e: [
         [
@@ -141513,7 +141609,7 @@ const models = {
     },
     forgotten_key_moss: {
       t: [
-        107
+        110
       ],
       e: [
         [
@@ -142251,7 +142347,7 @@ const models = {
     },
     golden_phoenix: {
       t: [
-        124
+        127
       ],
       e: [
         [
@@ -160831,14 +160927,14 @@ const models = {
     },
     harbinger_core: {
       t: [
-        126
+        129
       ],
       g: 1
     },
     hell_essence: {
       t: [
-        127,
-        128
+        130,
+        131
       ],
       e: [
         [
@@ -161258,7 +161354,7 @@ const models = {
     },
     hyperion: {
       t: [
-        129
+        132
       ],
       e: [
         [
@@ -181658,9 +181754,9 @@ const models = {
     },
     imperium: {
       t: [
-        130,
-        131,
-        132
+        133,
+        134,
+        135
       ],
       e: [
         [
@@ -186397,32 +186493,32 @@ const models = {
     },
     jungle_box: {
       t: [
-        133
+        136
       ],
       g: 1
     },
     jungle_heart: {
       t: [
-        134
+        137
       ],
       g: 1
     },
     jungle_shard: {
       t: [
-        135
+        138
       ],
       g: 1
     },
     lord_soul: {
       t: [
-        148
+        151
       ],
       g: 1
     },
     lucifer: {
       t: [
-        149,
-        150
+        152,
+        153
       ],
       e: [
         [
@@ -202142,8 +202238,8 @@ const models = {
     },
     magmoros: {
       t: [
-        87,
-        88
+        90,
+        91
       ],
       e: [
         [
@@ -203991,8 +204087,8 @@ const models = {
     },
     material_destroyer: {
       t: [
-        151,
-        152
+        154,
+        155
       ],
       e: [
         [
@@ -204381,7 +204477,7 @@ const models = {
     },
     moonless_guard: {
       t: [
-        157
+        160
       ],
       e: [
         [
@@ -220949,7 +221045,7 @@ const models = {
     },
     night_fury: {
       t: [
-        158
+        161
       ],
       e: [
         [
@@ -239334,13 +239430,13 @@ const models = {
     },
     night_seal: {
       t: [
-        163
+        166
       ],
       g: 1
     },
     phantom_guard: {
       t: [
-        173
+        176
       ],
       e: [
         [
@@ -252720,19 +252816,19 @@ const models = {
     },
     portable_terminal: {
       t: [
-        174
+        177
       ],
       g: 1
     },
     portal_anchor: {
       t: [
-        175
+        178
       ],
       g: 1
     },
     rebel: {
       t: [
-        176
+        179
       ],
       e: [
         [
@@ -261523,7 +261619,7 @@ const models = {
     },
     requiem: {
       t: [
-        181
+        184
       ],
       e: [
         [
@@ -280425,13 +280521,13 @@ const models = {
     },
     rewind_gear: {
       t: [
-        182
+        185
       ],
       g: 1
     },
     royal_clock: {
       t: [
-        183
+        186
       ],
       e: [
         [
@@ -281408,13 +281504,13 @@ const models = {
     },
     seraph_feather: {
       t: [
-        184
+        187
       ],
       g: 1
     },
     sky_harp: {
       t: [
-        185
+        188
       ],
       e: [
         [
@@ -284678,13 +284774,13 @@ const models = {
     },
     smoke_mushroom: {
       t: [
-        187
+        190
       ],
       g: 1
     },
     solstice: {
       t: [
-        188
+        191
       ],
       e: [
         [
@@ -297674,7 +297770,7 @@ const models = {
     },
     soul_collector: {
       t: [
-        125
+        128
       ],
       e: [
         [
@@ -311314,13 +311410,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        189
+        192
       ],
       g: 1
     },
     sower: {
       t: [
-        190
+        193
       ],
       e: [
         [
@@ -321476,7 +321572,7 @@ const models = {
     },
     sparda: {
       t: [
-        177
+        180
       ],
       e: [
         [
@@ -359612,7 +359708,7 @@ const models = {
     },
     sparda_blade: {
       t: [
-        178
+        181
       ],
       e: [
         [
@@ -385699,7 +385795,7 @@ const models = {
     },
     sparda_guard: {
       t: [
-        179
+        182
       ],
       e: [
         [
@@ -392455,7 +392551,7 @@ const models = {
     },
     sparda_hilt: {
       t: [
-        180
+        183
       ],
       e: [
         [
@@ -398255,8 +398351,8 @@ const models = {
     },
     stars_edge: {
       t: [
-        192,
-        193
+        195,
+        196
       ],
       e: [
         [
@@ -400799,25 +400895,25 @@ const models = {
     },
     tarot_hierophant: {
       t: [
-        194
+        197
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        195
+        198
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        196
+        199
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        198
+        201
       ],
       e: [
         [
@@ -405617,13 +405713,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        201
+        204
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        202
+        205
       ],
       e: [
         [
@@ -411853,8 +411949,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        203,
-        204
+        206,
+        207
       ],
       e: [
         [
@@ -412274,21 +412370,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        206
+        209
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        208
+        211
       ],
       g: 1
     },
     true_excalibur: {
       t: [
-        209,
-        210,
-        211
+        212,
+        213,
+        214
       ],
       e: [
         [
@@ -417363,7 +417459,7 @@ const models = {
     },
     twilight_axe: {
       t: [
-        123
+        126
       ],
       e: [
         [
@@ -431198,7 +431294,7 @@ const models = {
     },
     verdict: {
       t: [
-        212
+        215
       ],
       e: [
         [
@@ -435402,7 +435498,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        213
+        216
       ],
       e: [
         [
@@ -436307,25 +436403,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        219
+        222
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        225
+        228
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        231
+        234
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        232
+        235
       ],
       e: [
         [
@@ -442064,9 +442160,9 @@ const models = {
     },
     armour_molten: {
       t: [
-        235,
-        236,
-        237
+        238,
+        239,
+        240
       ],
       e: [
         [
@@ -443201,9 +443297,9 @@ const models = {
     },
     armour_paladin: {
       t: [
-        235,
         238,
-        239
+        241,
+        242
       ],
       e: [
         [
@@ -444338,9 +444434,9 @@ const models = {
     },
     armour_night_king: {
       t: [
-        235,
-        240,
-        241
+        238,
+        243,
+        244
       ],
       e: [
         [
@@ -445475,9 +445571,9 @@ const models = {
     },
     armour_terra: {
       t: [
-        235,
-        242,
-        243
+        238,
+        245,
+        246
       ],
       e: [
         [
@@ -446612,9 +446708,9 @@ const models = {
     },
     armour_celestial: {
       t: [
-        235,
-        244,
-        245
+        238,
+        247,
+        248
       ],
       e: [
         [
@@ -447749,9 +447845,9 @@ const models = {
     },
     armour_demon: {
       t: [
-        235,
-        246,
-        247
+        238,
+        249,
+        250
       ],
       e: [
         [
@@ -448886,9 +448982,9 @@ const models = {
     },
     armour_combat_suit: {
       t: [
-        235,
-        248,
-        249
+        238,
+        251,
+        252
       ],
       e: [
         [
