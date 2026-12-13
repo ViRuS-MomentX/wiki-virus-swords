@@ -1,12 +1,12 @@
 const counts = {
   weapons: 39,
-  materials: 44,
-  trophies: 56
+  materials: 58,
+  trophies: 57
 };
-const built = "2026-12-10";
+const built = "2026-12-13";
 const words = {
   weapons: "клинков",
-  materials: "материала",
+  materials: "материалов",
   trophies: "достижений"
 };
 const icons = {
@@ -127,6 +127,10 @@ const stills = {
     "images/icons/ash_box.webp",
     "images/icons/ash_box.png"
   ],
+  bio_board: [
+    "images/icons/bio_board.webp",
+    "images/icons/bio_board.png"
+  ],
   black_substance: [
     "images/icons/black_substance.webp",
     "images/icons/black_substance.png"
@@ -170,6 +174,10 @@ const stills = {
   portable_terminal: [
     "images/icons/portable_terminal.webp",
     "images/icons/portable_terminal.png"
+  ],
+  portal_anchor: [
+    "images/icons/portal_anchor.webp",
+    "images/icons/portal_anchor.png"
   ],
   rewind_gear: [
     "images/icons/rewind_gear.webp",
@@ -512,14 +520,29 @@ const rarities = [
       "Антихрист",
       "X-Calibre",
       "Древняя деталь",
-      "Ядро Предвестника",
+      "Ядро Перцептрона",
       "Призывной медный голем",
-      "Призывной малый Предвестник",
+      "Призывной малый Перцептрон",
       "Сборочный купол",
       "Улучшенный крикун",
       "Материальный разрушитель",
       "Портативный терминал",
-      "Энерготурель"
+      "Энерготурель",
+      "Шлем Боевого костюма",
+      "Нагрудник Боевого костюма",
+      "Поножи Боевого костюма",
+      "Ботинки Боевого костюма",
+      "Шлем Боевого костюма +1",
+      "Нагрудник Боевого костюма +1",
+      "Поножи Боевого костюма +1",
+      "Ботинки Боевого костюма +1",
+      "Шлем Боевого костюма +2",
+      "Нагрудник Боевого костюма +2",
+      "Поножи Боевого костюма +2",
+      "Ботинки Боевого костюма +2",
+      "Био-плата",
+      "Якорь порталов",
+      "Боевой костюм"
     ]
   }
 ];
@@ -754,7 +777,7 @@ const items = [
     stats: "Урон 14 · Скорость 1.6",
     damage: 14,
     speed: 1.6,
-    icon: "images/other/4290e3a7d5.png",
+    icon: "images/other/af6962d25c.png",
     obtain: "Эволюция Воли Демона в Незеритовой кузне",
     blood: "ember",
     form: 4,
@@ -1152,7 +1175,7 @@ const items = [
     stats: "Урон 15 · Скорость 0.9",
     damage: 15,
     speed: 0.9,
-    icon: "images/other/34ffeb13e6.png",
+    icon: "images/other/127b9c063d.png",
     obtain: "Эволюция Секиры берсерка в Незеритовой кузне: 6 незеритовых ломов, 6 железных блоков; пепельная кровь со 2-й формы",
     blood: "ember",
     form: 2,
@@ -2135,7 +2158,7 @@ const items = [
         trigger: "Пассивно",
         kind: "passive",
         rest: null,
-        text: "<span>Слушается только технокровь четвёртой</span> <span>формы. В руке чужой крови бьёт током:</span> <span>полсердца в секунду.</span>"
+        text: "<span>Слушается только технокровь. В руке</span> <span>чужой крови бьёт током:</span> <span>полсердца в секунду.</span>"
       },
       {
         name: "Икс-волна",
@@ -2160,7 +2183,7 @@ const items = [
     icon: "images/other/7a384c9724.png",
     obtain: "Сборка у алтаря Древней фабрики, технокровь 4-й формы: 64 древние детали, звезда Незера и лезвие Спарды",
     blood: "techno",
-    form: 4,
+    form: 5,
     method: "assemble",
     methodLabel: "Сборка у алтаря",
     recipe: false,
@@ -2738,18 +2761,18 @@ const items = [
   {
     kind: "material",
     id: "harbinger_core",
-    name: "Ядро Предвестника",
+    name: "Ядро Перцептрона",
     rarity: "TECHNO",
     rarityLabel: "Техно",
     line: "material",
     lore: [
       '<span style="color:#808080"><em>Оно тикает. Не как часы — как сердце.</em></span>',
       "",
-      '<span style="color:#AAAAAA">Всё, что осталось от Предвестника.</span>'
+      '<span style="color:#AAAAAA">Всё, что осталось от Перцептрона.</span>'
     ],
     abilities: [],
     stats: "",
-    obtain: "Предвестник Древней фабрики: 15% за бой, в рейдах 15% / 25% / 30% по уровню; без смертей вдвое выше",
+    obtain: "Перцептрон Древней фабрики: 15% за бой, в рейдах 15% / 25% / 30% по уровню; без смертей вдвое выше",
     icon: "images/icons/harbinger_core.webp",
     method: "drop",
     methodLabel: "Добыча",
@@ -2772,12 +2795,12 @@ const items = [
     ],
     abilities: [
       {
-        name: "Шахтёр",
+        name: "Шахтёры",
         colour: "#FFAA00",
-        trigger: "Кирка, потом руда",
+        trigger: "Теперь в прокате",
         kind: "other",
         rest: null,
-        text: "<span>ПКМ по голему киркой — он остаётся шахтёром.</span> <span>ПКМ рудой или слитком — 10 минут ищет</span> <span>такую же под землёй и несёт всё вам.</span> <span>ПКМ пустой рукой — его сумка.</span>"
+        text: "<span>Шахтёров берут у Бригадира в цеху</span> <span>Древней фабрики (Рудный конвейер).</span>"
       }
     ],
     stats: "",
@@ -2791,16 +2814,16 @@ const items = [
   {
     kind: "material",
     id: "mini_harbinger",
-    name: "Призывной малый Предвестник",
+    name: "Призывной малый Перцептрон",
     rarity: "TECHNO",
     rarityLabel: "Техно",
     line: "material",
     lore: [
       '<span style="color:#808080"><em>Маленький. Злой. Помнит своего создателя.</em></span>',
       "",
-      '<span style="color:#AAAAAA">Правый клик: малый Предвестник на 60 секунд,</span>',
+      '<span style="color:#AAAAAA">Правый клик: малый Перцептрон на 60 секунд,</span>',
       '<span style="color:#AAAAAA">с лучом смерти и ракетами. Предмет тратится.</span>',
-      '<span style="color:#AAAAAA">В строю — не больше 3 малых Предвестников.</span>'
+      '<span style="color:#AAAAAA">В строю — не больше 3 малых Перцептронов.</span>'
     ],
     abilities: [],
     stats: "",
@@ -3263,7 +3286,7 @@ const items = [
         trigger: "ПКМ",
         kind: "rmb",
         rest: null,
-        text: '<span>Открывает терминал Древней фабрики где угодно —</span> <span>но только его лавку: медный голем, малый</span> <span>Предвестник, Энерготурель для маяка (её —</span> <span>только здесь), а когда терминал их откроет —</span> <span>Улучшенный крикун и Материальный разрушитель.</span> <span>Цены и формы крови — как у терминала.</span> <br><span style="color:#808080">Не тратится.</span>'
+        text: '<span>Открывает терминал Древней фабрики где угодно —</span> <span>но только его лавку: медный голем, малый</span> <span>Перцептрон, Энерготурель для маяка (её —</span> <span>только здесь), а когда терминал их откроет —</span> <span>Улучшенный крикун и Материальный разрушитель.</span> <span>Цены и формы крови — как у терминала.</span> <br><span style="color:#808080">Не тратится.</span>'
       }
     ],
     stats: "",
@@ -3401,7 +3424,7 @@ const items = [
       '<span style="color:#AAAAAA">Лежит в сокровищнице Проклятого замка — для</span>',
       '<span style="color:#AAAAAA">любой крови, но каждому лишь один раз за жизнь.</span>',
       '<span style="color:#AAAAAA">Пепельной крови — третья часть Спарды,</span>',
-      '<span style="color:#AAAAAA">технокрови четвёртой формы — сердце X-Calibre.</span>'
+      '<span style="color:#AAAAAA">технокрови пятой формы — сердце X-Calibre.</span>'
     ],
     abilities: [],
     stats: "",
@@ -3411,6 +3434,388 @@ const items = [
     methodLabel: "Находка",
     recipe: false,
     model3d: true
+  },
+  {
+    kind: "material",
+    id: "combat_suit_helmet",
+    name: "Шлем Боевого костюма",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Визор светится, даже когда внутри никого.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/f3bcf1e37b.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_chestplate",
+    name: "Нагрудник Боевого костюма",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Рёбра из меди. Под ними что-то гудит.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>'
+    ],
+    abilities: [
+      {
+        name: "Чипы технокрови",
+        colour: "#55FFFF",
+        trigger: "2 гнезда",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
+    stats: "",
+    obtain: "",
+    icon: "images/other/707d20aee1.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_leggings",
+    name: "Поножи Боевого костюма",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Суставы смазаны чем-то тёплым.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/3f6f522c7a.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_boots",
+    name: "Ботинки Боевого костюма",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Подошвы помнят пол фабрики.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Собирается у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">со второй формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как железная броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/c8369fa375.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus1_helmet",
+    name: "Шлем Боевого костюма +1",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Визор светится, даже когда внутри никого.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/4fd759e8f7.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus1_chestplate",
+    name: "Нагрудник Боевого костюма +1",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Рёбра из меди. Под ними что-то гудит.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>'
+    ],
+    abilities: [
+      {
+        name: "Чипы технокрови",
+        colour: "#55FFFF",
+        trigger: "3 гнезда",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
+    stats: "",
+    obtain: "",
+    icon: "images/other/1d59c2c34b.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus1_leggings",
+    name: "Поножи Боевого костюма +1",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Суставы смазаны чем-то тёплым.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/c8d97c1d54.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus1_boots",
+    name: "Ботинки Боевого костюма +1",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Подошвы помнят пол фабрики.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с третьей формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как алмазная броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/599b51e887.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus2_helmet",
+    name: "Шлем Боевого костюма +2",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Визор светится, даже когда внутри никого.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/040232415e.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus2_chestplate",
+    name: "Нагрудник Боевого костюма +2",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Рёбра из меди. Под ними что-то гудит.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>'
+    ],
+    abilities: [
+      {
+        name: "Чипы технокрови",
+        colour: "#55FFFF",
+        trigger: "4 гнезда",
+        kind: "other",
+        rest: null,
+        text: "<span>Не ломается: на нуле отключается до ремонта.</span> <span>Чинят и улучшают только у терминала фабрики.</span> <span>Чужую кровь бьёт током.</span>"
+      }
+    ],
+    stats: "",
+    obtain: "",
+    icon: "images/other/ee7500e80f.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus2_leggings",
+    name: "Поножи Боевого костюма +2",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Суставы смазаны чем-то тёплым.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/a3a7efe733.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "combat_suit_plus2_boots",
+    name: "Ботинки Боевого костюма +2",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Подошвы помнят пол фабрики.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Улучшен у терминала Древней фабрики,</span>',
+      '<span style="color:#AAAAAA">с четвёртой формы технокрови.</span>',
+      '<span style="color:#AAAAAA">Прочность и защита — как незеритовая броня.</span>',
+      '<span style="color:#AAAAAA">Не ломается: на нуле отключается до ремонта.</span>',
+      '<span style="color:#AAAAAA">Чинят и улучшают только у терминала фабрики.</span>',
+      '<span style="color:#AAAAAA">Чужую кровь бьёт током.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/other/102781bde5.png",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "bio_board",
+    name: "Био-плата",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Дорожки на ней ветвятся сами. Иногда — во сне.</em></span>',
+      "",
+      '<span style="color:#AAAAAA">Каждая победа в рейде Древней фабрики</span>',
+      '<span style="color:#AAAAAA">третьего уровня даёт по одной.</span>',
+      '<span style="color:#AAAAAA">Одна попытка симуляции в терминале фабрики</span>',
+      '<span style="color:#AAAAAA">стирает одну плату — чем бы она ни кончилась.</span>'
+    ],
+    abilities: [],
+    stats: "",
+    obtain: "",
+    icon: "images/icons/bio_board.webp",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
+  },
+  {
+    kind: "material",
+    id: "portal_anchor",
+    name: "Якорь порталов",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "material",
+    lore: [
+      '<span style="color:#808080"><em>Тянет к себе всё фиолетовое.</em></span>'
+    ],
+    abilities: [
+      {
+        name: "Привязка",
+        colour: "#55FFFF",
+        trigger: "Правый клик по порталу в Незер",
+        kind: "other",
+        rest: null,
+        text: "<span>Связывает ваш портал с мех-порталом Древней фабрики:</span> <span>фабрика сможет вести сюда, а он — на фабрику.</span> <span>Один привязанный портал на игрока. Якорь тратится.</span> <span>Порталы врат рейда пиглинов не привязываются.</span>"
+      }
+    ],
+    stats: "",
+    obtain: "",
+    icon: "images/icons/portal_anchor.webp",
+    method: "place",
+    methodLabel: "Святилище",
+    recipe: false,
+    model3d: false
   },
   {
     kind: "armour",
@@ -3625,6 +4030,42 @@ const items = [
     icon: "images/other/31774c2fbd.png",
     method: "secret",
     methodLabel: "Секрет",
+    recipe: false,
+    model3d: true
+  },
+  {
+    kind: "armour",
+    id: "armour_combat_suit",
+    name: "Боевой костюм",
+    rarity: "TECHNO",
+    rarityLabel: "Техно",
+    line: "armour",
+    lore: [
+      "Шлем Боевого костюма",
+      "Нагрудник Боевого костюма",
+      "Поножи Боевого костюма",
+      "Ботинки Боевого костюма"
+    ],
+    abilities: [
+      {
+        name: "Гнёзда чипов",
+        colour: "#f1b94d",
+        trigger: null,
+        kind: null,
+        rest: null,
+        text: "Нагрудник держит 2 чипа технокрови. Не ломается: на нуле прочности элемент отключён, чинят у терминала. Чужую кровь бьёт током."
+      }
+    ],
+    stats: "Броня 15 · Твёрдость 0",
+    armour: 15,
+    toughness: 0,
+    knockback: 0,
+    blood: "techno",
+    form: 0,
+    obtain: "Сборка у терминала Древней фабрики, со второй формы технокрови: 16 древних деталей за элемент.",
+    icon: "images/other/707d20aee1.png",
+    method: "forge",
+    methodLabel: "Ковка у алтаря",
     recipe: false,
     model3d: true
   }
@@ -5078,9 +5519,9 @@ const achievements = [
         description: "Что-то замолчало, а что-то проснулось.",
         frame: "challenge",
         frameLabel: "Испытание",
-        condition: "Победить Предвестника",
+        condition: "Победить Перцептрона",
         icon: "images/icons/harbinger_core.webp",
-        caption: "Ядро Предвестника"
+        caption: "Ядро Перцептрона"
       },
       {
         key: "again_and_again",
@@ -5210,7 +5651,7 @@ const achievements = [
         frameLabel: "Испытание",
         condition: "Пройти рейд фабрики третьего уровня",
         icon: "images/other/897fc1caae.png",
-        caption: "Призывной малый Предвестник"
+        caption: "Призывной малый Перцептрон"
       },
       {
         key: "second_coming",
@@ -5269,7 +5710,7 @@ const achievements = [
         frame: "goal",
         frameLabel: "Цель",
         condition: "Получить Империум",
-        icon: "images/other/4290e3a7d5.png",
+        icon: "images/other/af6962d25c.png",
         caption: "Империум"
       },
       {
@@ -5351,6 +5792,16 @@ const achievements = [
         condition: "Пробить бедрок Материальным разрушителем",
         icon: "images/other/fb4e721ad2.png",
         caption: "Материальный разрушитель"
+      },
+      {
+        key: "philanthropist",
+        title: "Филантроп",
+        description: "Фабрика запомнила, кто её чинил. Теперь у неё твоё лицо.",
+        frame: "challenge",
+        frameLabel: "Испытание",
+        condition: "Вложить больше всех деталей в механизм Древней фабрики",
+        icon: "images/icons/ancient_part.webp",
+        caption: "Древняя деталь"
       }
     ]
   }
@@ -5375,7 +5826,7 @@ const blood = [
       {
         id: "imperium",
         name: "Империум",
-        icon: "images/other/4290e3a7d5.png",
+        icon: "images/other/af6962d25c.png",
         form: 4,
         crown: true
       },
@@ -5417,7 +5868,7 @@ const blood = [
       {
         id: "magmoros",
         name: "Магморос",
-        icon: "images/other/34ffeb13e6.png",
+        icon: "images/other/127b9c063d.png",
         form: 2,
         crown: false
       },
@@ -5647,20 +6098,18 @@ const blood = [
     colour: "#3FD9C0",
     motto: "В ней течёт ток. Металл ей родня.",
     perks: [
-      "Одно гнездо для чипа: урон, защита или способность.",
-      "Гнёзд для чипов — два.",
-      "Гнёзд для чипов — три.",
-      "Гнёзд для чипов — четыре."
+      "Терминал фабрики слушается: машины, устройства, чипы — в нагрудник Боевого костюма.",
+      "Рецепт Боевого костюма: собирается у терминала, в нагруднике 2 гнезда для чипов.",
+      "Костюм улучшается до «+1»: защита как у алмазной брони, 3 гнезда.",
+      "Костюм улучшается до «+2»: защита как у незеритовой, 4 гнезда. Отвечает Антихрист.",
+      "Отвечает X-Calibre, куётся чип «Транспорт»; титул «Бог из Машины»."
     ],
     formless: false,
     sanctum: "Древняя фабрика",
     secondPrice: [
       "24 древних деталей"
     ],
-    thirdPrice: [
-      "64 древних деталей",
-      "Ядро Предвестника"
-    ],
+    thirdPrice: [],
     weapons: [
       {
         id: "antichrist",
@@ -5673,7 +6122,7 @@ const blood = [
         id: "x_calibre",
         name: "X-Calibre",
         icon: "images/other/7a384c9724.png",
-        form: 4,
+        form: 5,
         crown: false
       },
       {
@@ -6036,6 +6485,23 @@ const models = {
       h: 128
     },
     {
+      src: "images/models/d065d33bc6.png",
+      w: 32,
+      h: 32,
+      n: 8,
+      ft: 3,
+      o: [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
       src: "images/models/029c4fa7a9.png",
       w: 32,
       h: 32,
@@ -6351,6 +6817,66 @@ const models = {
       src: "images/models/f615cfdb8b.png",
       w: 16,
       h: 16
+    },
+    {
+      src: "images/models/bdb55030b6.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/551d205499.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/45625cedcc.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/5b3aed0ded.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/306d512d39.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/a2323c4b0f.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/65c7e180df.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/3e21f999e0.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/c9f1387fb1.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/4f96344582.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/ef2423cde3.png",
+      w: 32,
+      h: 32
+    },
+    {
+      src: "images/models/14927d543f.png",
+      w: 32,
+      h: 32
     },
     {
       src: "images/models/21818a50fb.png",
@@ -6935,6 +7461,23 @@ const models = {
       ]
     },
     {
+      src: "images/models/781d8f3d21.png",
+      w: 32,
+      h: 32,
+      n: 8,
+      ft: 3,
+      o: [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
       src: "images/models/05169cdb30.png",
       w: 128,
       h: 128
@@ -7481,6 +8024,16 @@ const models = {
       src: "images/models/12ab93f47b.png",
       w: 128,
       h: 64
+    },
+    {
+      src: "images/models/7eba44544b.png",
+      w: 64,
+      h: 32
+    },
+    {
+      src: "images/models/812d9ce5f9.png",
+      w: 64,
+      h: 32
     }
   ],
   models: {
@@ -69370,15 +69923,21 @@ const models = {
         }
       }
     },
-    black_substance: {
+    bio_board: {
       t: [
         13
       ],
       g: 1
     },
-    bouquet_of_lies: {
+    black_substance: {
       t: [
         14
+      ],
+      g: 1
+    },
+    bouquet_of_lies: {
+      t: [
+        15
       ],
       e: [
         [
@@ -73117,7 +73676,7 @@ const models = {
     },
     calamity: {
       t: [
-        15
+        16
       ],
       e: [
         [
@@ -86297,7 +86856,7 @@ const models = {
     },
     celestial: {
       t: [
-        16,
+        17,
         10
       ],
       e: [
@@ -88069,14 +88628,86 @@ const models = {
     },
     celestial_shard: {
       t: [
-        21
+        22
+      ],
+      g: 1
+    },
+    combat_suit_boots: {
+      t: [
+        75
+      ],
+      g: 1
+    },
+    combat_suit_chestplate: {
+      t: [
+        76
+      ],
+      g: 1
+    },
+    combat_suit_helmet: {
+      t: [
+        77
+      ],
+      g: 1
+    },
+    combat_suit_leggings: {
+      t: [
+        78
+      ],
+      g: 1
+    },
+    combat_suit_plus1_boots: {
+      t: [
+        79
+      ],
+      g: 1
+    },
+    combat_suit_plus1_chestplate: {
+      t: [
+        80
+      ],
+      g: 1
+    },
+    combat_suit_plus1_helmet: {
+      t: [
+        81
+      ],
+      g: 1
+    },
+    combat_suit_plus1_leggings: {
+      t: [
+        82
+      ],
+      g: 1
+    },
+    combat_suit_plus2_boots: {
+      t: [
+        83
+      ],
+      g: 1
+    },
+    combat_suit_plus2_chestplate: {
+      t: [
+        84
+      ],
+      g: 1
+    },
+    combat_suit_plus2_helmet: {
+      t: [
+        85
+      ],
+      g: 1
+    },
+    combat_suit_plus2_leggings: {
+      t: [
+        86
       ],
       g: 1
     },
     crimson: {
       t: [
-        74,
-        75
+        87,
+        88
       ],
       e: [
         [
@@ -89304,7 +89935,7 @@ const models = {
     },
     cutter: {
       t: [
-        76
+        89
       ],
       e: [
         [
@@ -96899,7 +97530,7 @@ const models = {
     },
     demon_slayer: {
       t: [
-        83
+        96
       ],
       e: [
         [
@@ -106314,13 +106945,13 @@ const models = {
     },
     demon_soul: {
       t: [
-        84
+        97
       ],
       g: 1
     },
     demon_will: {
       t: [
-        85
+        98
       ],
       e: [
         [
@@ -116970,7 +117601,7 @@ const models = {
     },
     demonic_cutter: {
       t: [
-        86
+        99
       ],
       e: [
         [
@@ -119624,7 +120255,7 @@ const models = {
     },
     doom: {
       t: [
-        87
+        100
       ],
       e: [
         [
@@ -126309,7 +126940,7 @@ const models = {
     },
     encephalo_blade: {
       t: [
-        78
+        91
       ],
       e: [
         [
@@ -131109,7 +131740,7 @@ const models = {
     },
     encephalo_sword: {
       t: [
-        77
+        90
       ],
       e: [
         [
@@ -134479,13 +135110,13 @@ const models = {
     },
     energy_turret: {
       t: [
-        88
+        101
       ],
       g: 1
     },
     enigma: {
       t: [
-        89
+        102
       ],
       e: [
         [
@@ -140132,19 +140763,19 @@ const models = {
     },
     fire_pouch: {
       t: [
-        91
+        104
       ],
       g: 1
     },
     forge_heart: {
       t: [
-        92
+        105
       ],
       g: 1
     },
     forgotten_key: {
       t: [
-        93
+        106
       ],
       e: [
         [
@@ -140882,7 +141513,7 @@ const models = {
     },
     forgotten_key_moss: {
       t: [
-        94
+        107
       ],
       e: [
         [
@@ -141620,7 +142251,7 @@ const models = {
     },
     golden_phoenix: {
       t: [
-        111
+        124
       ],
       e: [
         [
@@ -160200,14 +160831,14 @@ const models = {
     },
     harbinger_core: {
       t: [
-        113
+        126
       ],
       g: 1
     },
     hell_essence: {
       t: [
-        114,
-        115
+        127,
+        128
       ],
       e: [
         [
@@ -160627,7 +161258,7 @@ const models = {
     },
     hyperion: {
       t: [
-        116
+        129
       ],
       e: [
         [
@@ -181027,9 +181658,9 @@ const models = {
     },
     imperium: {
       t: [
-        117,
-        118,
-        119
+        130,
+        131,
+        132
       ],
       e: [
         [
@@ -185766,32 +186397,32 @@ const models = {
     },
     jungle_box: {
       t: [
-        120
+        133
       ],
       g: 1
     },
     jungle_heart: {
       t: [
-        121
+        134
       ],
       g: 1
     },
     jungle_shard: {
       t: [
-        122
+        135
       ],
       g: 1
     },
     lord_soul: {
       t: [
-        135
+        148
       ],
       g: 1
     },
     lucifer: {
       t: [
-        136,
-        137
+        149,
+        150
       ],
       e: [
         [
@@ -201511,8 +202142,8 @@ const models = {
     },
     magmoros: {
       t: [
-        74,
-        75
+        87,
+        88
       ],
       e: [
         [
@@ -203360,8 +203991,8 @@ const models = {
     },
     material_destroyer: {
       t: [
-        138,
-        139
+        151,
+        152
       ],
       e: [
         [
@@ -203750,7 +204381,7 @@ const models = {
     },
     moonless_guard: {
       t: [
-        144
+        157
       ],
       e: [
         [
@@ -220318,7 +220949,7 @@ const models = {
     },
     night_fury: {
       t: [
-        145
+        158
       ],
       e: [
         [
@@ -238703,13 +239334,13 @@ const models = {
     },
     night_seal: {
       t: [
-        150
+        163
       ],
       g: 1
     },
     phantom_guard: {
       t: [
-        160
+        173
       ],
       e: [
         [
@@ -252089,13 +252720,19 @@ const models = {
     },
     portable_terminal: {
       t: [
-        161
+        174
+      ],
+      g: 1
+    },
+    portal_anchor: {
+      t: [
+        175
       ],
       g: 1
     },
     rebel: {
       t: [
-        162
+        176
       ],
       e: [
         [
@@ -260886,7 +261523,7 @@ const models = {
     },
     requiem: {
       t: [
-        167
+        181
       ],
       e: [
         [
@@ -279788,13 +280425,13 @@ const models = {
     },
     rewind_gear: {
       t: [
-        168
+        182
       ],
       g: 1
     },
     royal_clock: {
       t: [
-        169
+        183
       ],
       e: [
         [
@@ -280771,13 +281408,13 @@ const models = {
     },
     seraph_feather: {
       t: [
-        170
+        184
       ],
       g: 1
     },
     sky_harp: {
       t: [
-        171
+        185
       ],
       e: [
         [
@@ -284041,13 +284678,13 @@ const models = {
     },
     smoke_mushroom: {
       t: [
-        173
+        187
       ],
       g: 1
     },
     solstice: {
       t: [
-        174
+        188
       ],
       e: [
         [
@@ -297037,7 +297674,7 @@ const models = {
     },
     soul_collector: {
       t: [
-        112
+        125
       ],
       e: [
         [
@@ -310677,13 +311314,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        175
+        189
       ],
       g: 1
     },
     sower: {
       t: [
-        176
+        190
       ],
       e: [
         [
@@ -320839,7 +321476,7 @@ const models = {
     },
     sparda: {
       t: [
-        163
+        177
       ],
       e: [
         [
@@ -358975,7 +359612,7 @@ const models = {
     },
     sparda_blade: {
       t: [
-        164
+        178
       ],
       e: [
         [
@@ -385062,7 +385699,7 @@ const models = {
     },
     sparda_guard: {
       t: [
-        165
+        179
       ],
       e: [
         [
@@ -391818,7 +392455,7 @@ const models = {
     },
     sparda_hilt: {
       t: [
-        166
+        180
       ],
       e: [
         [
@@ -397618,8 +398255,8 @@ const models = {
     },
     stars_edge: {
       t: [
-        178,
-        179
+        192,
+        193
       ],
       e: [
         [
@@ -400162,25 +400799,25 @@ const models = {
     },
     tarot_hierophant: {
       t: [
-        180
+        194
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        181
+        195
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        182
+        196
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        184
+        198
       ],
       e: [
         [
@@ -404980,13 +405617,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        187
+        201
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        188
+        202
       ],
       e: [
         [
@@ -411216,8 +411853,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        189,
-        190
+        203,
+        204
       ],
       e: [
         [
@@ -411637,21 +412274,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        192
+        206
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        194
+        208
       ],
       g: 1
     },
     true_excalibur: {
       t: [
-        195,
-        196,
-        197
+        209,
+        210,
+        211
       ],
       e: [
         [
@@ -416726,7 +417363,7 @@ const models = {
     },
     twilight_axe: {
       t: [
-        110
+        123
       ],
       e: [
         [
@@ -430561,7 +431198,7 @@ const models = {
     },
     verdict: {
       t: [
-        198
+        212
       ],
       e: [
         [
@@ -434765,7 +435402,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        199
+        213
       ],
       e: [
         [
@@ -435670,25 +436307,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        205
+        219
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        211
+        225
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        217
+        231
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        218
+        232
       ],
       e: [
         [
@@ -441427,9 +442064,9 @@ const models = {
     },
     armour_molten: {
       t: [
-        221,
-        222,
-        223
+        235,
+        236,
+        237
       ],
       e: [
         [
@@ -442564,9 +443201,9 @@ const models = {
     },
     armour_paladin: {
       t: [
-        221,
-        224,
-        225
+        235,
+        238,
+        239
       ],
       e: [
         [
@@ -443701,9 +444338,9 @@ const models = {
     },
     armour_night_king: {
       t: [
-        221,
-        226,
-        227
+        235,
+        240,
+        241
       ],
       e: [
         [
@@ -444838,9 +445475,9 @@ const models = {
     },
     armour_terra: {
       t: [
-        221,
-        228,
-        229
+        235,
+        242,
+        243
       ],
       e: [
         [
@@ -445975,9 +446612,9 @@ const models = {
     },
     armour_celestial: {
       t: [
-        221,
-        230,
-        231
+        235,
+        244,
+        245
       ],
       e: [
         [
@@ -447112,9 +447749,1146 @@ const models = {
     },
     armour_demon: {
       t: [
-        221,
-        232,
-        233
+        235,
+        246,
+        247
+      ],
+      e: [
+        [
+          -1,
+          23,
+          -1,
+          1,
+          30,
+          1,
+          0,
+          [
+            [
+              0,
+              0.5,
+              0.5,
+              1,
+              2.25,
+              0,
+              0
+            ],
+            [
+              1,
+              1.5,
+              0.5,
+              2,
+              2.25,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0.5,
+              1.5,
+              2.25,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0.5,
+              0.5,
+              2.25,
+              0,
+              0
+            ],
+            [
+              4,
+              1,
+              0.5,
+              0.5,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              1.5,
+              0.5,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          -6,
+          21,
+          -1.5,
+          6,
+          24,
+          1.5,
+          0,
+          [
+            [
+              0,
+              0.75,
+              7.25,
+              3.75,
+              8,
+              0,
+              0
+            ],
+            [
+              1,
+              4.5,
+              7.25,
+              7.5,
+              8,
+              0,
+              0
+            ],
+            [
+              2,
+              3.75,
+              7.25,
+              4.5,
+              8,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              7.25,
+              0.75,
+              8,
+              0,
+              0
+            ],
+            [
+              4,
+              3.75,
+              7.25,
+              0.75,
+              6.5,
+              0,
+              0
+            ],
+            [
+              5,
+              6.75,
+              7.25,
+              3.75,
+              6.5,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          0.9,
+          1,
+          -1,
+          2.9,
+          12,
+          1,
+          0,
+          [
+            [
+              0,
+              2.5,
+              0.5,
+              3,
+              3.25,
+              0,
+              0
+            ],
+            [
+              1,
+              3.5,
+              0.5,
+              4,
+              3.25,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              0.5,
+              3.5,
+              3.25,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              0.5,
+              2.5,
+              3.25,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              0.5,
+              2.5,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              3.5,
+              0.5,
+              3,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          -2.9,
+          1,
+          -1,
+          -0.9,
+          12,
+          1,
+          0,
+          [
+            [
+              0,
+              11,
+              4.5,
+              10.5,
+              7.25,
+              0,
+              0
+            ],
+            [
+              1,
+              12,
+              4.5,
+              11.5,
+              7.25,
+              0,
+              0
+            ],
+            [
+              2,
+              10.5,
+              4.5,
+              10,
+              7.25,
+              0,
+              0
+            ],
+            [
+              3,
+              11.5,
+              4.5,
+              11,
+              7.25,
+              0,
+              0
+            ],
+            [
+              4,
+              10.5,
+              4.5,
+              11,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              11,
+              4.5,
+              11.5,
+              4,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          1,
+          14,
+          -1,
+          3,
+          21,
+          1,
+          0,
+          [
+            [
+              0,
+              4.5,
+              0.5,
+              5,
+              2.25,
+              0,
+              0
+            ],
+            [
+              1,
+              5.5,
+              0.5,
+              6,
+              2.25,
+              0,
+              0
+            ],
+            [
+              2,
+              5,
+              0.5,
+              5.5,
+              2.25,
+              0,
+              0
+            ],
+            [
+              3,
+              4,
+              0.5,
+              4.5,
+              2.25,
+              0,
+              0
+            ],
+            [
+              4,
+              5,
+              0.5,
+              4.5,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              5.5,
+              0.5,
+              5,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          -3,
+          14,
+          -1,
+          -1,
+          21,
+          1,
+          0,
+          [
+            [
+              0,
+              12.5,
+              4.5,
+              13,
+              6.25,
+              0,
+              0
+            ],
+            [
+              1,
+              13.5,
+              4.5,
+              14,
+              6.25,
+              0,
+              0
+            ],
+            [
+              2,
+              13,
+              4.5,
+              13.5,
+              6.25,
+              0,
+              0
+            ],
+            [
+              3,
+              12,
+              4.5,
+              12.5,
+              6.25,
+              0,
+              0
+            ],
+            [
+              4,
+              13,
+              4.5,
+              12.5,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              13.5,
+              4.5,
+              13,
+              4,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          -4,
+          12,
+          -1,
+          4,
+          14,
+          1,
+          0,
+          [
+            [
+              0,
+              0.5,
+              12.5,
+              2.5,
+              13,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              12.5,
+              5,
+              13,
+              0,
+              0
+            ],
+            [
+              2,
+              2.5,
+              12.5,
+              3,
+              13,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              12.5,
+              0.5,
+              13,
+              0,
+              0
+            ],
+            [
+              4,
+              2.5,
+              12.5,
+              0.5,
+              12,
+              0,
+              0
+            ],
+            [
+              5,
+              4.5,
+              12.5,
+              2.5,
+              12,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          -6,
+          0,
+          -6,
+          6,
+          1,
+          6,
+          0,
+          [
+            [
+              0,
+              3,
+              11,
+              6,
+              11.25,
+              0,
+              0
+            ],
+            [
+              1,
+              9,
+              11,
+              12,
+              11.25,
+              0,
+              0
+            ],
+            [
+              2,
+              6,
+              11,
+              9,
+              11.25,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              11,
+              3,
+              11.25,
+              0,
+              0
+            ],
+            [
+              4,
+              6,
+              11,
+              3,
+              8,
+              0,
+              0
+            ],
+            [
+              5,
+              9,
+              11,
+              6,
+              8,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          -4.5,
+          11.5,
+          -2.5,
+          4.5,
+          24.5,
+          2.5,
+          0,
+          [
+            [
+              0,
+              5,
+              10,
+              7,
+              16,
+              2,
+              0
+            ],
+            [
+              1,
+              8,
+              10,
+              10,
+              16,
+              2,
+              0
+            ],
+            [
+              2,
+              7,
+              10,
+              8,
+              16,
+              2,
+              0
+            ],
+            [
+              3,
+              4,
+              10,
+              5,
+              16,
+              2,
+              0
+            ],
+            [
+              4,
+              7,
+              10,
+              5,
+              8,
+              2,
+              0
+            ],
+            [
+              5,
+              9,
+              10,
+              7,
+              8,
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          -0.6,
+          -0.5,
+          -2.5,
+          4.4,
+          12.5,
+          2.5,
+          0,
+          [
+            [
+              0,
+              1,
+              10,
+              2,
+              16,
+              2,
+              0
+            ],
+            [
+              1,
+              3,
+              10,
+              4,
+              16,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              10,
+              3,
+              16,
+              2,
+              0
+            ],
+            [
+              3,
+              0,
+              10,
+              1,
+              16,
+              2,
+              0
+            ],
+            [
+              4,
+              2,
+              10,
+              1,
+              8,
+              2,
+              0
+            ],
+            [
+              5,
+              3,
+              10,
+              2,
+              8,
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          -4.4,
+          -0.5,
+          -2.5,
+          0.6,
+          12.5,
+          2.5,
+          0,
+          [
+            [
+              0,
+              2,
+              10,
+              1,
+              16,
+              2,
+              0
+            ],
+            [
+              1,
+              4,
+              10,
+              3,
+              16,
+              2,
+              0
+            ],
+            [
+              2,
+              1,
+              10,
+              0,
+              16,
+              2,
+              0
+            ],
+            [
+              3,
+              3,
+              10,
+              2,
+              16,
+              2,
+              0
+            ],
+            [
+              4,
+              1,
+              10,
+              2,
+              8,
+              2,
+              0
+            ],
+            [
+              5,
+              2,
+              10,
+              3,
+              8,
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          -5,
+          22,
+          -5,
+          5,
+          32,
+          5,
+          0,
+          [
+            [
+              0,
+              2,
+              4,
+              4,
+              8,
+              1,
+              0
+            ],
+            [
+              1,
+              6,
+              4,
+              8,
+              8,
+              1,
+              0
+            ],
+            [
+              2,
+              4,
+              4,
+              6,
+              8,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              4,
+              2,
+              8,
+              1,
+              0
+            ],
+            [
+              4,
+              4,
+              4,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              5,
+              6,
+              4,
+              4,
+              0,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          -5,
+          11,
+          -3,
+          5,
+          25,
+          3,
+          0,
+          [
+            [
+              0,
+              5,
+              10,
+              7,
+              16,
+              1,
+              0
+            ],
+            [
+              1,
+              8,
+              10,
+              10,
+              16,
+              1,
+              0
+            ],
+            [
+              2,
+              7,
+              10,
+              8,
+              16,
+              1,
+              0
+            ],
+            [
+              3,
+              4,
+              10,
+              5,
+              16,
+              1,
+              0
+            ],
+            [
+              4,
+              7,
+              10,
+              5,
+              8,
+              1,
+              0
+            ],
+            [
+              5,
+              9,
+              10,
+              7,
+              8,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          3,
+          11,
+          -3,
+          9,
+          25,
+          3,
+          [
+            2,
+            10,
+            5,
+            22,
+            0,
+            0
+          ],
+          [
+            [
+              0,
+              11,
+              10,
+              12,
+              16,
+              1,
+              0
+            ],
+            [
+              1,
+              13,
+              10,
+              14,
+              16,
+              1,
+              0
+            ],
+            [
+              2,
+              12,
+              10,
+              13,
+              16,
+              1,
+              0
+            ],
+            [
+              3,
+              10,
+              10,
+              11,
+              16,
+              1,
+              0
+            ],
+            [
+              4,
+              12,
+              10,
+              11,
+              8,
+              1,
+              0
+            ],
+            [
+              5,
+              13,
+              10,
+              12,
+              8,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          -9,
+          11,
+          -3,
+          -3,
+          25,
+          3,
+          [
+            2,
+            -10,
+            -5,
+            22,
+            0,
+            0
+          ],
+          [
+            [
+              0,
+              12,
+              10,
+              11,
+              16,
+              1,
+              0
+            ],
+            [
+              1,
+              14,
+              10,
+              13,
+              16,
+              1,
+              0
+            ],
+            [
+              2,
+              11,
+              10,
+              10,
+              16,
+              1,
+              0
+            ],
+            [
+              3,
+              13,
+              10,
+              12,
+              16,
+              1,
+              0
+            ],
+            [
+              4,
+              11,
+              10,
+              12,
+              8,
+              1,
+              0
+            ],
+            [
+              5,
+              12,
+              10,
+              13,
+              8,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          -1.1,
+          -1,
+          -3,
+          4.9,
+          13,
+          3,
+          0,
+          [
+            [
+              0,
+              1,
+              10,
+              2,
+              16,
+              1,
+              0
+            ],
+            [
+              1,
+              3,
+              10,
+              4,
+              16,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              10,
+              3,
+              16,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              10,
+              1,
+              16,
+              1,
+              0
+            ],
+            [
+              4,
+              2,
+              10,
+              1,
+              8,
+              1,
+              0
+            ],
+            [
+              5,
+              3,
+              10,
+              2,
+              8,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          -4.9,
+          -1,
+          -3,
+          1.1,
+          13,
+          3,
+          0,
+          [
+            [
+              0,
+              2,
+              10,
+              1,
+              16,
+              1,
+              0
+            ],
+            [
+              1,
+              4,
+              10,
+              3,
+              16,
+              1,
+              0
+            ],
+            [
+              2,
+              1,
+              10,
+              0,
+              16,
+              1,
+              0
+            ],
+            [
+              3,
+              3,
+              10,
+              2,
+              16,
+              1,
+              0
+            ],
+            [
+              4,
+              1,
+              10,
+              2,
+              8,
+              1,
+              0
+            ],
+            [
+              5,
+              2,
+              10,
+              3,
+              8,
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      d: {
+        gui: {
+          rotation: [
+            0,
+            180,
+            0
+          ]
+        }
+      }
+    },
+    armour_combat_suit: {
+      t: [
+        235,
+        248,
+        249
       ],
       e: [
         [
