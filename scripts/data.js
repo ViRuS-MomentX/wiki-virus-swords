@@ -3,7 +3,7 @@ const counts = {
   materials: 58,
   trophies: 57
 };
-const built = "2026-12-13";
+const built = "2026-12-16";
 const words = {
   weapons: "клинков",
   materials: "материалов",
@@ -4900,7 +4900,7 @@ const altar = [
     at: "Древняя фабрика",
     time: "",
     blood: "Техноорганическая кровь",
-    form: 4,
+    form: 5,
     costs: [
       {
         key: "ancient_part",
