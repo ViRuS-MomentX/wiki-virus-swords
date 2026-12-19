@@ -3,7 +3,7 @@ const counts = {
   materials: 58,
   trophies: 57
 };
-const built = "2026-12-16";
+const built = "2026-12-19";
 const words = {
   weapons: "клинков",
   materials: "материалов",
@@ -2186,7 +2186,7 @@ const items = [
     icon: "images/other/7a384c9724.png",
     obtain: "Сборка у алтаря Древней фабрики, технокровь 4-й формы: 64 древние детали, звезда Незера и лезвие Спарды",
     blood: "techno",
-    form: 5,
+    form: 4,
     method: "assemble",
     methodLabel: "Сборка у алтаря",
     recipe: false,
@@ -2771,7 +2771,9 @@ const items = [
     lore: [
       '<span style="color:#808080"><em>Оно тикает. Не как часы — как сердце.</em></span>',
       "",
-      '<span style="color:#AAAAAA">Всё, что осталось от Перцептрона.</span>'
+      '<span style="color:#AAAAAA">Всё, что осталось от Перцептрона.</span>',
+      '<span style="color:#AAAAAA">Нужно малому Перцептрону — и терминалу,</span>',
+      '<span style="color:#AAAAAA">когда Угасание откроет то, что он стерёг.</span>'
     ],
     abilities: [],
     stats: "",
@@ -2822,11 +2824,12 @@ const items = [
     rarityLabel: "Техно",
     line: "material",
     lore: [
-      '<span style="color:#808080"><em>Маленький. Злой. Помнит своего создателя.</em></span>',
+      '<span style="color:#808080"><em>Уже не маленький. Всё такой же злой.</em></span>',
+      '<span style="color:#808080"><em>Внутри — ядро настоящего Перцептрона.</em></span>',
       "",
       '<span style="color:#AAAAAA">Правый клик: малый Перцептрон на 60 секунд,</span>',
       '<span style="color:#AAAAAA">с лучом смерти и ракетами. Предмет тратится.</span>',
-      '<span style="color:#AAAAAA">В строю — не больше 3 малых Перцептронов.</span>'
+      '<span style="color:#AAAAAA">В строю — только один.</span>'
     ],
     abilities: [],
     stats: "",
@@ -3427,7 +3430,7 @@ const items = [
       '<span style="color:#AAAAAA">Лежит в сокровищнице Проклятого замка — для</span>',
       '<span style="color:#AAAAAA">любой крови, но каждому лишь один раз за жизнь.</span>',
       '<span style="color:#AAAAAA">Пепельной крови — третья часть Спарды,</span>',
-      '<span style="color:#AAAAAA">технокрови пятой формы — сердце X-Calibre.</span>'
+      '<span style="color:#AAAAAA">технокрови после «Контура» — сердце X-Calibre.</span>'
     ],
     abilities: [],
     stats: "",
@@ -4823,6 +4826,10 @@ const altar = [
       {
         key: "ancient_part",
         n: 20
+      },
+      {
+        key: "harbinger_core",
+        n: 1
       }
     ]
   },
@@ -4900,7 +4907,7 @@ const altar = [
     at: "Древняя фабрика",
     time: "",
     blood: "Техноорганическая кровь",
-    form: 5,
+    form: 4,
     costs: [
       {
         key: "ancient_part",
@@ -6182,8 +6189,8 @@ const blood = [
       "Терминал фабрики слушается: машины, устройства, чипы — в нагрудник Боевого костюма.",
       "Рецепт Боевого костюма (у терминала): двойной прыжок, прочность вдвое выше, 3 гнезда для чипов.",
       "Костюм улучшается до «+1»: защита как у алмазной брони, 4 гнезда.",
-      "Костюм улучшается до «+2»: защита как у незеритовой, 5 гнёзд. Отвечает Антихрист.",
-      "Отвечает X-Calibre, куётся чип «Транспорт»; титул «Бог из Машины»."
+      "Костюм улучшается до «+2»: защита как у незеритовой, 5 гнёзд. Отвечает Антихрист; победа в «Контуре» — X-Calibre и чип «Транспорт».",
+      "Эволюция без укола: кровь переписала себя сама. Титул «Бог из Машины», «Журнал ZorahM-GPT»."
     ],
     formless: false,
     sanctum: "Древняя фабрика",
@@ -6203,7 +6210,7 @@ const blood = [
         id: "x_calibre",
         name: "X-Calibre",
         icon: "images/other/7a384c9724.png",
-        form: 5,
+        form: 4,
         crown: false
       },
       {
