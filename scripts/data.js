@@ -249633,7 +249633,7 @@ const models = {
         fixed: {
           rotation: [
             0,
-            -90,
+            0,
             0
           ],
           translation: [
