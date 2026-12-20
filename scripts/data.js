@@ -741,24 +741,42 @@ const items = [
     line: "hell",
     lore: [
       '<span style="color:#808080"><em>В гарду вплавлена звезда Незера —</em></span>',
-      '<span style="color:#808080"><em>сердце иссушителя. Она ещё горит.</em></span>'
+      '<span style="color:#808080"><em>сердце иссушителя. Она ещё горит.</em></span>',
+      '<span style="color:#AAAAAA">Способности бьют <span style="color:#FFFFFF">чистым уроном</span>: броня,</span>',
+      '<span style="color:#AAAAAA">защита и щит его не держат.</span>'
     ],
     abilities: [
+      {
+        name: "Звёздный распад",
+        colour: "#FFAA00",
+        trigger: "Пассивно",
+        kind: "passive",
+        rest: null,
+        text: "<span>Полный удар и каждая способность кладут</span> <span>заряды распада: −12% брони и твёрдости и +4%</span> <span>ко всему урону по цели за заряд. До 5, 8 секунд.</span>"
+      },
       {
         name: "Свеча зажигания",
         colour: "#55FFFF",
         trigger: "ПКМ",
         kind: "rmb",
-        rest: "60 с",
-        text: "<span>Кольцо иссушающего огня на 8 блоков: 12 урона,</span> <span>отбрасывание, Иссушение II. 15 секунд клинок</span> <span>горит: удары на 50% сильнее и иссушают.</span>"
+        rest: "45 с",
+        text: "<span>Вспышка на 6 блоков: 6 чистого урона, 2 заряда.</span> <span>10 секунд Прайма: каждый взмах пускает Звёздный</span> <span>серп на 10 блоков — 3 чистого урона и заряд.</span>"
       },
       {
-        name: "Падение звезды",
+        name: "Венец иссушителя",
         colour: "#55FFFF",
         trigger: "Shift + правый клик",
         kind: "other",
-        rest: "90 с",
-        text: "<span>Звезда взлетает и падает туда, куда вы смотрите</span> <span>(до 30 блоков): 16 урона в радиусе 5, Иссушение III.</span> <span>С горящей свечой — радиус 8.</span>"
+        rest: "60 с",
+        text: "<span>Цель под прицелом (до 25 блоков) 4 секунды без</span> <span>брони; три черепа бьют по 3 чистого урона.</span> <span>В конце — казнь, если у неё меньше четверти</span> <span>здоровья: не спасут ни тотем, ни кровь.</span> <span>Иначе ещё 4 урона.</span>"
+      },
+      {
+        name: "Сверхновая",
+        colour: "#55FFFF",
+        trigger: "Удерживать правую кнопку",
+        kind: "other",
+        rest: "3 мин",
+        text: "<span>Звезда 2 секунды стягивает врагов в радиусе 13,</span> <span>и на них падает исполинский клинок: 4 + ¼ их</span> <span>брони и твёрдости + 10% здоровья (до 20)</span> <span>чистого урона и сразу 5 зарядов распада.</span>"
       },
       {
         name: "Сердце звезды",
@@ -766,15 +784,7 @@ const items = [
         trigger: "Пассивно",
         kind: "passive",
         rest: null,
-        text: "<span>Иссушение вас не берёт. Убийство иссушённого</span> <span>врага сокращает обе перезарядки на 10 секунд.</span>"
-      },
-      {
-        name: "Гроза иссушителей",
-        colour: "#FFAA00",
-        trigger: "Пассивно",
-        kind: "passive",
-        rest: null,
-        text: "<span>Иссушители и скелеты-иссушители получают</span> <span>двойной урон от клинка.</span>"
+        text: "<span>Иссушение вас не берёт. Убийство цели</span> <span>с распадом лечит на 2 сердца.</span>"
       }
     ],
     stats: "Урон 14 · Скорость 1.6",
@@ -5930,7 +5940,7 @@ const blood = [
       "Огнестойкость: огонь, лава и магма не ранят.",
       "Ходит по лаве, как по камню, а с Shift ныряет в неё; в Незере бьёт сильнее.",
       "Удар поджигает цель, а по горящим и по рождённым в огне бьёт на 10% сильнее; кто ударит вас, загорится сам.",
-      "Смертельный удар не убивает, как тотем: 30 секунд пламени — сопротивление, пять огненных шаров кружат вокруг и бьют всех вокруг, Незер Прайм бьёт всех, кроме союзников, и иссушает сильнее. Раз в 10 минут."
+      "Смертельный удар не убивает, как тотем: 30 секунд пламени — сопротивление, пять огненных шаров кружат вокруг и бьют всех вокруг, Незер Прайм бьёт всех, кроме союзников, и разъедает броню быстрее. Раз в 10 минут."
     ],
     formless: false,
     sanctum: "Незеритовая кузня",
@@ -6648,302 +6658,7 @@ const models = {
       h: 64
     },
     {
-      src: "images/models/95d9dfa66f.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/a3bfb74525.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/d42f925a84.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/23b09029ce.png",
-      w: 16,
-      h: 16
-    },
-    {
       src: "images/models/8f19abd16c.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/c28d9c698c.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/other/d109e7c879.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4fb40ddf40.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/76f9cf89ac.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6972fb7f91.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/2dcffc32c9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/1e269eeda7.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4e4c143902.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/8b7450e527.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/73e0251212.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/2dcffc32c9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/1e269eeda7.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4e4c143902.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/8b7450e527.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/73e0251212.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/8b700a6023.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/76e4cfd2e1.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/c3a134fec0.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/85b788cccc.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/1e269eeda7.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4e4c143902.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/8b7450e527.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/73e0251212.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/d109e7c879.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4fb40ddf40.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/76f9cf89ac.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6972fb7f91.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/1e269eeda7.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4e4c143902.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/8b7450e527.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4fb40ddf40.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/76f9cf89ac.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6972fb7f91.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/1e269eeda7.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4e4c143902.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/8b7450e527.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4fb40ddf40.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/76f9cf89ac.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6972fb7f91.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/ba7ef9c144.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/e2875ae79f.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/4539952dac.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/491eb8e3ba.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/other/6ee24b1dc9.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/f8da73eb88.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/1ab9fee654.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/2391f34b12.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/17038accb9.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/f615cfdb8b.png",
       w: 16,
       h: 16
     },
@@ -7035,26 +6750,6 @@ const models = {
       h: 128
     },
     {
-      src: "images/models/9c0a202275.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/d10b71c01f.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/4c394c6af6.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/231e769d79.png",
-      w: 32,
-      h: 32
-    },
-    {
       src: "images/models/a31a4559a3.png",
       w: 128,
       h: 128
@@ -7124,11 +6819,6 @@ const models = {
       h: 128
     },
     {
-      src: "images/models/420d1d466c.png",
-      w: 128,
-      h: 128
-    },
-    {
       src: "images/models/fa17821ae2.png",
       w: 32,
       h: 32,
@@ -7175,81 +6865,6 @@ const models = {
       src: "images/models/24303649e9.png",
       w: 112,
       h: 112
-    },
-    {
-      src: "images/models/e498512303.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/fb8160cf11.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/bb9f9f4e8f.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/c7bdc8cc08.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/899b2ef743.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/fdcd997396.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/b1850e87cb.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/fb449ff901.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/7389daa8ed.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/61de2dbaff.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/a0e19e3e8e.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/bec3eb4d3d.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/1a10c6bf22.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/333a8f38b8.png",
-      w: 64,
-      h: 64
-    },
-    {
-      src: "images/models/7efb833593.png",
-      w: 64,
-      h: 64
     },
     {
       src: "images/models/a0b576c5f2.png",
@@ -7360,66 +6975,6 @@ const models = {
       h: 16
     },
     {
-      src: "images/models/6e01a1f722.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/68ca9a6401.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/da0a9cae5d.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/e7ea8545fb.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/b1edb29386.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/458aa16986.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/1f887005ea.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/f165b01f95.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/7e1e3d0949.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/c13a6c8b71.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/fc9f861a0c.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/8d4a37ade3.png",
-      w: 32,
-      h: 32
-    },
-    {
       src: "images/models/91328fbcd5.png",
       w: 32,
       h: 32,
@@ -7459,26 +7014,6 @@ const models = {
       h: 16
     },
     {
-      src: "images/models/5715ad1816.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/b847901b79.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/d7b58f2b72.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/e964f414e8.png",
-      w: 32,
-      h: 32
-    },
-    {
       src: "images/models/570ef61581.png",
       w: 128,
       h: 128
@@ -7487,26 +7022,6 @@ const models = {
       src: "images/models/bedf977aa4.png",
       w: 128,
       h: 128
-    },
-    {
-      src: "images/models/310e08b310.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/91051b921d.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/e49e9b27a8.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/b336acf2cf.png",
-      w: 32,
-      h: 32
     },
     {
       src: "images/models/d70186d0b8.png",
@@ -7528,51 +7043,6 @@ const models = {
         10,
         11
       ]
-    },
-    {
-      src: "images/models/50afba9d4c.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/a500984631.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/75a5d51934.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/e983a1c445.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/138c3e5ad2.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/10d942791c.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/964dfca9cd.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/abfb201866.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/cc7439110b.png",
-      w: 32,
-      h: 32
     },
     {
       src: "images/models/d789d64bda.png",
@@ -7698,11 +7168,6 @@ const models = {
       h: 16
     },
     {
-      src: "images/models/e923ddc0a3.png",
-      w: 32,
-      h: 32
-    },
-    {
       src: "images/models/b82abcdaeb.png",
       w: 32,
       h: 32,
@@ -7737,11 +7202,6 @@ const models = {
       src: "images/models/7895157dee.png",
       w: 128,
       h: 128
-    },
-    {
-      src: "images/models/c78d9944fa.png",
-      w: 64,
-      h: 64
     },
     {
       src: "images/models/1f2c5e0251.png",
@@ -7837,24 +7297,9 @@ const models = {
       ]
     },
     {
-      src: "images/models/58f67279e3.png",
-      w: 16,
-      h: 16
-    },
-    {
       src: "images/models/49f82bca36.png",
       w: 128,
       h: 128
-    },
-    {
-      src: "images/models/b9b55306e7.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/d38f0ecd7b.png",
-      w: 32,
-      h: 32
     },
     {
       src: "images/models/968bfb7722.png",
@@ -7875,11 +7320,6 @@ const models = {
       src: "images/models/21f7f2c5c9.png",
       w: 16,
       h: 16
-    },
-    {
-      src: "images/models/dbccc65d1a.png",
-      w: 32,
-      h: 32
     },
     {
       src: "images/models/537b7d6fa1.png",
@@ -7907,11 +7347,6 @@ const models = {
         2,
         2
       ]
-    },
-    {
-      src: "images/models/2547c094bf.png",
-      w: 32,
-      h: 32
     },
     {
       src: "images/models/51fa00753e.png",
@@ -7958,31 +7393,6 @@ const models = {
       h: 32
     },
     {
-      src: "images/models/c6b47f74e8.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/3216f4e3ee.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/e012f05671.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/984a48fdeb.png",
-      w: 32,
-      h: 32
-    },
-    {
-      src: "images/models/157c655d7e.png",
-      w: 32,
-      h: 32
-    },
-    {
       src: "images/models/fbf07f5276.png",
       w: 32,
       h: 32,
@@ -7998,31 +7408,6 @@ const models = {
         6,
         7
       ]
-    },
-    {
-      src: "images/models/5f5b8541ec.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/db351bb769.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/93e5355a44.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/0bef8e7b03.png",
-      w: 16,
-      h: 16
-    },
-    {
-      src: "images/models/1518c2afd6.png",
-      w: 16,
-      h: 16
     },
     {
       src: "images/models/09538e4b5f.png",
@@ -8042,31 +7427,6 @@ const models = {
       ]
     },
     {
-      src: "images/models/b4cd5fc8e9.png",
-      w: 128,
-      h: 128
-    },
-    {
-      src: "images/models/691d448fa0.png",
-      w: 128,
-      h: 128
-    },
-    {
-      src: "images/models/d6b20d01bb.png",
-      w: 128,
-      h: 128
-    },
-    {
-      src: "images/models/0ff86d87b5.png",
-      w: 128,
-      h: 128
-    },
-    {
-      src: "images/models/cbf3fd49cf.png",
-      w: 128,
-      h: 128
-    },
-    {
       src: "images/models/9d9df2acae.png",
       w: 32,
       h: 32,
@@ -8083,16 +7443,6 @@ const models = {
     },
     {
       src: "images/models/50614f693c.png",
-      w: 128,
-      h: 128
-    },
-    {
-      src: "images/models/ee5fcaeb6b.png",
-      w: 128,
-      h: 128
-    },
-    {
-      src: "images/models/986a604599.png",
       w: 128,
       h: 128
     },
@@ -88764,86 +88114,86 @@ const models = {
     },
     celestial_shard: {
       t: [
-        22
+        18
       ],
       g: 1
     },
     combat_suit_boots: {
       t: [
-        78
+        19
       ],
       g: 1
     },
     combat_suit_chestplate: {
       t: [
-        79
+        20
       ],
       g: 1
     },
     combat_suit_helmet: {
       t: [
-        80
+        21
       ],
       g: 1
     },
     combat_suit_leggings: {
       t: [
-        81
+        22
       ],
       g: 1
     },
     combat_suit_plus1_boots: {
       t: [
-        82
+        23
       ],
       g: 1
     },
     combat_suit_plus1_chestplate: {
       t: [
-        83
+        24
       ],
       g: 1
     },
     combat_suit_plus1_helmet: {
       t: [
-        84
+        25
       ],
       g: 1
     },
     combat_suit_plus1_leggings: {
       t: [
-        85
+        26
       ],
       g: 1
     },
     combat_suit_plus2_boots: {
       t: [
-        86
+        27
       ],
       g: 1
     },
     combat_suit_plus2_chestplate: {
       t: [
-        87
+        28
       ],
       g: 1
     },
     combat_suit_plus2_helmet: {
       t: [
-        88
+        29
       ],
       g: 1
     },
     combat_suit_plus2_leggings: {
       t: [
-        89
+        30
       ],
       g: 1
     },
     crimson: {
       t: [
-        90,
-        91
+        31,
+        32
       ],
       e: [
         [
@@ -90071,7 +89421,7 @@ const models = {
     },
     cutter: {
       t: [
-        92
+        33
       ],
       e: [
         [
@@ -97666,7 +97016,7 @@ const models = {
     },
     demon_slayer: {
       t: [
-        99
+        36
       ],
       e: [
         [
@@ -107081,13 +106431,13 @@ const models = {
     },
     demon_soul: {
       t: [
-        100
+        37
       ],
       g: 1
     },
     demon_will: {
       t: [
-        101
+        38
       ],
       e: [
         [
@@ -117737,7 +117087,7 @@ const models = {
     },
     demonic_cutter: {
       t: [
-        102
+        39
       ],
       e: [
         [
@@ -120391,7 +119741,7 @@ const models = {
     },
     doom: {
       t: [
-        103
+        40
       ],
       e: [
         [
@@ -127076,7 +126426,7 @@ const models = {
     },
     encephalo_blade: {
       t: [
-        94
+        35
       ],
       e: [
         [
@@ -131876,7 +131226,7 @@ const models = {
     },
     encephalo_sword: {
       t: [
-        93
+        34
       ],
       e: [
         [
@@ -135246,13 +134596,13 @@ const models = {
     },
     energy_turret: {
       t: [
-        104
+        41
       ],
       g: 1
     },
     enigma: {
       t: [
-        105
+        42
       ],
       e: [
         [
@@ -140899,19 +140249,19 @@ const models = {
     },
     fire_pouch: {
       t: [
-        107
+        43
       ],
       g: 1
     },
     forge_heart: {
       t: [
-        108
+        44
       ],
       g: 1
     },
     forgotten_key: {
       t: [
-        109
+        45
       ],
       e: [
         [
@@ -141649,7 +140999,7 @@ const models = {
     },
     forgotten_key_moss: {
       t: [
-        110
+        46
       ],
       e: [
         [
@@ -142387,7 +141737,7 @@ const models = {
     },
     golden_phoenix: {
       t: [
-        127
+        48
       ],
       e: [
         [
@@ -160967,14 +160317,14 @@ const models = {
     },
     harbinger_core: {
       t: [
-        129
+        50
       ],
       g: 1
     },
     hell_essence: {
       t: [
-        130,
-        131
+        51,
+        52
       ],
       e: [
         [
@@ -161394,7 +160744,7 @@ const models = {
     },
     hyperion: {
       t: [
-        132
+        53
       ],
       e: [
         [
@@ -181794,10 +181144,10 @@ const models = {
     },
     imperium: {
       t: [
-        133,
-        134,
-        135,
-        136
+        54,
+        55,
+        56,
+        57
       ],
       e: [
         [
@@ -250301,32 +249651,32 @@ const models = {
     },
     jungle_box: {
       t: [
-        137
+        58
       ],
       g: 1
     },
     jungle_heart: {
       t: [
-        138
+        59
       ],
       g: 1
     },
     jungle_shard: {
       t: [
-        139
+        60
       ],
       g: 1
     },
     lord_soul: {
       t: [
-        152
+        61
       ],
       g: 1
     },
     lucifer: {
       t: [
-        153,
-        154
+        62,
+        63
       ],
       e: [
         [
@@ -266046,8 +265396,8 @@ const models = {
     },
     magmoros: {
       t: [
-        90,
-        91
+        31,
+        32
       ],
       e: [
         [
@@ -267895,8 +267245,8 @@ const models = {
     },
     material_destroyer: {
       t: [
-        155,
-        156
+        64,
+        65
       ],
       e: [
         [
@@ -268285,7 +267635,7 @@ const models = {
     },
     moonless_guard: {
       t: [
-        161
+        66
       ],
       e: [
         [
@@ -284853,7 +284203,7 @@ const models = {
     },
     night_fury: {
       t: [
-        162
+        67
       ],
       e: [
         [
@@ -303238,13 +302588,13 @@ const models = {
     },
     night_seal: {
       t: [
-        167
+        68
       ],
       g: 1
     },
     phantom_guard: {
       t: [
-        177
+        69
       ],
       e: [
         [
@@ -316624,19 +315974,19 @@ const models = {
     },
     portable_terminal: {
       t: [
-        178
+        70
       ],
       g: 1
     },
     portal_anchor: {
       t: [
-        179
+        71
       ],
       g: 1
     },
     rebel: {
       t: [
-        180
+        72
       ],
       e: [
         [
@@ -325427,7 +324777,7 @@ const models = {
     },
     requiem: {
       t: [
-        185
+        77
       ],
       e: [
         [
@@ -344329,13 +343679,13 @@ const models = {
     },
     rewind_gear: {
       t: [
-        186
+        78
       ],
       g: 1
     },
     royal_clock: {
       t: [
-        187
+        79
       ],
       e: [
         [
@@ -345312,13 +344662,13 @@ const models = {
     },
     seraph_feather: {
       t: [
-        188
+        80
       ],
       g: 1
     },
     sky_harp: {
       t: [
-        189
+        81
       ],
       e: [
         [
@@ -348582,13 +347932,13 @@ const models = {
     },
     smoke_mushroom: {
       t: [
-        191
+        82
       ],
       g: 1
     },
     solstice: {
       t: [
-        192
+        83
       ],
       e: [
         [
@@ -361578,7 +360928,7 @@ const models = {
     },
     soul_collector: {
       t: [
-        128
+        49
       ],
       e: [
         [
@@ -375218,13 +374568,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        193
+        84
       ],
       g: 1
     },
     sower: {
       t: [
-        194
+        85
       ],
       e: [
         [
@@ -385380,7 +384730,7 @@ const models = {
     },
     sparda: {
       t: [
-        181
+        73
       ],
       e: [
         [
@@ -423516,7 +422866,7 @@ const models = {
     },
     sparda_blade: {
       t: [
-        182
+        74
       ],
       e: [
         [
@@ -449603,7 +448953,7 @@ const models = {
     },
     sparda_guard: {
       t: [
-        183
+        75
       ],
       e: [
         [
@@ -456359,7 +455709,7 @@ const models = {
     },
     sparda_hilt: {
       t: [
-        184
+        76
       ],
       e: [
         [
@@ -462159,8 +461509,8 @@ const models = {
     },
     stars_edge: {
       t: [
-        196,
-        197
+        86,
+        87
       ],
       e: [
         [
@@ -464703,25 +464053,25 @@ const models = {
     },
     tarot_hierophant: {
       t: [
-        198
+        88
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        199
+        89
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        200
+        90
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        202
+        91
       ],
       e: [
         [
@@ -469521,13 +468871,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        205
+        92
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        206
+        93
       ],
       e: [
         [
@@ -475757,8 +475107,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        207,
-        208
+        94,
+        95
       ],
       e: [
         [
@@ -476178,21 +475528,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        210
+        96
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        212
+        97
       ],
       g: 1
     },
     true_excalibur: {
       t: [
-        213,
-        214,
-        215
+        98,
+        99,
+        100
       ],
       e: [
         [
@@ -481267,7 +480617,7 @@ const models = {
     },
     twilight_axe: {
       t: [
-        126
+        47
       ],
       e: [
         [
@@ -495102,7 +494452,7 @@ const models = {
     },
     verdict: {
       t: [
-        216
+        101
       ],
       e: [
         [
@@ -499306,7 +498656,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        217
+        102
       ],
       e: [
         [
@@ -500211,25 +499561,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        223
+        103
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        229
+        104
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        235
+        105
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        236
+        106
       ],
       e: [
         [
@@ -505968,9 +505318,9 @@ const models = {
     },
     armour_molten: {
       t: [
-        239,
-        240,
-        241
+        107,
+        108,
+        109
       ],
       e: [
         [
@@ -507105,9 +506455,9 @@ const models = {
     },
     armour_paladin: {
       t: [
-        239,
-        242,
-        243
+        107,
+        110,
+        111
       ],
       e: [
         [
@@ -508242,9 +507592,9 @@ const models = {
     },
     armour_night_king: {
       t: [
-        239,
-        244,
-        245
+        107,
+        112,
+        113
       ],
       e: [
         [
@@ -509379,9 +508729,9 @@ const models = {
     },
     armour_terra: {
       t: [
-        239,
-        246,
-        247
+        107,
+        114,
+        115
       ],
       e: [
         [
@@ -510516,9 +509866,9 @@ const models = {
     },
     armour_celestial: {
       t: [
-        239,
-        248,
-        249
+        107,
+        116,
+        117
       ],
       e: [
         [
@@ -511653,9 +511003,9 @@ const models = {
     },
     armour_demon: {
       t: [
-        239,
-        250,
-        251
+        107,
+        118,
+        119
       ],
       e: [
         [
@@ -512790,9 +512140,9 @@ const models = {
     },
     armour_combat_suit: {
       t: [
-        239,
-        252,
-        253
+        107,
+        120,
+        121
       ],
       e: [
         [
