@@ -35,6 +35,11 @@ function texel(p, u, v) {
   return [p.d[k], p.d[k + 1], p.d[k + 2], p.d[k + 3]];
 }
 function rotate(p, axis, deg, origin, rescale) {
+  if (Array.isArray(deg)) {
+    let q = [p[0] - origin[0], p[1] - origin[1], p[2] - origin[2]];
+    for (let k = 0; k < 3; k++) if (deg[k]) q = rotate(q, k, deg[k], [0, 0, 0], 0);
+    return [q[0] + origin[0], q[1] + origin[1], q[2] + origin[2]];
+  }
   const a = deg * Math.PI / 180, c = Math.cos(a), s = Math.sin(a);
   let x = p[0] - origin[0], y = p[1] - origin[1], z = p[2] - origin[2];
   if (axis === 0) [y, z] = [y * c - z * s, y * s + z * c];
