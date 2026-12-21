@@ -1879,6 +1879,7 @@ const _sfc_main$s = {
       }
       return { title: "", colour: "", form: 0 };
     });
+    const also = computed(() => (props.item.alsoBlood || []).map((id) => data.blood.find((b) => b.id === id)).filter(Boolean));
     const altars = computed(() => data.altar.filter((a) => a.result === props.item.id));
     const usedIn = computed(() => {
       const id = props.item.id;
@@ -1953,11 +1954,22 @@ const _sfc_main$s = {
             createVNode(_sfc_main$t, {
               colour: owner.value.colour
             }, null, 8, ["colour"]),
-            _cache[2] || (_cache[2] = createTextVNode("Признаёт только: ", -1)),
+            _cache[3] || (_cache[3] = createTextVNode("Признаёт только: ", -1)),
             createBaseVNode("b", null, toDisplayString(owner.value.title), 1),
             owner.value.form > 1 ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
               createTextVNode(", с " + toDisplayString(owner.value.form) + "-й формы", 1)
-            ], 64)) : createCommentVNode("", true)
+            ], 64)) : createCommentVNode("", true),
+            (openBlock(true), createElementBlock(Fragment, null, renderList(also.value, (a) => {
+              return openBlock(), createElementBlock(Fragment, {
+                key: a.id
+              }, [
+                _cache[2] || (_cache[2] = createTextVNode(" и ", -1)),
+                createVNode(_sfc_main$t, {
+                  colour: a.colour
+                }, null, 8, ["colour"]),
+                createBaseVNode("b", null, toDisplayString(a.title), 1)
+              ], 64);
+            }), 128))
           ], 64)) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
             createTextVNode("Служит любой крови.")
           ], 64))
@@ -1968,7 +1980,7 @@ const _sfc_main$s = {
         }, null, 8, ["abilities"])) : __props.item.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_13$8, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
         createBaseVNode("div", _hoisted_14$8, [
           createBaseVNode("div", _hoisted_15$8, [
-            _cache[3] || (_cache[3] = createBaseVNode("h3", null, "Как получить", -1)),
+            _cache[4] || (_cache[4] = createBaseVNode("h3", null, "Как получить", -1)),
             createBaseVNode("a", {
               class: normalizeClass(["mbadge", `m-${__props.item.method}`]),
               href: recipe.value ? "#craft" : "#craft-other"
@@ -1996,7 +2008,7 @@ const _sfc_main$s = {
           }, null, 8, _hoisted_18$7)) : createCommentVNode("", true)
         ]),
         usedIn.value.length ? (openBlock(), createElementBlock("div", _hoisted_19$7, [
-          _cache[4] || (_cache[4] = createBaseVNode("h3", null, "Нужен для", -1)),
+          _cache[5] || (_cache[5] = createBaseVNode("h3", null, "Нужен для", -1)),
           createBaseVNode("div", _hoisted_20$7, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(usedIn.value, (u) => {
               return openBlock(), createBlock(_sfc_main$v, {
@@ -2029,7 +2041,7 @@ const _sfc_main$s = {
           ], 8, _hoisted_21$7);
         }), 128)),
         createBaseVNode("div", _hoisted_25$6, [
-          _cache[5] || (_cache[5] = createBaseVNode("span", { class: "card-give-label" }, "Выдать (оператор)", -1)),
+          _cache[6] || (_cache[6] = createBaseVNode("span", { class: "card-give-label" }, "Выдать (оператор)", -1)),
           createBaseVNode("code", null, toDisplayString(command.value), 1),
           createBaseVNode("button", {
             type: "button",
@@ -3810,65 +3822,61 @@ const _hoisted_29$4 = {
   class: "cat-empty",
   role: "status"
 };
-const _hoisted_30$3 = { class: "cv-head" };
-const _hoisted_31$2 = { class: "cv-tags" };
-const _hoisted_32$2 = { class: "cv-tag" };
-const _hoisted_33$2 = { class: "cv-tag" };
-const _hoisted_34$2 = {
+const _hoisted_30$4 = { class: "cv-head" };
+const _hoisted_31$3 = { class: "cv-tags" };
+const _hoisted_32$3 = { class: "cv-tag" };
+const _hoisted_33$3 = { class: "cv-tag" };
+const _hoisted_34$3 = {
   key: 0,
   class: "cv-tag"
 };
-const _hoisted_35$2 = {
+const _hoisted_35$3 = {
   key: 1,
   class: "cv-tag"
 };
 const _hoisted_36$2 = {
-  key: 2,
-  class: "cv-tag"
-};
-const _hoisted_37$2 = {
   key: 0,
   class: "cv-lore"
 };
-const _hoisted_38$2 = ["innerHTML"];
-const _hoisted_39$2 = {
+const _hoisted_37$2 = ["innerHTML"];
+const _hoisted_38$2 = {
   key: 1,
   class: "cv-stats statbars"
 };
-const _hoisted_40$1 = { class: "statbar" };
-const _hoisted_41$1 = {
+const _hoisted_39$2 = { class: "statbar" };
+const _hoisted_40$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_42$1 = { class: "statbar-value" };
-const _hoisted_43$1 = { class: "statbar" };
-const _hoisted_44$1 = {
+const _hoisted_41$1 = { class: "statbar-value" };
+const _hoisted_42$1 = { class: "statbar" };
+const _hoisted_43$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_45$1 = { class: "statbar-value" };
-const _hoisted_46$1 = {
+const _hoisted_44$1 = { class: "statbar-value" };
+const _hoisted_45$1 = {
   key: 2,
   class: "cv-stats statbars"
 };
-const _hoisted_47$1 = { class: "statbar" };
-const _hoisted_48$1 = {
+const _hoisted_46$1 = { class: "statbar" };
+const _hoisted_47$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_49$1 = { class: "statbar-value" };
-const _hoisted_50$1 = { class: "statbar" };
-const _hoisted_51$1 = {
+const _hoisted_48$1 = { class: "statbar-value" };
+const _hoisted_49$1 = { class: "statbar" };
+const _hoisted_50$1 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
-const _hoisted_52$1 = { class: "statbar-value" };
-const _hoisted_53$1 = {
+const _hoisted_51$1 = { class: "statbar-value" };
+const _hoisted_52$1 = {
   key: 4,
   class: "no-abil"
 };
-const _hoisted_54$1 = { class: "cv-obtain" };
-const _hoisted_55$1 = ["innerHTML"];
+const _hoisted_53$1 = { class: "cv-obtain" };
+const _hoisted_54$1 = ["innerHTML"];
 const _sfc_main$e = {
   __name: "CatalogSection",
   setup(__props) {
@@ -3907,7 +3915,7 @@ const _sfc_main$e = {
     };
     const byKind = (i, k) => k === "all" || i.kind === k;
     const byRarity = (i, set) => !set.size || set.has(i.rarity);
-    const byBlood = (i, b) => b === "any" || (b === "none" ? !i.blood && i.kind === "weapon" : i.blood === b);
+    const byBlood = (i, b) => b === "any" || (b === "none" ? !i.blood && i.kind === "weapon" : i.blood === b || (i.alsoBlood || []).includes(b));
     const byQuery = computed(() => {
       const q = norm(query.value.trim());
       return (i) => !q || text(i).includes(q);
@@ -4005,6 +4013,7 @@ const _sfc_main$e = {
     const suits = items.filter((i) => i.kind === "armour");
     const ARMOUR_MAX = { armour: Math.max(1, ...suits.map((s) => s.armour)), toughness: Math.max(1, ...suits.map((s) => s.toughness)) };
     const owner = computed(() => current.value.blood ? bloodOf[current.value.blood] : null);
+    const also = computed(() => (current.value.alsoBlood || []).map((id) => bloodOf[id]).filter(Boolean));
     const formText = (f) => f > 1 ? `с ${f}-й формы` : "с первой формы";
     const light = (hex) => {
       const n = parseInt(hex.slice(1), 16);
@@ -4244,13 +4253,13 @@ const _sfc_main$e = {
               item: current.value,
               size: "panel"
             }, null, 8, ["item"]),
-            createBaseVNode("header", _hoisted_30$3, [
+            createBaseVNode("header", _hoisted_30$4, [
               createBaseVNode("h3", {
                 class: "cv-name paint",
                 style: normalizeStyle(unref(rarityStyle)(current.value.rarity))
               }, toDisplayString(current.value.name), 5),
-              createBaseVNode("p", _hoisted_31$2, [
-                createBaseVNode("span", _hoisted_32$2, [
+              createBaseVNode("p", _hoisted_31$3, [
+                createBaseVNode("span", _hoisted_32$3, [
                   createVNode(_sfc_main$C, {
                     rarity: current.value.rarity
                   }, {
@@ -4260,8 +4269,8 @@ const _sfc_main$e = {
                     _: 1
                   }, 8, ["rarity"])
                 ]),
-                createBaseVNode("span", _hoisted_33$2, toDisplayString({ weapon: "Клинок", armour: "Комплект брони", material: "Материал" }[current.value.kind]), 1),
-                owner.value ? (openBlock(), createElementBlock("span", _hoisted_34$2, [
+                createBaseVNode("span", _hoisted_33$3, toDisplayString({ weapon: "Клинок", armour: "Комплект брони", material: "Материал" }[current.value.kind]), 1),
+                owner.value ? (openBlock(), createElementBlock("span", _hoisted_34$3, [
                   createVNode(_sfc_main$t, {
                     colour: owner.value.colour
                   }, null, 8, ["colour"]),
@@ -4270,71 +4279,77 @@ const _sfc_main$e = {
                     createTextVNode(", " + toDisplayString(formText(current.value.form)), 1)
                   ], 64)) : createCommentVNode("", true)
                 ])) : createCommentVNode("", true),
-                current.value.id === "armour_paladin" ? (openBlock(), createElementBlock("span", _hoisted_35$2, [
-                  createVNode(_sfc_main$t, {
-                    colour: unref(bloodOf).night.colour
-                  }, null, 8, ["colour"]),
-                  createTextVNode(toDisplayString(unref(bloodOf).night.title), 1)
-                ])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_36$2, "Любая кровь")) : createCommentVNode("", true)
+                (openBlock(true), createElementBlock(Fragment, null, renderList(also.value, (a) => {
+                  return openBlock(), createElementBlock("span", {
+                    key: a.id,
+                    class: "cv-tag"
+                  }, [
+                    createVNode(_sfc_main$t, {
+                      colour: a.colour
+                    }, null, 8, ["colour"]),
+                    createTextVNode(toDisplayString(a.title), 1)
+                  ]);
+                }), 128)),
+                !owner.value && current.value.kind === "weapon" ? (openBlock(), createElementBlock("span", _hoisted_35$3, "Любая кровь")) : createCommentVNode("", true)
               ])
             ]),
-            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_37$2, [
+            plain2.value.length ? (openBlock(), createElementBlock("div", _hoisted_36$2, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(plain2.value, (l, k) => {
                 return openBlock(), createElementBlock("p", {
                   key: k,
                   innerHTML: l
-                }, null, 8, _hoisted_38$2);
+                }, null, 8, _hoisted_37$2);
               }), 128))
             ])) : createCommentVNode("", true),
-            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_39$2, [
-              createBaseVNode("div", _hoisted_40$1, [
+            current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_38$2, [
+              createBaseVNode("div", _hoisted_39$2, [
                 _cache[15] || (_cache[15] = createBaseVNode("span", { class: "statbar-label" }, "Урон", -1)),
-                createBaseVNode("span", _hoisted_41$1, [
+                createBaseVNode("span", _hoisted_40$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.damage / MAX.damage * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_42$1, toDisplayString(current.value.damage), 1)
+                createBaseVNode("b", _hoisted_41$1, toDisplayString(current.value.damage), 1)
               ]),
-              createBaseVNode("div", _hoisted_43$1, [
+              createBaseVNode("div", _hoisted_42$1, [
                 _cache[16] || (_cache[16] = createBaseVNode("span", { class: "statbar-label" }, "Скорость", -1)),
-                createBaseVNode("span", _hoisted_44$1, [
+                createBaseVNode("span", _hoisted_43$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.speed / MAX.speed * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_45$1, toDisplayString(current.value.speed), 1)
+                createBaseVNode("b", _hoisted_44$1, toDisplayString(current.value.speed), 1)
               ])
             ])) : createCommentVNode("", true),
-            current.value.kind === "armour" ? (openBlock(), createElementBlock("div", _hoisted_46$1, [
-              createBaseVNode("div", _hoisted_47$1, [
+            current.value.kind === "armour" ? (openBlock(), createElementBlock("div", _hoisted_45$1, [
+              createBaseVNode("div", _hoisted_46$1, [
                 _cache[17] || (_cache[17] = createBaseVNode("span", { class: "statbar-label" }, "Броня", -1)),
-                createBaseVNode("span", _hoisted_48$1, [
+                createBaseVNode("span", _hoisted_47$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.armour / ARMOUR_MAX.armour * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_49$1, toDisplayString(current.value.armour), 1)
+                createBaseVNode("b", _hoisted_48$1, toDisplayString(current.value.armour), 1)
               ]),
-              createBaseVNode("div", _hoisted_50$1, [
+              createBaseVNode("div", _hoisted_49$1, [
                 _cache[18] || (_cache[18] = createBaseVNode("span", { class: "statbar-label" }, "Твёрдость", -1)),
-                createBaseVNode("span", _hoisted_51$1, [
+                createBaseVNode("span", _hoisted_50$1, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.toughness / ARMOUR_MAX.toughness * 100)}%` })
                   }, null, 4)
                 ]),
-                createBaseVNode("b", _hoisted_52$1, toDisplayString(current.value.toughness), 1)
+                createBaseVNode("b", _hoisted_51$1, toDisplayString(current.value.toughness), 1)
               ])
             ])) : createCommentVNode("", true),
             current.value.abilities.length ? (openBlock(), createBlock(_sfc_main$w, {
               key: 3,
               abilities: current.value.abilities
-            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_53$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
-            createBaseVNode("div", _hoisted_54$1, [
+            }, null, 8, ["abilities"])) : current.value.kind === "weapon" ? (openBlock(), createElementBlock("p", _hoisted_52$1, "Способностей нет — только сталь: урон и скорость.")) : createCommentVNode("", true),
+            createBaseVNode("div", _hoisted_53$1, [
               createBaseVNode("h4", null, [
                 _cache[19] || (_cache[19] = createTextVNode("Как получить ", -1)),
                 createBaseVNode("span", {
@@ -4343,7 +4358,7 @@ const _sfc_main$e = {
               ]),
               createBaseVNode("p", {
                 innerHTML: current.value.obtain || "Источник описан в разделах ниже."
-              }, null, 8, _hoisted_55$1)
+              }, null, 8, _hoisted_54$1)
             ]),
             current.value.kind !== "armour" ? (openBlock(), createElementBlock("button", {
               key: 5,
@@ -4513,21 +4528,27 @@ const _hoisted_11$8 = ["src"];
 const _hoisted_12$7 = { class: "set set-paladin" };
 const _hoisted_13$5 = { class: "slot" };
 const _hoisted_14$5 = ["src"];
-const _hoisted_15$5 = { class: "set set-nightking" };
+const _hoisted_15$5 = { class: "set set-zenith" };
 const _hoisted_16$5 = { class: "slot" };
 const _hoisted_17$5 = ["src"];
-const _hoisted_18$4 = { class: "set set-terra" };
+const _hoisted_18$4 = { class: "set set-twilight" };
 const _hoisted_19$4 = { class: "slot" };
 const _hoisted_20$4 = ["src"];
-const _hoisted_21$4 = { class: "set set-celestial" };
+const _hoisted_21$4 = { class: "set set-nightking" };
 const _hoisted_22$3 = { class: "slot" };
 const _hoisted_23$3 = ["src"];
-const _hoisted_24$3 = { class: "set set-demon" };
+const _hoisted_24$3 = { class: "set set-terra" };
 const _hoisted_25$3 = { class: "slot" };
 const _hoisted_26$3 = ["src"];
-const _hoisted_27$3 = { class: "prices" };
-const _hoisted_28$3 = { class: "prices" };
-const _hoisted_29$3 = { class: "prices" };
+const _hoisted_27$3 = { class: "set set-celestial" };
+const _hoisted_28$3 = { class: "slot" };
+const _hoisted_29$3 = ["src"];
+const _hoisted_30$3 = { class: "set set-demon" };
+const _hoisted_31$2 = { class: "slot" };
+const _hoisted_32$2 = ["src"];
+const _hoisted_33$2 = { class: "prices" };
+const _hoisted_34$2 = { class: "prices" };
+const _hoisted_35$2 = { class: "prices" };
 const _sfc_main$b = {
   __name: "GrowthSection",
   setup(__props) {
@@ -4577,7 +4598,7 @@ const _sfc_main$b = {
           ]),
           _cache[4] || (_cache[4] = createStaticVNode('<div class="panel"><h3>Заточка <span class="stars">★★★★★</span></h3><p class="small">Каждая звезда +4% урона.</p><div class="tbl"><table><thead><tr><th>Звезда</th><th class="num">Мастерство</th><th class="num">Осколки</th><th class="num">Катализатор</th><th>Реликвия</th></tr></thead><tbody><tr><td class="stars">★</td><td class="num">15</td><td class="num">8</td><td class="num">1</td><td>—</td></tr><tr><td class="stars">★★</td><td class="num">30</td><td class="num">16</td><td class="num">2</td><td>—</td></tr><tr><td class="stars">★★★</td><td class="num">45</td><td class="num">24</td><td class="num">3</td><td>—</td></tr><tr><td class="stars">★★★★</td><td class="num">60</td><td class="num">32</td><td class="num">4</td><td>1</td></tr><tr><td class="stars">★★★★★</td><td class="num">75</td><td class="num">40</td><td class="num">5</td><td>1</td></tr></tbody></table></div><p class="small muted">Катализатор: незеритовый лом в кузне, осколки аметиста в Небесном и Тёмном храмах, изумруды в джунглях, медные слитки на фабрике. Небесные клинки точат в Небесном или Тёмном храме, терра-клинки — в Храме джунглей, техноклинки — на Древней фабрике, остальные — в Незеритовой кузне.</p></div><div class="panel"><h3>Пробуждение</h3><p class="small">Один раз за жизнь клинка: нужны заточка ★3, мастерство 50, осколки и реликвия стража.</p><p class="small">Перезарядка способности короче на четверть, урон +5%.</p></div>', 2))
         ]),
-        _cache[11] || (_cache[11] = createBaseVNode("h3", null, "Эволюции у алтарей", -1)),
+        _cache[13] || (_cache[13] = createBaseVNode("h3", null, "Эволюции у алтарей", -1)),
         createBaseVNode("div", _hoisted_7$9, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(evolutions), (e, i) => {
             return openBlock(), createBlock(_sfc_main$u, {
@@ -4587,7 +4608,7 @@ const _sfc_main$b = {
             }, null, 8, ["entry"]);
           }), 128))
         ]),
-        _cache[12] || (_cache[12] = createStaticVNode('<p class="small"><a href="#w-all_black">Все-Чёрный</a> — эволюция короны своей крови за Чёрную душу у алтаря своего храма; храм за это гневается.</p><p class="small">Сумрачная секира меняется сама: в испытании кузни она становится <b>Секирой берсерка</b>, в испытании Небесного храма — <b>Золотым фениксом</b>.</p><p class="small muted">Эволюция просит только материалы. Чары, заточка, пробуждение и мастерство переходят на новую форму.</p><h3>Доспехи</h3><p>Кнопка в правом нижнем углу алтаря открывает экран доспехов. Защиту даёт каждая часть, а <b>бонус</b> — только когда надеты все четыре (у Демонического — уже от двух).</p><p>Доспехи <b>привязаны к крови</b>, но не к форме: Расплавленный — пепельной, доспех паладина — небесной и ночной, доспех Короля ночи — ночной, Терра и Целестиальный — Терра крови. Чужая кровь их не наденет.</p>', 6)),
+        _cache[14] || (_cache[14] = createStaticVNode('<p class="small"><a href="#w-all_black">Все-Чёрный</a> — эволюция короны своей крови за Чёрную душу у алтаря своего храма; храм за это гневается.</p><p class="small">Сумрачная секира меняется сама: в испытании кузни она становится <b>Секирой берсерка</b>, в испытании Небесного храма — <b>Золотым фениксом</b>.</p><p class="small muted">Эволюция просит только материалы. Чары, заточка, пробуждение и мастерство переходят на новую форму.</p><h3>Доспехи</h3><p>Кнопка в правом нижнем углу алтаря открывает экран доспехов. Защиту даёт каждая часть, а <b>бонус</b> — только когда надеты все четыре (у Демонического — уже от двух).</p><p>Доспехи <b>привязаны к крови</b>, но не к форме: Расплавленный — пепельной, доспех паладина и Доспех Зенита — только небесной, Сумеречный и доспех Короля ночи — ночной, Терра и Целестиальный — Терра крови. Чужая кровь их не наденет, а доспех паладина у ночной крови сам темнеет в Сумеречный.</p>', 6)),
         createBaseVNode("div", _hoisted_8$9, [
           createBaseVNode("article", _hoisted_9$9, [
             createBaseVNode("span", _hoisted_10$9, [
@@ -4611,57 +4632,83 @@ const _sfc_main$b = {
             ]),
             _cache[6] || (_cache[6] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Доспех паладина"),
-              createBaseVNode("p", { class: "set-where" }, "Небесный храм, с третьей формы небесной или ночной крови: 64 небесных осколка за часть"),
+              createBaseVNode("p", { class: "set-where" }, "Небесный храм, с третьей формы небесной крови: 64 небесных осколка за часть"),
               createBaseVNode("p", { class: "set-bonus" }, "15 секунд без урона — начинается исцеление. Падение с любой высоты не ранит.")
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_15$5, [
             createBaseVNode("span", _hoisted_16$5, [
               createBaseVNode("img", {
-                src: unref(data).icons.night_king_helmet,
+                src: unref(data).icons.zenith_helmet,
                 alt: ""
               }, null, 8, _hoisted_17$5)
             ]),
             _cache[7] || (_cache[7] = createBaseVNode("div", { class: "set-body" }, [
-              createBaseVNode("h4", null, "Доспех Короля ночи"),
-              createBaseVNode("p", { class: "set-where" }, "Тёмный храм, после победы над Пустотным Серафимом: часть доспеха паладина, 32 небесных осколка, лазурит и мембраны фантома"),
-              createBaseVNode("p", { class: "set-bonus" }, "Всё, что даёт доспех паладина. Ночью, в Незере и в Крае — ещё сила и скорость. Фантомы рядом становятся вашими и бьют ваших врагов.")
+              createBaseVNode("h4", null, "Доспех Зенита"),
+              createBaseVNode("p", { class: "set-where" }, "Небесный храм, небесная кровь пятой формы: часть доспеха паладина, Солнечное сердце, 32 небесных осколка и 4 золотых блока"),
+              createBaseVNode("p", { class: "set-bonus" }, "Всё, что даёт доспех паладина. Днём под открытым небом — сила, заряд полёта возвращается вдвое быстрее. Солнечный щит: раз в 20 секунд удар по вам гаснет, а ударивший слепнет.")
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_18$4, [
             createBaseVNode("span", _hoisted_19$4, [
               createBaseVNode("img", {
-                src: unref(data).icons.terra_helmet,
+                src: unref(data).icons.twilight_helmet,
                 alt: ""
               }, null, 8, _hoisted_20$4)
             ]),
             _cache[8] || (_cache[8] = createBaseVNode("div", { class: "set-body" }, [
-              createBaseVNode("h4", null, "Терра-доспех"),
-              createBaseVNode("p", { class: "set-where" }, "Не куётся: только из сундуков Истинного Джунглевого голема в Забытом мире"),
-              createBaseVNode("p", { class: "set-bonus" }, "+4 сердца. Никакие вредные эффекты не действуют: яд, слабость, замедление и другие.")
+              createBaseVNode("h4", null, "Сумеречный доспех"),
+              createBaseVNode("p", { class: "set-where" }, "Тёмный храм, с третьей формы ночной крови: 48 небесных осколков и 4 мембраны фантома за часть"),
+              createBaseVNode("p", { class: "set-bonus" }, "Всё, что даёт доспех паладина. Ночью, пока вы крадётесь, вас не видно.")
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_21$4, [
             createBaseVNode("span", _hoisted_22$3, [
               createBaseVNode("img", {
-                src: unref(data).icons.celestial_helmet,
+                src: unref(data).icons.night_king_helmet,
                 alt: ""
               }, null, 8, _hoisted_23$3)
             ]),
             _cache[9] || (_cache[9] = createBaseVNode("div", { class: "set-body" }, [
-              createBaseVNode("h4", null, "Целестиальный доспех"),
-              createBaseVNode("p", { class: "set-where" }, "Не куётся: части выпадают из сундуков Целестиала в Забытом мире"),
-              createBaseVNode("p", { class: "set-bonus" }, "+5 сердец, вредные эффекты не действуют, днём под открытым небом — регенерация. Полный комплект раскрывает крылья за спиной.")
+              createBaseVNode("h4", null, "Доспех Короля ночи"),
+              createBaseVNode("p", { class: "set-where" }, "Тёмный храм, после победы над Пустотным Серафимом: часть Сумеречного доспеха, 32 небесных осколка, лазурит и мембраны фантома"),
+              createBaseVNode("p", { class: "set-bonus" }, "Всё, что даёт Сумеречный доспех. Ночью, в Незере и в Крае — ещё сила и скорость. Фантомы рядом становятся вашими и бьют ваших врагов.")
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_24$3, [
             createBaseVNode("span", _hoisted_25$3, [
               createBaseVNode("img", {
-                src: unref(data).icons.demon_helmet,
+                src: unref(data).icons.terra_helmet,
                 alt: ""
               }, null, 8, _hoisted_26$3)
             ]),
             _cache[10] || (_cache[10] = createBaseVNode("div", { class: "set-body" }, [
+              createBaseVNode("h4", null, "Терра-доспех"),
+              createBaseVNode("p", { class: "set-where" }, "Не куётся: только из сундуков Истинного Джунглевого голема в Забытом мире"),
+              createBaseVNode("p", { class: "set-bonus" }, "+4 сердца. Никакие вредные эффекты не действуют: яд, слабость, замедление и другие.")
+            ], -1))
+          ]),
+          createBaseVNode("article", _hoisted_27$3, [
+            createBaseVNode("span", _hoisted_28$3, [
+              createBaseVNode("img", {
+                src: unref(data).icons.celestial_helmet,
+                alt: ""
+              }, null, 8, _hoisted_29$3)
+            ]),
+            _cache[11] || (_cache[11] = createBaseVNode("div", { class: "set-body" }, [
+              createBaseVNode("h4", null, "Целестиальный доспех"),
+              createBaseVNode("p", { class: "set-where" }, "Не куётся: части выпадают из сундуков Целестиала в Забытом мире"),
+              createBaseVNode("p", { class: "set-bonus" }, "+5 сердец, вредные эффекты не действуют, днём под открытым небом — регенерация. Полный комплект раскрывает крылья за спиной.")
+            ], -1))
+          ]),
+          createBaseVNode("article", _hoisted_30$3, [
+            createBaseVNode("span", _hoisted_31$2, [
+              createBaseVNode("img", {
+                src: unref(data).icons.demon_helmet,
+                alt: ""
+              }, null, 8, _hoisted_32$2)
+            ]),
+            _cache[12] || (_cache[12] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Демонический доспех"),
               createBaseVNode("p", { class: "set-where" }, "???"),
               createBaseVNode("p", { class: "set-bonus" }, [
@@ -4671,10 +4718,10 @@ const _sfc_main$b = {
             ], -1))
           ])
         ]),
-        _cache[13] || (_cache[13] = createBaseVNode("p", { class: "small" }, "Душа лорда остаётся там, где пало Горнило третьего испытания кузни, — одна за победу.", -1)),
-        _cache[14] || (_cache[14] = createBaseVNode("h3", null, "Небесная ковка", -1)),
-        _cache[15] || (_cache[15] = createBaseVNode("p", null, "Небесные клинки куют у алтаря Небесного храма: небесные осколки, Перо серафима и свой взнос. Золотой феникс вырастает из Сумрачной секиры, Призрачный страж лежит в сокровищнице Проклятого замка, Солнцестояние — в сокровищницах бастионов.", -1)),
-        createBaseVNode("div", _hoisted_27$3, [
+        _cache[15] || (_cache[15] = createBaseVNode("p", { class: "small" }, "Душа лорда остаётся там, где пало Горнило третьего испытания кузни, — одна за победу.", -1)),
+        _cache[16] || (_cache[16] = createBaseVNode("h3", null, "Небесная ковка", -1)),
+        _cache[17] || (_cache[17] = createBaseVNode("p", null, "Небесные клинки куют у алтаря Небесного храма: небесные осколки, Перо серафима и свой взнос. Золотой феникс вырастает из Сумрачной секиры, Призрачный страж лежит в сокровищнице Проклятого замка, Солнцестояние — в сокровищницах бастионов.", -1)),
+        createBaseVNode("div", _hoisted_33$2, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Небесный храм"), (e, i) => {
             return openBlock(), createBlock(_sfc_main$u, {
               key: i,
@@ -4683,15 +4730,15 @@ const _sfc_main$b = {
             }, null, 8, ["entry"]);
           }), 128))
         ]),
-        _cache[16] || (_cache[16] = createBaseVNode("h3", null, "Ночная ковка", -1)),
-        _cache[17] || (_cache[17] = createBaseVNode("p", null, [
+        _cache[18] || (_cache[18] = createBaseVNode("h3", null, "Ночная ковка", -1)),
+        _cache[19] || (_cache[19] = createBaseVNode("p", null, [
           createTextVNode("Синие клинки куют в "),
           createBaseVNode("b", null, "Тёмном храме"),
           createTextVNode("; они признают только ночную небесную кровь. Там же Призрачный страж становится "),
           createBaseVNode("b", null, "Стражем безлунья"),
           createTextVNode(": его стая кружит рядом, пока вы не укажете ей цель взглядом.")
         ], -1)),
-        createBaseVNode("div", _hoisted_28$3, [
+        createBaseVNode("div", _hoisted_34$2, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Тёмный храм"), (e, i) => {
             return openBlock(), createBlock(_sfc_main$u, {
               key: i,
@@ -4700,9 +4747,9 @@ const _sfc_main$b = {
             }, null, 8, ["entry"]);
           }), 128))
         ]),
-        _cache[18] || (_cache[18] = createBaseVNode("h3", null, "Ковка в джунглях", -1)),
-        _cache[19] || (_cache[19] = createBaseVNode("p", null, "Эти клинки куёт алтарь Храма джунглей.", -1)),
-        createBaseVNode("div", _hoisted_29$3, [
+        _cache[20] || (_cache[20] = createBaseVNode("h3", null, "Ковка в джунглях", -1)),
+        _cache[21] || (_cache[21] = createBaseVNode("p", null, "Эти клинки куёт алтарь Храма джунглей.", -1)),
+        createBaseVNode("div", _hoisted_35$2, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Храм джунглей"), (e, i) => {
             return openBlock(), createBlock(_sfc_main$u, {
               key: i,
@@ -4711,7 +4758,7 @@ const _sfc_main$b = {
             }, null, 8, ["entry"]);
           }), 128))
         ]),
-        _cache[20] || (_cache[20] = createBaseVNode("p", { class: "small" }, "Целестиал и Архитектор не куются: их приносят только сундуки Целестиала в Забытом мире, а признают они Терра кровь пятой формы.", -1))
+        _cache[22] || (_cache[22] = createBaseVNode("p", { class: "small" }, "Целестиал и Архитектор не куются: их приносят только сундуки Целестиала в Забытом мире, а признают они Терра кровь пятой формы.", -1))
       ]);
     };
   }
@@ -5466,7 +5513,7 @@ const _sfc_main$8 = {
                       src: unref(data).icons.night_seal,
                       alt: ""
                     }, null, 8, _hoisted_31$1),
-                    _cache[20] || (_cache[20] = createTextVNode("куётся у алтаря на 3-й форме; сломанная в храме — срывает крышу и призывает ", -1)),
+                    _cache[20] || (_cache[20] = createTextVNode("откуда она — ???; сломанная в храме — срывает крышу и призывает ", -1)),
                     _cache[21] || (_cache[21] = createBaseVNode("a", { href: "#tribunal" }, "Небесного Трибунала", -1))
                   ])
                 ])
@@ -5477,7 +5524,7 @@ const _sfc_main$8 = {
                 name: "Серафим Падшего Рассвета",
                 colour: "white"
               }),
-              _cache[25] || (_cache[25] = createStaticVNode('<div class="boss-stats"><span class="pill">650 здоровья</span><span class="pill">броня 11</span><span class="pill">иллюзор</span></div><ul class="attacks"><li><b>Печать ночи.</b> Куётся у алтаря храма небесной кровью третьей формы: Душа Иссушителя, 128 небесных осколков, Перо серафима. Сломайте её в храме — барьер падёт, и всех, кто внутри, призовёт <a href="#tribunal">Небесный Трибунал</a>.</li><li><b>Суд.</b> В столбы света бьёт молния — выйдите из света.</li><li><b>Перья.</b> На золотые кольца падает залп из 9 стрел — выйдите из кольца.</li><li><b>Фаза 2 · Полдень (66%).</b> Сначала <b>Щит рассвета</b>: неуязвим, пока живы призванные стражи. Потом <b>Зенит</b>: солнце бьёт всех, кого видит, — прячьтесь в тень колонн.</li><li><b>Фаза 3 · Закат (33%).</b> <b>Падший нимб</b>: четыре осколка над двором лечат Серафима — сбивайте их луком. Суд падает очередью из шести столбов — уходите вбок.</li><li><b>Лучи рассвета.</b> Лучи обходят его кругом — перепрыгивайте их.</li><li><b>Мерцание.</b> Переносится по двору.</li></ul>', 2))
+              _cache[25] || (_cache[25] = createStaticVNode('<div class="boss-stats"><span class="pill">650 здоровья</span><span class="pill">броня 11</span><span class="pill">иллюзор</span></div><ul class="attacks"><li><b>Суд.</b> В столбы света бьёт молния — выйдите из света.</li><li><b>Перья.</b> На золотые кольца падает залп из 9 стрел — выйдите из кольца.</li><li><b>Фаза 2 · Полдень (66%).</b> Сначала <b>Щит рассвета</b>: неуязвим, пока живы призванные стражи. Потом <b>Зенит</b>: солнце бьёт всех, кого видит, — прячьтесь в тень колонн.</li><li><b>Фаза 3 · Закат (33%).</b> <b>Падший нимб</b>: четыре осколка над двором лечат Серафима — сбивайте их луком. Суд падает очередью из шести столбов — уходите вбок.</li><li><b>Лучи рассвета.</b> Лучи обходят его кругом — перепрыгивайте их.</li><li><b>Мерцание.</b> Переносится по двору.</li></ul>', 2))
             ])
           ])
         ]),
@@ -5551,7 +5598,7 @@ const _sfc_main$8 = {
                     }, null, 8, _hoisted_49),
                     _cache[35] || (_cache[35] = createTextVNode("сломать Печать ночи (ПКМ дважды) ", -1)),
                     _cache[36] || (_cache[36] = createBaseVNode("b", null, "в Небесном храме", -1)),
-                    _cache[37] || (_cache[37] = createTextVNode(", небесной кровью 3-й формы. В чат всему серверу — «Барьер был сломан.» и «Неизвестное существо проникло в этот мир.», у каждого голоса — своя реплика", -1))
+                    _cache[37] || (_cache[37] = createTextVNode(", небесной кровью 3-й формы (откуда печать — ???). В чат всему серверу — «Барьер был сломан.» и «Неизвестное существо проникло в этот мир.», у каждого голоса — своя реплика", -1))
                   ])
                 ]),
                 _cache[47] || (_cache[47] = createStaticVNode("<div><dt>Храм</dt><dd>рушится минуту, а в первые секунды с него будто силой мысли срывает крышу: купол, своды, апсиду — камни уходят в небо. Кто в храме, тот его не покинет («Святилище не даёт вам покинуть его»): всех поднимает в воздух и переносит к Трибуналу</dd></div><div><dt>Обвинение</dt><dd>Трибунал смотрит сверху вниз и перечисляет вину: убитые Серафимы, сломанная печать, павший барьер и выпущенный Пустотный Серафим. Пришедших снова встречает «Опять вы.»</dd></div><div><dt>Арена</dt><dd>огромная белая восьмиконечная звезда-остров в пустом небе — кварц, кальцит, балюстрады из бледного дуба, обелиски на лучах. По восьми пандусам с неё поднимаются на круглую площадь почти в 150 блоков: восемь ярусов к помосту, по краю 16 колонн под сияющим нимбом; над площадью — клетка. Всюду дует белый ветер</dd></div><div><dt>Союзники</dt><dd>все подсудимые до конца суда, даже из разных кланов</dd></div><div><dt>Толпа</dt><dd>мирные мобы — овцы, коровы, свиньи, куры, кролики, козы, грибные коровы — появляются на площади и на звезде внизу, откуда поднимаются по пандусам, и идут на подсудимых: у каждого <b>5 здоровья</b> (+3 за каждую потерянную Трибуналом четверть: 5 → 8 → 11 → 14, и у новых, и у тех, что уже на арене), но их очень много (300 и по 90 на бойца, +70 за четверть, до 900), они быстрые, и убитых сразу сменяют новые</dd></div><div><dt>Взлетевшим</dt><dd>кто летит, планирует или высоко прыгнул — на того налетают летучие мыши и вексы, и чем выше, тем их больше: до 90 на одного. Высоко над площадью в воздухе почти не продержаться</dd></div><div><dt>Клетка</dt><dd>погибший возрождается в клетке над ареной со всеми вещами и смотрит на бой</dd></div><div><dt>Поражение</dt><dd>все в клетке — «Приговор исполнен»: вещи подсудимых остаются на суде, кроме привязанных к ним клинков, всех возвращает домой. Новая печать — новый суд</dd></div>", 8)),
@@ -6134,6 +6181,8 @@ const _sfc_main$7 = {
     const blood = Object.fromEntries(data.blood.map((b) => [b.id, b]));
     const FOURTH = [
       { blood: "ember", what: "Король пиглинов", from: "победить его — форму получают все пепельные третьей формы, кто в замке", where: "тронный зал Проклятого замка", icon: "demon_soul" },
+      // The sky's fourth and fifth: a secret way - only that they exist is told.
+      { blood: "sky", what: "???", from: "???", where: "???", icon: "seraph_feather" },
       { blood: "steel", what: "Забытый мир на S", from: "Джунглевый ключ, Истинный Джунглевый голем — оценка S или S+; Целестиал на S — пятую", where: "Забытый мир", icon: "forgotten_key_moss" },
       { blood: "night", what: "Пустотный Серафим", from: "победить его — форму получает тот, кто его призвал", where: "алтарь Тёмного храма", icon: "night_seal" },
       { blood: "techno", what: "«Светофор»", from: "победа в симуляции: открыть — Душа иссушителя, попытка — Био-плата", where: "терминал фабрики: «Технокровь» → «Симуляции»", icon: "wither_soul" }
@@ -6670,19 +6719,21 @@ const _hoisted_12$2 = { class: "babyss-heart" };
 const _sfc_main$4 = {
   __name: "BloodTree",
   setup(__props) {
-    const ROMAN = ["I", "II", "III", "IV"];
-    const NAMES = ["Первая форма", "Вторая форма", "Третья форма", "Четвёртая форма · корона и дар"];
+    const ROMAN = ["I", "II", "III", "IV", "V"];
+    const NAMES = ["Первая форма", "Вторая форма", "Третья форма", "Четвёртая форма", "Пятая форма"];
     const night = data.blood.find((b) => b.id === "night");
     const bladesOf = (b, pick) => b.weapons.filter((w) => pick(w.form || 1)).map((w) => item(w.id)).filter(Boolean);
+    const crownForm = (b) => Math.max(4, ...b.weapons.filter((w) => w.crown).map((w) => w.form || 1));
+    const named = (b, i) => i < 3 ? NAMES[i] : NAMES[i] + (i === 3 ? crownForm(b) === 4 ? " · корона и дар" : " · дар" : crownForm(b) === 5 ? " · корона" : "");
     const trees = data.blood.filter((b) => !b.formless && b.id !== "night").map((b) => {
-      const steps = ROMAN.map((n, i) => ({ n, name: NAMES[i], perk: b.perks[i] || "", blades: bladesOf(b, (f) => f === i + 1), crown: i === 3 })).filter((s) => s.perk);
+      const steps = ROMAN.map((n, i) => ({ n, name: named(b, i), perk: b.perks[i] || "", blades: bladesOf(b, (f) => f === i + 1), crown: i + 1 === crownForm(b) })).filter((s) => s.perk);
       if (b.id === "sky" && night) {
         steps.push({
           n: "☾",
-          name: "Печать ночи · ночная небесная кровь",
+          name: "Развилка после третьей формы · ночная небесная кровь",
           seal: true,
           colour: night.colour,
-          perk: "На третьей форме у алтаря Небесного храма куётся Печать ночи: сломайте её в храме и победите Небесного Трибунала — кровь станет ночной той же формы. " + (night.perks[2] || ""),
+          perk: "Небо можно отдать ночи: ??? — Печать ночи, сломанная в Небесном храме, и победа над Небесным Трибуналом делают кровь ночной той же формы. " + (night.perks[2] || ""),
           blades: bladesOf(night, (f) => f < 4)
         });
         steps.push({ n: "IV", name: "Четвёртая форма ночи · корона и дар", perk: night.perks[3] || "", blades: bladesOf(night, (f) => f === 4), crown: true, colour: night.colour });
@@ -6888,13 +6939,13 @@ const _sfc_main$3 = {
         "выбор при первом входе (даром) · или 20 <b>небесных осколков</b> у алтаря храма",
         "победа в испытании <b>I</b> уровня в Небесном храме",
         "победа в испытании <b>III</b> уровня в Небесном храме",
-        "нет. На 3-й форме у алтаря куётся <b>Печать ночи</b> (Душа Иссушителя, 128 небесных осколков, Перо серафима): сломать её в храме и победить <b>Небесного Трибунала</b> — кровь станет <b>ночной</b>",
-        "—"
+        "??? · на этом пути небо можно и отдать ночи: <b>Печать ночи</b>, сломанная в Небесном храме, и победа над <b>Небесным Трибуналом</b> делают кровь <b>ночной</b>",
+        "???"
       ] },
       { id: "night", title: "Ночная небесная", home: "Тёмный храм", cells: [
         "только возврат: кто уже был ночным и сменил кровь, снова приняв кровь у алтаря Небесного храма (20 небесных осколков), получает не небесную, а <b>ночную</b> 1-й формы",
         "при возврате — победа в испытании <b>I</b> уровня в Небесном храме",
-        "сломать <b>Печать ночи</b> в Небесном храме небесной кровью 3-й формы (ПКМ дважды) и победить <b>Небесного Трибунала</b> — кровь ночная, 3-й формы · при возврате — испытание <b>III</b> уровня в Небесном храме",
+        "??? → сломать <b>Печать ночи</b> в Небесном храме небесной кровью 3-й формы (ПКМ дважды) и победить <b>Небесного Трибунала</b> — кровь ночная, 3-й формы · при возврате — испытание <b>III</b> уровня в Небесном храме",
         "победить <b>Пустотного Серафима</b>: призвать на алтаре Тёмного храма — форму получает призвавший",
         "—"
       ] },
@@ -6971,7 +7022,8 @@ const _sfc_main$3 = {
     };
     const titles = [
       { name: "Сатана", blood: "ember", crown: "imperium", armour: "Расплавленный доспех (или Люцифер + Демонический доспех)", palette: ["#ffe66b", "#ff6a1e", "#8f1400", "#c4c4c4"] },
-      { name: "Король Ночи", blood: "night", crown: "true_excalibur", armour: "Доспех Короля ночи", palette: ["#0a1440", "#2f6bff", "#a9c8ff", "#2f6bff"] },
+      { name: "Хранитель Неба", blood: "sky", crown: "hyperion_plus", armour: "Доспех Зенита", palette: ["#fff8e0", "#ffd15a", "#ff9e1f", "#a8e2ff"] },
+      { name: "Морфей", blood: "night", crown: "true_excalibur", armour: "Доспех Короля ночи", palette: ["#0a1440", "#2f6bff", "#a9c8ff", "#2f6bff"] },
       { name: "Король в Чёрном", blood: "abyss", crown: "all_black", armour: "—", palette: ["#141414", "#5c5c5c", "#c4c4c4", "#5c5c5c"] },
       { name: "Целестиал", blood: "steel", crown: "celestial", armour: "Целестиальный доспех", palette: ["#ffe7a3", "#f08a5d", "#b8235a", "#f08a5d"] },
       { name: "Бог из Машины", blood: "techno", crown: "antichrist", armour: "—", palette: ["#e6e9ec", "#8e959c", "#3a3f45", "#d61f1f"] }
@@ -6993,7 +7045,7 @@ const _sfc_main$3 = {
           ])]),
           _: 1
         }),
-        _cache[15] || (_cache[15] = createStaticVNode("<h3 data-v-f02c2ea8>Клинки крови</h3><p data-v-f02c2ea8>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-f02c2ea8>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-f02c2ea8>четвёртой форме</b>; корона Терра крови — <b data-v-f02c2ea8>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-f02c2ea8>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-f02c2ea8>две короны</b>: <b data-v-f02c2ea8>Незер Прайм</b> — с четвёртой формы, <b data-v-f02c2ea8>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
+        _cache[15] || (_cache[15] = createStaticVNode("<h3 data-v-facc7bae>Клинки крови</h3><p data-v-facc7bae>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-facc7bae>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-facc7bae>четвёртой форме</b>; корона Терра крови — <b data-v-facc7bae>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-facc7bae>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-facc7bae>две короны</b>: <b data-v-facc7bae>Незер Прайм</b> — с четвёртой формы, <b data-v-facc7bae>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
         createBaseVNode("div", _hoisted_2$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(data).blood, (b) => {
             return openBlock(), createElementBlock("article", {
@@ -7093,9 +7145,9 @@ const _sfc_main$3 = {
           ]),
           _cache[6] || (_cache[6] = createBaseVNode("p", { class: "small muted" }, "Сменить кровь (снова с 1-й формы) можно у алтаря святилища новой крови за 20 его осколков — кроме ночной, бездны и техноорганической.", -1))
         ]),
-        _cache[16] || (_cache[16] = createStaticVNode('<p data-v-f02c2ea8><b data-v-f02c2ea8>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-f02c2ea8><b data-v-f02c2ea8>Крылья</b> растут не от формы, а от <b data-v-f02c2ea8>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — не крылья, а объёмные паучьи лапы Целестиала (они крепятся к шлему и поворачиваются вместе с головой): у Демонического доспеха — багрово-чёрные. Крылья рисуются вместе с нагрудником, как элитры, и двигаются вместе с телом, как быстро ни крути камеру: стоя они сложены за спиной, в полёте раскрыты. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-f02c2ea8>С <b data-v-f02c2ea8>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-f02c2ea8>Четвёртая форма</b> открывает корону крови и свой <b data-v-f02c2ea8>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-f02c2ea8>«Четвёртая форма»</a>.</p><h3 data-v-f02c2ea8>Дерево родословных</h3>', 4)),
+        _cache[16] || (_cache[16] = createStaticVNode('<p data-v-facc7bae><b data-v-facc7bae>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-facc7bae><b data-v-facc7bae>Крылья</b> растут не от формы, а от <b data-v-facc7bae>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, Доспех Зенита — золотые, Сумеречный доспех — лиловые, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — не крылья, а объёмные паучьи лапы Целестиала (они крепятся к шлему и поворачиваются вместе с головой): у Демонического доспеха — багрово-чёрные. Крылья рисуются вместе с нагрудником, как элитры, и двигаются вместе с телом, как быстро ни крути камеру: стоя они сложены за спиной, в полёте раскрыты. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-facc7bae>С <b data-v-facc7bae>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-facc7bae>Четвёртая форма</b> открывает корону крови и свой <b data-v-facc7bae>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-facc7bae>«Четвёртая форма»</a>.</p><h3 data-v-facc7bae>Дерево родословных</h3>', 4)),
         createVNode(_sfc_main$4),
-        _cache[17] || (_cache[17] = createStaticVNode('<p class="small muted" data-v-f02c2ea8>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-f02c2ea8><b data-v-f02c2ea8>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-f02c2ea8>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-f02c2ea8>короны своей крови</b> (у пепельной — из Незер Прайма или Люцифера) и <b data-v-f02c2ea8>Чёрной души</b> у алтаря <b data-v-f02c2ea8>своего</b> храма — и храм за это <b data-v-f02c2ea8>гневается</b>. С носителем бездны <b data-v-f02c2ea8>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-f02c2ea8>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-f02c2ea8><b data-v-f02c2ea8>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-f02c2ea8>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-f02c2ea8>Энцефало-клинок</b>, а затем в <b data-v-f02c2ea8>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-f02c2ea8>Алтарь фабрики собирает своей крови <b data-v-f02c2ea8>призывные машины</b>: медного голема, малого Перцептрона и Сборочный купол. В строю одновременно — не больше 10 медных големов и <b data-v-f02c2ea8>один</b> малый Перцептрон: в его рецепте — <b data-v-f02c2ea8>Ядро Перцептрона</b>, и он в полный рост — 200 здоровья, луч, ракеты и дуги, как у настоящего, только слабее. Медного голема и малого Перцептрона — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-f02c2ea8>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-f02c2ea8><b data-v-f02c2ea8>Медные шахтёры — прокат.</b> Шахтёров больше не делают из големов: девять медных големов принадлежат цеху фабрики — <b data-v-f02c2ea8>Рудному конвейеру</b> (второй механизм фабрики, см. «Святилища»). У автоматона <b data-v-f02c2ea8>Бригадира</b> шахтёра берут в прокат: <b data-v-f02c2ea8>24 древние детали на 3 игровых суток</b> (час работы сервера), до трёх на игрока, любая кровь; в последние сутки — продление. На экране шахтёра выбирают ресурс (27 видов, с риском и ожидаемым уловом), число рейсов (1, 3, 5 или до конца аренды), длину рейса, порог сумки (100/75/50 %), осторожность, попутную добычу, рацию и журнал — и жмут «Отправить».</p><p class="small" data-v-f02c2ea8>Шахтёр сам идёт через двор в <b data-v-f02c2ea8>мех-портал</b> и попадает в свой участок <b data-v-f02c2ea8>мира шахт</b> (верхний мир или Незер — по ресурсу). Там он копает, как шахтёры всегда копали: видит только открывшуюся руду и роет ходы к глубине, где её больше. Вернувшись, складывает добычу в <b data-v-f02c2ea8>ящик выдачи</b> у своего стойла — его открывает только арендатор. Копает он железной неломаемой киркой фабрики или вашей (отдать у Бригадира). В шахте бывают набеги, обвалы и прорывы лавы: разбитый шахтёр теряет добычу рейса, ваша кирка ложится в ящик, а через 3 минуты он снова в стойле. Прежние шахтёры при обновлении сняты: их кирки и сумки вернулись владельцам.</p><h3 id="suit" data-v-f02c2ea8>Боевой костюм</h3><p data-v-f02c2ea8>Броня технокрови, только у терминала фабрики (экран «Костюм» в «Технокрови»). Со второй формы — <b data-v-f02c2ea8>16 деталей за элемент</b> (как железная); «+1» с третьей — <b data-v-f02c2ea8>32</b> за элемент (как алмазная); «+2» с четвёртой — <b data-v-f02c2ea8>64</b> (как незеритовая). Прочность каждого элемента <b data-v-f02c2ea8>вдвое выше</b>, чем у брони того же материала. Весь комплект даёт <b data-v-f02c2ea8>двойной прыжок</b>: в воздухе ещё раз нажмите прыжок — из-под подошв бьёт огонь реактивных сапог. <b data-v-f02c2ea8>Чипы стоят в нагруднике</b>: три гнезда, у «+1» четыре, у «+2» пять. Костюм не зачаровывается и не чинится наковальней; он изнашивается, но не ломается — на нуле элемент отключён и тускнеет с красным знаком. Ремонт — у терминала: не дороже половины вложенного в элемент. Чужую кровь костюм бьёт током.</p><h3 id="sims" data-v-f02c2ea8>Симуляции</h3><p data-v-f02c2ea8>Открываются победой в рейде фабрики <b data-v-f02c2ea8>III</b> уровня; каждая попытка тратит <b data-v-f02c2ea8>Био-плату</b> — её даёт каждая победа в рейде III уровня, любой крови. Внутри — отдельный мир, пустой инвентарь и режим приключения; ваши вещи сохраняются и возвращаются при любом исходе. Награда — детали и +2 за каждую оставшуюся секунду. После запуска симуляция <b data-v-f02c2ea8>перезаряжается игровые сутки</b> (20 минут); если попытка сорвалась не по вашей вине, ждать не нужно.</p><ul class="small" data-v-f02c2ea8><li data-v-f02c2ea8><b data-v-f02c2ea8>«Весы»</b> (Душа демона, 90 с) — спиральная шахта с десятью блейзами с подписанным здоровьем: сундук внизу — стрелять по возрастанию, вверху — по убыванию. Ошибка — провал. Победа — третья форма.</li><li data-v-f02c2ea8><b data-v-f02c2ea8>«Светофор»</b> (Душа иссушителя, 90 секунд) — 30 блоков вниз своими инструментами, потом задания над хотбаром: двигайся, не двигайся, шифт, прыгни, не прыгай, ударь, не бей; позже цвет врёт и окно короче. Первая ошибка или опоздание — минус 5 секунд, вторая — провал. Нужно 20 верных сигналов, сколько пройдено — не показывается. Победа — четвёртая форма.</li><li data-v-f02c2ea8><b data-v-f02c2ea8>«Контур»</b> (Чёрная душа) — гонка на вертолёте против четырёх ботов через кольца из частиц; кольцо даёт ускорение на 2 секунды, ускорения копятся. На трассе — провал далеко под платформу и спираль колец; Shift в гонке опускает вниз. Боты летят почти идеально — ошибаться нельзя. Первое место формы не даёт: оно открывает чип «Транспорт» — и ???</li></ul><h3 id="chips" data-v-f02c2ea8>Чипы технокрови</h3><p data-v-f02c2ea8>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-f02c2ea8>чипы</b>. Они встают в <b data-v-f02c2ea8>нагрудник Боевого костюма</b>: три гнезда, у «+1» четыре, у «+2» пять. Чипы собирают и улучшают только у <b data-v-f02c2ea8>терминала Древней фабрики</b> или в <b data-v-f02c2ea8>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-f02c2ea8>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-f02c2ea8>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 13)),
+        _cache[17] || (_cache[17] = createStaticVNode('<p class="small muted" data-v-facc7bae>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-facc7bae><b data-v-facc7bae>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-facc7bae>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-facc7bae>короны своей крови</b> (у пепельной — из Незер Прайма или Люцифера) и <b data-v-facc7bae>Чёрной души</b> у алтаря <b data-v-facc7bae>своего</b> храма — и храм за это <b data-v-facc7bae>гневается</b>. С носителем бездны <b data-v-facc7bae>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-facc7bae>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-facc7bae><b data-v-facc7bae>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-facc7bae>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-facc7bae>Энцефало-клинок</b>, а затем в <b data-v-facc7bae>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-facc7bae>Алтарь фабрики собирает своей крови <b data-v-facc7bae>призывные машины</b>: медного голема, малого Перцептрона и Сборочный купол. В строю одновременно — не больше 10 медных големов и <b data-v-facc7bae>один</b> малый Перцептрон: в его рецепте — <b data-v-facc7bae>Ядро Перцептрона</b>, и он в полный рост — 200 здоровья, луч, ракеты и дуги, как у настоящего, только слабее. Медного голема и малого Перцептрона — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-facc7bae>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-facc7bae><b data-v-facc7bae>Медные шахтёры — прокат.</b> Шахтёров больше не делают из големов: девять медных големов принадлежат цеху фабрики — <b data-v-facc7bae>Рудному конвейеру</b> (второй механизм фабрики, см. «Святилища»). У автоматона <b data-v-facc7bae>Бригадира</b> шахтёра берут в прокат: <b data-v-facc7bae>24 древние детали на 3 игровых суток</b> (час работы сервера), до трёх на игрока, любая кровь; в последние сутки — продление. На экране шахтёра выбирают ресурс (27 видов, с риском и ожидаемым уловом), число рейсов (1, 3, 5 или до конца аренды), длину рейса, порог сумки (100/75/50 %), осторожность, попутную добычу, рацию и журнал — и жмут «Отправить».</p><p class="small" data-v-facc7bae>Шахтёр сам идёт через двор в <b data-v-facc7bae>мех-портал</b> и попадает в свой участок <b data-v-facc7bae>мира шахт</b> (верхний мир или Незер — по ресурсу). Там он копает, как шахтёры всегда копали: видит только открывшуюся руду и роет ходы к глубине, где её больше. Вернувшись, складывает добычу в <b data-v-facc7bae>ящик выдачи</b> у своего стойла — его открывает только арендатор. Копает он железной неломаемой киркой фабрики или вашей (отдать у Бригадира). В шахте бывают набеги, обвалы и прорывы лавы: разбитый шахтёр теряет добычу рейса, ваша кирка ложится в ящик, а через 3 минуты он снова в стойле. Прежние шахтёры при обновлении сняты: их кирки и сумки вернулись владельцам.</p><h3 id="suit" data-v-facc7bae>Боевой костюм</h3><p data-v-facc7bae>Броня технокрови, только у терминала фабрики (экран «Костюм» в «Технокрови»). Со второй формы — <b data-v-facc7bae>16 деталей за элемент</b> (как железная); «+1» с третьей — <b data-v-facc7bae>32</b> за элемент (как алмазная); «+2» с четвёртой — <b data-v-facc7bae>64</b> (как незеритовая). Прочность каждого элемента <b data-v-facc7bae>вдвое выше</b>, чем у брони того же материала. Весь комплект даёт <b data-v-facc7bae>двойной прыжок</b>: в воздухе ещё раз нажмите прыжок — из-под подошв бьёт огонь реактивных сапог. <b data-v-facc7bae>Чипы стоят в нагруднике</b>: три гнезда, у «+1» четыре, у «+2» пять. Костюм не зачаровывается и не чинится наковальней; он изнашивается, но не ломается — на нуле элемент отключён и тускнеет с красным знаком. Ремонт — у терминала: не дороже половины вложенного в элемент. Чужую кровь костюм бьёт током.</p><h3 id="sims" data-v-facc7bae>Симуляции</h3><p data-v-facc7bae>Открываются победой в рейде фабрики <b data-v-facc7bae>III</b> уровня; каждая попытка тратит <b data-v-facc7bae>Био-плату</b> — её даёт каждая победа в рейде III уровня, любой крови. Внутри — отдельный мир, пустой инвентарь и режим приключения; ваши вещи сохраняются и возвращаются при любом исходе. Награда — детали и +2 за каждую оставшуюся секунду. После запуска симуляция <b data-v-facc7bae>перезаряжается игровые сутки</b> (20 минут); если попытка сорвалась не по вашей вине, ждать не нужно.</p><ul class="small" data-v-facc7bae><li data-v-facc7bae><b data-v-facc7bae>«Весы»</b> (Душа демона, 90 с) — спиральная шахта с десятью блейзами с подписанным здоровьем: сундук внизу — стрелять по возрастанию, вверху — по убыванию. Ошибка — провал. Победа — третья форма.</li><li data-v-facc7bae><b data-v-facc7bae>«Светофор»</b> (Душа иссушителя, 90 секунд) — 30 блоков вниз своими инструментами, потом задания над хотбаром: двигайся, не двигайся, шифт, прыгни, не прыгай, ударь, не бей; позже цвет врёт и окно короче. Первая ошибка или опоздание — минус 5 секунд, вторая — провал. Нужно 20 верных сигналов, сколько пройдено — не показывается. Победа — четвёртая форма.</li><li data-v-facc7bae><b data-v-facc7bae>«Контур»</b> (Чёрная душа) — гонка на вертолёте против четырёх ботов через кольца из частиц; кольцо даёт ускорение на 2 секунды, ускорения копятся. На трассе — провал далеко под платформу и спираль колец; Shift в гонке опускает вниз. Боты летят почти идеально — ошибаться нельзя. Первое место формы не даёт: оно открывает чип «Транспорт» — и ???</li></ul><h3 id="chips" data-v-facc7bae>Чипы технокрови</h3><p data-v-facc7bae>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-facc7bae>чипы</b>. Они встают в <b data-v-facc7bae>нагрудник Боевого костюма</b>: три гнезда, у «+1» четыре, у «+2» пять. Чипы собирают и улучшают только у <b data-v-facc7bae>терминала Древней фабрики</b> или в <b data-v-facc7bae>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-facc7bae>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-facc7bae>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 13)),
         createBaseVNode("div", _hoisted_15, [
           (openBlock(), createElementBlock(Fragment, null, renderList(chipGroups, (g) => {
             return createBaseVNode("figure", {
@@ -7291,12 +7343,12 @@ const _sfc_main$3 = {
             ])
           ])
         ]),
-        _cache[23] || (_cache[23] = createStaticVNode('<p class="small muted" data-v-f02c2ea8>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-f02c2ea8>Путеводитель</h3><p data-v-f02c2ea8>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-f02c2ea8><table data-v-f02c2ea8><thead data-v-f02c2ea8><tr data-v-f02c2ea8><th data-v-f02c2ea8>Голос</th><th data-v-f02c2ea8>Какой</th><th data-v-f02c2ea8>Что знает</th></tr></thead><tbody data-v-f02c2ea8><tr data-v-f02c2ea8><td data-v-f02c2ea8>Путеводитель</td><td data-v-f02c2ea8>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-f02c2ea8>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-f02c2ea8><td data-v-f02c2ea8>ZorahM-GPT</td><td data-v-f02c2ea8>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-f02c2ea8>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-f02c2ea8><td data-v-f02c2ea8>Наблюдатель</td><td data-v-f02c2ea8>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-f02c2ea8>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-f02c2ea8>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-f02c2ea8>Книги</h3><p data-v-f02c2ea8>Выбрав кровь, игрок получает <b data-v-f02c2ea8>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-f02c2ea8>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
+        _cache[23] || (_cache[23] = createStaticVNode('<p class="small muted" data-v-facc7bae>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-facc7bae>Путеводитель</h3><p data-v-facc7bae>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-facc7bae><table data-v-facc7bae><thead data-v-facc7bae><tr data-v-facc7bae><th data-v-facc7bae>Голос</th><th data-v-facc7bae>Какой</th><th data-v-facc7bae>Что знает</th></tr></thead><tbody data-v-facc7bae><tr data-v-facc7bae><td data-v-facc7bae>Путеводитель</td><td data-v-facc7bae>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-facc7bae>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-facc7bae><td data-v-facc7bae>ZorahM-GPT</td><td data-v-facc7bae>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-facc7bae>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-facc7bae><td data-v-facc7bae>Наблюдатель</td><td data-v-facc7bae>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-facc7bae>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-facc7bae>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-facc7bae>Книги</h3><p data-v-facc7bae>Выбрав кровь, игрок получает <b data-v-facc7bae>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-facc7bae>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
       ]);
     };
   }
 };
-const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-f02c2ea8"]]);
+const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-facc7bae"]]);
 const _hoisted_1$2 = { id: "trophies" };
 const _hoisted_2$2 = {
   class: "filters",
