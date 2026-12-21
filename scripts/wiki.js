@@ -2971,7 +2971,7 @@ const _sfc_main$h = {
             points: [
               "Пятая форма — сон Морфея: пять глав без единого боя, которые начинаются с вершины Тёмного храма в полнолуние.",
               "Дар пятой формы: раз в 20 секунд удар усыпляет цель, а удар по спящему в полтора раза сильнее.",
-              "Титул «Морфей» теперь даёт пятая форма; у кого он уже есть, тот его не теряет."
+              "Для титула «Морфей» теперь нужна и пятая форма; у кого он уже есть, тот его не теряет."
             ]
           },
           {
@@ -3464,7 +3464,7 @@ const _sfc_main$h = {
     };
   }
 };
-const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-6fd6f0ae"]]);
+const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-61ea4a05"]]);
 const _hoisted_1$g = { id: "rarity" };
 const _hoisted_2$g = { class: "rarities" };
 const _hoisted_3$e = { class: "rhead" };
