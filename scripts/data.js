@@ -2629,7 +2629,8 @@ const items = [
       "",
       '<span style="color:#AAAAAA">Брошенная в верхнем мире, взлетает</span>',
       '<span style="color:#AAAAAA">и взрывается в небе: Проклятый король</span>',
-      '<span style="color:#AAAAAA">пошлёт войско на базу вашего клана.</span>'
+      '<span style="color:#AAAAAA">пошлёт войско на базу вашего клана.</span>',
+      '<span style="color:#AAAAAA">Shift+ПКМ — выбрать силу рейда: I, II, III.</span>'
     ],
     abilities: [],
     stats: "",
