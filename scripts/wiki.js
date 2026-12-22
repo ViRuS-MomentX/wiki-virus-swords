@@ -2953,6 +2953,39 @@ const _sfc_main$h = {
   setup(__props) {
     const PATCHES = [
       {
+        name: "Кровь того, кто уснул",
+        dates: "22 декабря 2026",
+        notes: [
+          {
+            title: "Ночная кровь",
+            link: "#blood",
+            points: [
+              "Дары новые, и все о сне: падения не ранят, первый удар после покоя — вполсилы, а смертельный лишь приснился — вы там, где стояли 5 секунд назад.",
+              "С четвёртой формы на месте гибели остаётся спящий двойник, и враги рядом засыпают вместо него; с пятой ваш удар усыпляет и цель, и всех вокруг неё.",
+              "После победы над Небесным Трибуналом Морфей рассказывает, чья это кровь."
+            ]
+          },
+          {
+            title: "Сны Морфея",
+            link: "#night",
+            points: [
+              "Четвёртую форму теперь даёт первый сон: полнолуние, Сердце хранителя и одна попытка за луну. Пустотный Серафим ждёт там, а не в каждом Тёмном храме.",
+              "Пятую — второй сон: только в Угасание, с седьмых суток, с сердцем и часами. Главы сложнее, есть новая — Безвременье.",
+              "Новый мир: Тёмный храм над облаками, где ночь не кончается."
+            ]
+          },
+          {
+            title: "Клинки и доспехи ночи",
+            link: "#weapons",
+            points: [
+              "Ночная фурия больше не куётся: Солнцестояние усыпляют колыбельной.",
+              "Лунный клинок: Фазы луны, Лунная дорожка и Затмение вместо прежних способностей. Звёздная грань бьёт сильнее, у Звездопада появилась Полярная звезда, а Карта неба ранит больше и отдыхает меньше.",
+              "Сумеречный доспех уводит от второго удара и накрывает сумерками, у Короля ночи — три чёрные луны и Указ."
+            ]
+          }
+        ]
+      },
+      {
         name: "Рыцари Круглого стола",
         dates: "22 декабря 2026",
         notes: [
@@ -3481,7 +3514,7 @@ const _sfc_main$h = {
     };
   }
 };
-const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-9522743b"]]);
+const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-f94bfcae"]]);
 const _hoisted_1$g = { id: "rarity" };
 const _hoisted_2$g = { class: "rarities" };
 const _hoisted_3$e = { class: "rhead" };
@@ -4708,7 +4741,14 @@ const _sfc_main$b = {
             _cache[8] || (_cache[8] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Сумеречный доспех"),
               createBaseVNode("p", { class: "set-where" }, "Тёмный храм, с третьей формы ночной крови: 48 небесных осколков и 4 мембраны фантома за часть"),
-              createBaseVNode("p", { class: "set-bonus" }, "Всё, что даёт доспех паладина. Ночью, пока вы крадётесь, вас не видно.")
+              createBaseVNode("p", { class: "set-bonus" }, [
+                createBaseVNode("b", null, "Сумеречный шаг"),
+                createTextVNode(": после пропущенного удара следующий пройдёт мимо, раз в 8 секунд. "),
+                createBaseVNode("b", null, "Длинные тени"),
+                createTextVNode(": в темноте — скорость и +15% урона, а через 8 секунд покоя — регенерация. "),
+                createBaseVNode("b", null, "Покрывало"),
+                createTextVNode(" (Shift дважды): на 5 секунд сумрак, в котором вас и своих не видно, а враги слепнут.")
+              ])
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_21$4, [
@@ -4720,8 +4760,14 @@ const _sfc_main$b = {
             ]),
             _cache[9] || (_cache[9] = createBaseVNode("div", { class: "set-body" }, [
               createBaseVNode("h4", null, "Доспех Короля ночи"),
-              createBaseVNode("p", { class: "set-where" }, "Тёмный храм, после победы над Пустотным Серафимом: часть Сумеречного доспеха, 32 небесных осколка, лазурит и мембраны фантома"),
-              createBaseVNode("p", { class: "set-bonus" }, "Всё, что даёт Сумеречный доспех. Ночью, в Незере и в Крае — ещё сила и скорость. Фантомы рядом становятся вашими и бьют ваших врагов.")
+              createBaseVNode("p", { class: "set-where" }, "Тёмный храм, после победы над Пустотным Серафимом во сне Морфея: часть Сумеречного доспеха, 32 небесных осколка, лазурит и мембраны фантома"),
+              createBaseVNode("p", { class: "set-bonus" }, [
+                createTextVNode("Всё, что даёт Сумеречный доспех, а Длинные тени — и в полдень. Ночью — сила. "),
+                createBaseVNode("b", null, "Три чёрные луны"),
+                createTextVNode(" кружат у короны: каждая гасит удар на себе и падает на ударившего. "),
+                createBaseVNode("b", null, "Указ"),
+                createTextVNode(": вместе с Покрывалом враги в 12 блоках падают на колени.")
+              ])
             ], -1))
           ]),
           createBaseVNode("article", _hoisted_24$3, [
@@ -4785,7 +4831,9 @@ const _sfc_main$b = {
           createBaseVNode("b", null, "Тёмном храме"),
           createTextVNode("; они признают только ночную небесную кровь. Там же Призрачный страж становится "),
           createBaseVNode("b", null, "Стражем безлунья"),
-          createTextVNode(": его стая кружит рядом, пока вы не укажете ей цель взглядом.")
+          createTextVNode(": его стая кружит рядом, пока вы не укажете ей цель взглядом. "),
+          createBaseVNode("b", null, "Ночную фурию"),
+          createTextVNode(" не куют: в Тёмном храме над облаками семь кристаллов поют Солнцестоянию колыбельную — повторите её за ними, и солнце уснёт.")
         ], -1)),
         createBaseVNode("div", _hoisted_34$2, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(forgedAt("Тёмный храм"), (e, i) => {
@@ -5256,94 +5304,94 @@ const _hoisted_58 = {
 };
 const _hoisted_59 = ["src"];
 const _hoisted_60 = { class: "sanctum-body" };
-const _hoisted_61 = { class: "sanctum-info" };
-const _hoisted_62 = { class: "kv" };
-const _hoisted_63 = { class: "inline-icons" };
-const _hoisted_64 = ["src"];
-const _hoisted_65 = { class: "boss" };
-const _hoisted_66 = {
+const _hoisted_61 = { class: "boss-column" };
+const _hoisted_62 = { class: "boss" };
+const _hoisted_63 = {
   class: "sanctum",
   id: "factory"
 };
-const _hoisted_67 = ["src"];
-const _hoisted_68 = { class: "sanctum-body" };
-const _hoisted_69 = { class: "sanctum-info" };
-const _hoisted_70 = { class: "kv" };
-const _hoisted_71 = { class: "inline-icons" };
-const _hoisted_72 = ["src"];
-const _hoisted_73 = ["src"];
-const _hoisted_74 = { class: "boss" };
-const _hoisted_75 = {
+const _hoisted_64 = ["src"];
+const _hoisted_65 = { class: "sanctum-body" };
+const _hoisted_66 = { class: "sanctum-info" };
+const _hoisted_67 = { class: "kv" };
+const _hoisted_68 = { class: "inline-icons" };
+const _hoisted_69 = ["src"];
+const _hoisted_70 = ["src"];
+const _hoisted_71 = { class: "boss" };
+const _hoisted_72 = {
   class: "sanctum",
   id: "castle"
 };
-const _hoisted_76 = ["src"];
-const _hoisted_77 = { class: "sanctum-body" };
-const _hoisted_78 = { class: "sanctum-info" };
-const _hoisted_79 = { class: "kv" };
-const _hoisted_80 = { class: "inline-icons" };
-const _hoisted_81 = ["src"];
-const _hoisted_82 = ["src"];
-const _hoisted_83 = ["src"];
-const _hoisted_84 = { class: "boss" };
-const _hoisted_85 = { class: "boss" };
-const _hoisted_86 = { class: "attacks" };
-const _hoisted_87 = { class: "inline-icons" };
-const _hoisted_88 = ["src"];
-const _hoisted_89 = ["src"];
-const _hoisted_90 = {
+const _hoisted_73 = ["src"];
+const _hoisted_74 = { class: "sanctum-body" };
+const _hoisted_75 = { class: "sanctum-info" };
+const _hoisted_76 = { class: "kv" };
+const _hoisted_77 = { class: "inline-icons" };
+const _hoisted_78 = ["src"];
+const _hoisted_79 = ["src"];
+const _hoisted_80 = ["src"];
+const _hoisted_81 = { class: "boss" };
+const _hoisted_82 = { class: "boss" };
+const _hoisted_83 = { class: "attacks" };
+const _hoisted_84 = { class: "inline-icons" };
+const _hoisted_85 = ["src"];
+const _hoisted_86 = ["src"];
+const _hoisted_87 = {
   class: "sanctum",
   id: "wanderer-cube"
 };
-const _hoisted_91 = { class: "terra-figure cube-figure" };
-const _hoisted_92 = { class: "cube-row" };
-const _hoisted_93 = ["src", "alt"];
-const _hoisted_94 = { class: "sanctum-body" };
-const _hoisted_95 = { class: "sanctum-info" };
-const _hoisted_96 = { class: "kv" };
-const _hoisted_97 = { class: "inline-icons" };
-const _hoisted_98 = ["src"];
-const _hoisted_99 = ["src"];
-const _hoisted_100 = {
+const _hoisted_88 = { class: "terra-figure cube-figure" };
+const _hoisted_89 = { class: "cube-row" };
+const _hoisted_90 = ["src", "alt"];
+const _hoisted_91 = { class: "sanctum-body" };
+const _hoisted_92 = { class: "sanctum-info" };
+const _hoisted_93 = { class: "kv" };
+const _hoisted_94 = { class: "inline-icons" };
+const _hoisted_95 = ["src"];
+const _hoisted_96 = ["src"];
+const _hoisted_97 = {
   class: "sanctum",
   id: "terra-trial"
 };
-const _hoisted_101 = { class: "terra-figure" };
-const _hoisted_102 = ["src"];
-const _hoisted_103 = { class: "sanctum-body" };
-const _hoisted_104 = { class: "sanctum-info" };
-const _hoisted_105 = { class: "kv" };
-const _hoisted_106 = { class: "inline-icons" };
-const _hoisted_107 = ["src"];
-const _hoisted_108 = { class: "inline-icons" };
+const _hoisted_98 = { class: "terra-figure" };
+const _hoisted_99 = ["src"];
+const _hoisted_100 = { class: "sanctum-body" };
+const _hoisted_101 = { class: "sanctum-info" };
+const _hoisted_102 = { class: "kv" };
+const _hoisted_103 = { class: "inline-icons" };
+const _hoisted_104 = ["src"];
+const _hoisted_105 = { class: "inline-icons" };
+const _hoisted_106 = ["src"];
+const _hoisted_107 = { class: "inline-icons" };
+const _hoisted_108 = ["src"];
 const _hoisted_109 = ["src"];
-const _hoisted_110 = { class: "inline-icons" };
-const _hoisted_111 = ["src"];
-const _hoisted_112 = ["src"];
-const _hoisted_113 = ["src"];
-const _hoisted_114 = {
+const _hoisted_110 = ["src"];
+const _hoisted_111 = {
   class: "stack",
   style: { "align-content": "start" }
 };
-const _hoisted_115 = { class: "boss" };
-const _hoisted_116 = {
+const _hoisted_112 = { class: "boss" };
+const _hoisted_113 = {
   class: "sanctum",
   id: "forgotten-world"
 };
-const _hoisted_117 = { class: "terra-figure" };
-const _hoisted_118 = ["src"];
-const _hoisted_119 = { class: "sanctum-body" };
-const _hoisted_120 = { class: "sanctum-info" };
-const _hoisted_121 = { class: "kv" };
-const _hoisted_122 = { class: "inline-icons" };
-const _hoisted_123 = ["src"];
+const _hoisted_114 = { class: "terra-figure" };
+const _hoisted_115 = ["src"];
+const _hoisted_116 = { class: "sanctum-body" };
+const _hoisted_117 = { class: "sanctum-info" };
+const _hoisted_118 = { class: "kv" };
+const _hoisted_119 = { class: "inline-icons" };
+const _hoisted_120 = ["src"];
+const _hoisted_121 = ["src"];
+const _hoisted_122 = ["src"];
+const _hoisted_123 = { class: "inline-icons" };
 const _hoisted_124 = ["src"];
 const _hoisted_125 = ["src"];
-const _hoisted_126 = { class: "inline-icons" };
-const _hoisted_127 = ["src"];
+const _hoisted_126 = ["src"];
+const _hoisted_127 = { class: "inline-icons" };
 const _hoisted_128 = ["src"];
 const _hoisted_129 = ["src"];
-const _hoisted_130 = { class: "inline-icons" };
+const _hoisted_130 = ["src"];
 const _hoisted_131 = ["src"];
 const _hoisted_132 = ["src"];
 const _hoisted_133 = ["src"];
@@ -5352,10 +5400,10 @@ const _hoisted_135 = ["src"];
 const _hoisted_136 = ["src"];
 const _hoisted_137 = ["src"];
 const _hoisted_138 = ["src"];
-const _hoisted_139 = ["src"];
+const _hoisted_139 = { class: "inline-icons" };
 const _hoisted_140 = ["src"];
 const _hoisted_141 = ["src"];
-const _hoisted_142 = { class: "inline-icons" };
+const _hoisted_142 = ["src"];
 const _hoisted_143 = ["src"];
 const _hoisted_144 = ["src"];
 const _hoisted_145 = ["src"];
@@ -5365,15 +5413,12 @@ const _hoisted_148 = ["src"];
 const _hoisted_149 = ["src"];
 const _hoisted_150 = ["src"];
 const _hoisted_151 = ["src"];
-const _hoisted_152 = ["src"];
-const _hoisted_153 = ["src"];
-const _hoisted_154 = ["src"];
-const _hoisted_155 = {
+const _hoisted_152 = {
   class: "stack",
   style: { "align-content": "start" }
 };
-const _hoisted_156 = { class: "boss" };
-const _hoisted_157 = { class: "boss" };
+const _hoisted_153 = { class: "boss" };
+const _hoisted_154 = { class: "boss" };
 const _sfc_main$8 = {
   __name: "SanctumsSection",
   setup(__props) {
@@ -5399,7 +5444,7 @@ const _sfc_main$8 = {
           _: 1
         }),
         createVNode(_sfc_main$9),
-        _cache[153] || (_cache[153] = createStaticVNode('<div class="flow" aria-label="Путь через святилище"><div class="step"><b>Вход</b><span>туннель, ступени или ворота</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Три комнаты</b><span>в каждой стража; с неё падают осколки. Зачистили один раз — больше она не встанет</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Алтарь</b><span>откроется, когда падёт вся стража: эволюция, заточка, испытания</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Арена</b><span>испытание: пять волн, в пятой — страж</span></div></div><h3>Пять святилищ коротко</h3><div class="tbl"><table><thead><tr><th>Святилище</th><th>Где</th><th>Чем искать</th><th>Страж</th><th>Кочует</th><th>Кровь</th></tr></thead><tbody><tr><th scope="row"><a href="#forge">Незеритовая кузня</a></th><td>Незер, в толще незерака</td><td>Компас кузни</td><td>Горнило</td><td>да</td><td>пепельная</td></tr><tr><th scope="row"><a href="#temple">Небесный храм</a></th><td>верхний мир, остров на высоте 200</td><td>Компас воздуха</td><td>Серафим Падшего Рассвета</td><td>да, и рушится от Печати ночи</td><td>небесная</td></tr><tr><th scope="row"><a href="#jungle">Храм джунглей</a></th><td>джунгли</td><td>Компас джунглей</td><td>Древний страж джунглей</td><td>да</td><td>предков</td></tr><tr><th scope="row"><a href="#night">Тёмный храм</a></th><td>верхний мир, только в полнолуние</td><td>Ночной компас</td><td>Пустотный Серафим (платформа)</td><td>каждую ночь на новом месте</td><td>ночная небесная</td></tr><tr><th scope="row"><a href="#factory">Древняя фабрика</a></th><td>глубоко под землёй</td><td>Неизвестный компас</td><td>Перцептрон</td><td>нет</td><td>техноорганическая</td></tr></tbody></table></div><h3>Как найти святилище</h3><p>Каждое святилище ищется своим компасом. Компас ведёт к святилищу, где бы то ни стояло, и поворачивается за ним, когда оно переезжает. Пока святилища нет — или ночной компас днём, — стрелка кружится. Прежние Карта кузни и Карта джунглей стали компасами: старые карты превращаются в них сами, стоит взять их в руку.</p>', 5)),
+        _cache[150] || (_cache[150] = createStaticVNode('<div class="flow" aria-label="Путь через святилище"><div class="step"><b>Вход</b><span>туннель, ступени или ворота</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Три комнаты</b><span>в каждой стража; с неё падают осколки. Зачистили один раз — больше она не встанет</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Алтарь</b><span>откроется, когда падёт вся стража: эволюция, заточка, испытания</span></div><span class="to" aria-hidden="true">→</span><div class="step"><b>Арена</b><span>испытание: пять волн, в пятой — страж</span></div></div><h3>Пять святилищ коротко</h3><div class="tbl"><table><thead><tr><th>Святилище</th><th>Где</th><th>Чем искать</th><th>Страж</th><th>Кочует</th><th>Кровь</th></tr></thead><tbody><tr><th scope="row"><a href="#forge">Незеритовая кузня</a></th><td>Незер, в толще незерака</td><td>Компас кузни</td><td>Горнило</td><td>да</td><td>пепельная</td></tr><tr><th scope="row"><a href="#temple">Небесный храм</a></th><td>верхний мир, остров на высоте 200</td><td>Компас воздуха</td><td>Серафим Падшего Рассвета</td><td>да, и рушится от Печати ночи</td><td>небесная</td></tr><tr><th scope="row"><a href="#jungle">Храм джунглей</a></th><td>джунгли</td><td>Компас джунглей</td><td>Древний страж джунглей</td><td>да</td><td>предков</td></tr><tr><th scope="row"><a href="#night">Тёмный храм</a></th><td>верхний мир, только в полнолуние</td><td>Ночной компас</td><td>нет: храм пуст</td><td>каждую ночь на новом месте</td><td>ночная небесная</td></tr><tr><th scope="row"><a href="#factory">Древняя фабрика</a></th><td>глубоко под землёй</td><td>Неизвестный компас</td><td>Перцептрон</td><td>нет</td><td>техноорганическая</td></tr></tbody></table></div><h3>Как найти святилище</h3><p>Каждое святилище ищется своим компасом. Компас ведёт к святилищу, где бы то ни стояло, и поворачивается за ним, когда оно переезжает. Пока святилища нет — или ночной компас днём, — стрелка кружится. Прежние Карта кузни и Карта джунглей стали компасами: старые карты превращаются в них сами, стоит взять их в руку.</p>', 5)),
         createBaseVNode("div", _hoisted_2$8, [
           createBaseVNode("div", _hoisted_3$7, [
             createVNode(_sfc_main$x, {
@@ -5725,201 +5770,182 @@ const _sfc_main$8 = {
             _cache[58] || (_cache[58] = createBaseVNode("figcaption", null, "Снаружи · разрез · план", -1))
           ]),
           createBaseVNode("div", _hoisted_60, [
+            _cache[61] || (_cache[61] = createStaticVNode('<div class="sanctum-info"><div class="sanctum-title"><h3>Тёмный храм</h3><span class="pill">только в полнолуние</span></div><dl class="kv"><div><dt>Когда</dt><dd>после первой победы над <a href="#tribunal">Небесным Трибуналом</a> — каждую ночь полнолуния (раз в 8 игровых дней) в новом месте; встаёт, только когда к месту подходит игрок ночной крови</dd></div><div><dt>Какой</dt><dd>тёмная тень Небесного храма</dd></div><div><dt>Стража</dt><dd>нет: храм пуст</dd></div><div><dt>Алтарь</dt><dd>ночная ковка, доспехи ночи, заточка и пробуждение; открыт любой ночной крови сразу</dd></div><div><dt>Над облаками</dt><dd>второй такой храм стоит в своём мире: вечная полночь, а внизу до горизонта — море облаков. Он не исчезает, и алтарь в нём работает всегда. Дорогу туда знает только ночная кровь — её голос и расскажет. Домой — тем же путём или шагнув за край</dd></div><div><dt>Колыбельная</dt><dd>в ротонде храма над облаками — чёрный камень и семь кристаллов. Коснитесь камня с Солнцестоянием и повторяйте песню: от трёх нот до семи, последний раз — на слух. Солнце уснёт, и клинок станет Ночной фурией. Три ошибки — попробуйте через 10 минут</dd></div></dl></div>', 1)),
             createBaseVNode("div", _hoisted_61, [
-              _cache[63] || (_cache[63] = createBaseVNode("div", { class: "sanctum-title" }, [
-                createBaseVNode("h3", null, "Тёмный храм"),
-                createBaseVNode("span", { class: "pill" }, "только в полнолуние")
-              ], -1)),
-              createBaseVNode("dl", _hoisted_62, [
-                _cache[61] || (_cache[61] = createStaticVNode('<div><dt>Когда</dt><dd>после первой победы над <a href="#tribunal">Небесным Трибуналом</a> — каждую ночь полнолуния (раз в 8 игровых дней) в новом месте; встаёт, только когда к месту подходит игрок ночной крови</dd></div><div><dt>Какой</dt><dd>тёмная тень Небесного храма</dd></div><div><dt>Стража</dt><dd>нет: храм пуст, в ротонде — платформа босса</dd></div><div><dt>Алтарь</dt><dd>ночная ковка, заточка и пробуждение. Ночной крови 4-й формы отвечает всегда; 3-й форме — только после того, как этой ночью убит Серафим</dd></div>', 4)),
-                createBaseVNode("div", null, [
-                  _cache[60] || (_cache[60] = createBaseVNode("dt", null, "Добыча", -1)),
-                  createBaseVNode("dd", _hoisted_63, [
-                    createBaseVNode("img", {
-                      src: unref(data).icons.celestial_shard,
-                      alt: ""
-                    }, null, 8, _hoisted_64),
-                    _cache[59] || (_cache[59] = createTextVNode("Небесные осколки с Пустотного Серафима", -1))
-                  ])
-                ]),
-                _cache[62] || (_cache[62] = createBaseVNode("div", null, [
-                  createBaseVNode("dt", null, "Сон Морфея"),
-                  createBaseVNode("dd", null, "ночная кровь 4-й формы, следующее полнолуние: взлететь с самой вершины храма и потратить весь полёт. Пять глав — река Лета, лабиринт кошмаров, комната Фантаса, врата из рога и слоновой кости, сам Морфей. Три свечи — три ошибки; пройденное не теряется. Даёт 5-ю форму")
-                ], -1))
+              _cache[60] || (_cache[60] = createStaticVNode('<div class="boss"><div class="sanctum-title"><h3>Сны Морфея</h3><span class="pill">ночная кровь</span></div><ul class="attacks"><li><b>Видение.</b> Сразу после победы над Небесным Трибуналом Морфей рассказывает новой ночной крови, чья она. Чья — ???</li><li><b>Первый сон</b> — четвёртая форма. Полнолуние, Сердце хранителя в инвентаре, одна попытка за луну. Три главы: река <b>Лета</b> (крадитесь мимо спящих и соберите три воспоминания), лабиринт <b>Фобетора</b> (четыре светильника, а кошмары идут, пока на них не смотрят) и бой с Пустотным Серафимом.</li><li><b>Второй сон</b> — пятая форма. Угасание с седьмых суток, Сердце хранителя и обычные часы, одна попытка в игровые сутки. Четыре главы: комната <b>Фантаса</b>, <b>врата</b> из рога и слоновой кости, <b>Безвременье</b> и сам <b>Морфей</b>.</li><li><b>Свечи.</b> Их три на весь сон, ошибка гасит одну; пройденная глава зажигает одну снова и не теряется. Сердце и часы сон забирает, только если пройден.</li></ul></div>', 1)),
+              createBaseVNode("div", _hoisted_62, [
+                createVNode(_sfc_main$a, {
+                  name: "Пустотный Серафим",
+                  colour: "purple"
+                }),
+                _cache[59] || (_cache[59] = createStaticVNode('<div class="boss-stats"><span class="pill">950 здоровья</span><span class="pill">урон 16</span><span class="pill">броня 12</span><span class="pill">эндермен</span></div><ul class="attacks"><li><b>Сон.</b> Он ждёт в конце первого сна Морфея. С вами копия ваших вещей: что потратите или сломаете, наяву останется целым. Смертельный удар гасит свечу, а Серафим остаётся раненым.</li><li><b>Щит ударов.</b> Снимается числом ударов, а не силой.</li><li><b>Головы пустоты.</b> Пока живы головы, Серафим получает меньше урона — фиолетовые нити ведут к ним.</li><li><b>Глиф.</b> Встаньте в круг упавшего маяка, иначе взрыв.</li><li><b>Лучи разбитого сердца.</b> Лучи обходят его кругом — прыгайте.</li><li><b>Шаг сквозь пустоту.</b> Встаёт за спиной — выйдите из кольца.</li><li><b>Пожирание света.</b> Он вдыхает весь свет, кроме нескольких фонарей. Кто не встал у фонаря, теряет половину здоровья.</li><li><b>Фазы.</b> Головы пустоты (70%) — щит, головы и Пожирание света. <b>Изнанка</b> (40%) — тень повторяет Глиф и Шаг зеркально через центр зала. <b>Сингулярность</b> (15%) — чёрная дыра тянет к центру, держитесь дальше восьми блоков.</li></ul>', 2))
               ])
-            ]),
-            createBaseVNode("div", _hoisted_65, [
-              createVNode(_sfc_main$a, {
-                name: "Пустотный Серафим",
-                colour: "purple"
-              }),
-              _cache[64] || (_cache[64] = createStaticVNode('<div class="boss-stats"><span class="pill">700 здоровья</span><span class="pill">урон 13</span><span class="pill">броня 10</span><span class="pill">эндермен</span></div><ul class="attacks"><li><b>Платформа.</b> Встаньте на неё в ротонде — придёт Серафим. Пока он жив, ночь стоит и рассвета нет. Победа даёт четвёртую форму всей ночной крови третьей формы, что билась с ним; падут все — храм исчезнет до следующего полнолуния.</li><li><b>Щит ударов.</b> Снимается числом ударов, а не силой.</li><li><b>Головы пустоты.</b> Пока живы головы, Серафим получает меньше урона — фиолетовые нити ведут к ним.</li><li><b>Глиф.</b> Встаньте в круг упавшего маяка, иначе взрыв.</li><li><b>Лучи разбитого сердца.</b> Лучи обходят его кругом — прыгайте.</li><li><b>Шаг сквозь пустоту.</b> Встаёт за спиной — выйдите из кольца.</li><li><b>Фазы.</b> Головы пустоты (70%) — щит и головы. <b>Изнанка</b> (40%) — тень повторяет Глиф и Шаг зеркально через центр зала. <b>Сингулярность</b> (15%) — чёрная дыра тянет к центру, держитесь дальше восьми блоков.</li></ul>', 2))
             ])
           ])
         ]),
-        createBaseVNode("article", _hoisted_66, [
+        createBaseVNode("article", _hoisted_63, [
           createBaseVNode("figure", null, [
-            _cache[65] || (_cache[65] = createBaseVNode("span", {
+            _cache[62] || (_cache[62] = createBaseVNode("span", {
               class: "figure-title",
               "aria-hidden": "true"
             }, "Древняя фабрика", -1)),
             createBaseVNode("img", {
               src: unref(data).images.factory,
               alt: "Древняя фабрика: пещера без потолка, разрез и план"
-            }, null, 8, _hoisted_67),
-            _cache[66] || (_cache[66] = createBaseVNode("figcaption", null, "Пещера без потолка · разрез · план", -1))
+            }, null, 8, _hoisted_64),
+            _cache[63] || (_cache[63] = createBaseVNode("figcaption", null, "Пещера без потолка · разрез · план", -1))
           ]),
-          createBaseVNode("div", _hoisted_68, [
-            createBaseVNode("div", _hoisted_69, [
-              _cache[71] || (_cache[71] = createBaseVNode("div", { class: "sanctum-title" }, [
+          createBaseVNode("div", _hoisted_65, [
+            createBaseVNode("div", _hoisted_66, [
+              _cache[68] || (_cache[68] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Древняя фабрика"),
                 createBaseVNode("span", { class: "pill" }, "под землёй")
               ], -1)),
-              createBaseVNode("dl", _hoisted_70, [
-                _cache[70] || (_cache[70] = createStaticVNode("<div><dt>Где</dt><dd>глубоко под землёй. Путь укажет Неизвестный компас</dd></div><div><dt>Внутри</dt><dd>огромный цех: погрузочный и сборочный залы, реактор и пульт управления</dd></div><div><dt>Стража</dt><dd>автоматоны и летучие дроны; стрелки стреляют дважды в секунду</dd></div><div><dt>Терминал</dt><dd>молчит, пока Перцептрон ни разу не пал; рейды с Перцептроном в конце (рейд III даёт Био-плату), техноорганический вирус, сборка машин, «Технокровь» (чипы, Боевой костюм, симуляции), «Механизмы»</dd></div><div><dt>Механизмы</dt><dd>общие стройки сервера за детали — ПКМ деталями по автоматону во дворе: <b>Портал</b> (720, Привратник) — мех-портал и сеть привязанных порталов игроков; <b>Рудный конвейер</b> (1080, Бригадир) — цех проката медных шахтёров: выйдя из шахты во двор — направо, мех-портал — напротив него, за рельсами. Щедрейший получает трофей «Филантроп», и автоматон носит его голову</dd></div>", 5)),
+              createBaseVNode("dl", _hoisted_67, [
+                _cache[67] || (_cache[67] = createStaticVNode("<div><dt>Где</dt><dd>глубоко под землёй. Путь укажет Неизвестный компас</dd></div><div><dt>Внутри</dt><dd>огромный цех: погрузочный и сборочный залы, реактор и пульт управления</dd></div><div><dt>Стража</dt><dd>автоматоны и летучие дроны; стрелки стреляют дважды в секунду</dd></div><div><dt>Терминал</dt><dd>молчит, пока Перцептрон ни разу не пал; рейды с Перцептроном в конце (рейд III даёт Био-плату), техноорганический вирус, сборка машин, «Технокровь» (чипы, Боевой костюм, симуляции), «Механизмы»</dd></div><div><dt>Механизмы</dt><dd>общие стройки сервера за детали — ПКМ деталями по автоматону во дворе: <b>Портал</b> (720, Привратник) — мех-портал и сеть привязанных порталов игроков; <b>Рудный конвейер</b> (1080, Бригадир) — цех проката медных шахтёров: выйдя из шахты во двор — направо, мех-портал — напротив него, за рельсами. Щедрейший получает трофей «Филантроп», и автоматон носит его голову</dd></div>", 5)),
                 createBaseVNode("div", null, [
-                  _cache[69] || (_cache[69] = createBaseVNode("dt", null, "Добыча", -1)),
-                  createBaseVNode("dd", _hoisted_71, [
+                  _cache[66] || (_cache[66] = createBaseVNode("dt", null, "Добыча", -1)),
+                  createBaseVNode("dd", _hoisted_68, [
                     createBaseVNode("img", {
                       src: unref(data).icons.ancient_part,
                       alt: ""
-                    }, null, 8, _hoisted_72),
-                    _cache[67] || (_cache[67] = createTextVNode("Древние детали · ", -1)),
+                    }, null, 8, _hoisted_69),
+                    _cache[64] || (_cache[64] = createTextVNode("Древние детали · ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.harbinger_core,
                       alt: ""
-                    }, null, 8, _hoisted_73),
-                    _cache[68] || (_cache[68] = createTextVNode("Ядро Перцептрона", -1))
+                    }, null, 8, _hoisted_70),
+                    _cache[65] || (_cache[65] = createTextVNode("Ядро Перцептрона", -1))
                   ])
                 ])
               ])
             ]),
-            createBaseVNode("div", _hoisted_74, [
+            createBaseVNode("div", _hoisted_71, [
               createVNode(_sfc_main$a, {
                 name: "Перцептрон",
                 colour: "blue"
               }),
-              _cache[72] || (_cache[72] = createStaticVNode('<div class="boss-stats"><span class="pill">900 здоровья (с платформы — 765)</span><span class="pill">урон 22 (с платформы — 16,5)</span><span class="pill">броня 18</span><span class="pill">железный голем</span></div><ul class="attacks"><li><b>Запуск.</b> Пока ни разу не пал, его будят с платформы в реакторном зале; потом он встаёт в конце каждого рейда.</li><li><b>Терминал закрыт</b>, пока Перцептрон ни разу не пал, — даже когда стража уже перебита.</li><li><b>Павшим вход закрыт</b> до конца боя. Пали все — он уходит в реактор, платформа снова ждёт, терминал молчит до победы.</li><li><b>Луч смерти.</b> Красная линия желтеет и стреляет — сойдите с неё или спрячьтесь за стену.</li><li><b>Ракеты.</b> Падают в оранжевые кольца.</li><li><b>Магнитный импульс.</b> Тянет к себе и разряжается — бегите против тяги, после разряда бейте.</li><li><b>Фаза 2 · Протокол сноса (65%).</b> Зовёт дронов. Сектора пола мигают по очереди, потом взрываются в том же порядке — запомните путь.</li><li><b>Фаза 3 · Перегрузка (30%).</b> Быстрее, бьёт током всех рядом. Лучи греют его; перегревшись, он остывает 4 секунды, и урон по нему двойной.</li></ul>', 2))
+              _cache[69] || (_cache[69] = createStaticVNode('<div class="boss-stats"><span class="pill">900 здоровья (с платформы — 765)</span><span class="pill">урон 22 (с платформы — 16,5)</span><span class="pill">броня 18</span><span class="pill">железный голем</span></div><ul class="attacks"><li><b>Запуск.</b> Пока ни разу не пал, его будят с платформы в реакторном зале; потом он встаёт в конце каждого рейда.</li><li><b>Терминал закрыт</b>, пока Перцептрон ни разу не пал, — даже когда стража уже перебита.</li><li><b>Павшим вход закрыт</b> до конца боя. Пали все — он уходит в реактор, платформа снова ждёт, терминал молчит до победы.</li><li><b>Луч смерти.</b> Красная линия желтеет и стреляет — сойдите с неё или спрячьтесь за стену.</li><li><b>Ракеты.</b> Падают в оранжевые кольца.</li><li><b>Магнитный импульс.</b> Тянет к себе и разряжается — бегите против тяги, после разряда бейте.</li><li><b>Фаза 2 · Протокол сноса (65%).</b> Зовёт дронов. Сектора пола мигают по очереди, потом взрываются в том же порядке — запомните путь.</li><li><b>Фаза 3 · Перегрузка (30%).</b> Быстрее, бьёт током всех рядом. Лучи греют его; перегревшись, он остывает 4 секунды, и урон по нему двойной.</li></ul>', 2))
             ])
           ])
         ]),
-        createBaseVNode("article", _hoisted_75, [
+        createBaseVNode("article", _hoisted_72, [
           createBaseVNode("figure", null, [
-            _cache[73] || (_cache[73] = createBaseVNode("span", {
+            _cache[70] || (_cache[70] = createBaseVNode("span", {
               class: "figure-title",
               "aria-hidden": "true"
             }, "Проклятый замок", -1)),
             createBaseVNode("img", {
               src: unref(data).images.castle,
               alt: "Проклятый замок на бедроковой крыше Незера"
-            }, null, 8, _hoisted_76),
-            _cache[74] || (_cache[74] = createBaseVNode("figcaption", null, "Замок на бедроковой крыше Незера", -1))
+            }, null, 8, _hoisted_73),
+            _cache[71] || (_cache[71] = createBaseVNode("figcaption", null, "Замок на бедроковой крыше Незера", -1))
           ]),
-          createBaseVNode("div", _hoisted_77, [
-            createBaseVNode("div", _hoisted_78, [
-              _cache[80] || (_cache[80] = createBaseVNode("div", { class: "sanctum-title" }, [
+          createBaseVNode("div", _hoisted_74, [
+            createBaseVNode("div", _hoisted_75, [
+              _cache[77] || (_cache[77] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Проклятый замок"),
                 createBaseVNode("span", { class: "pill" }, "крыша Незера")
               ], -1)),
-              createBaseVNode("dl", _hoisted_79, [
-                _cache[79] || (_cache[79] = createStaticVNode("<div><dt>Как найти</dt><dd>с любой формой крови: на крыше Незера нажмите ПКМ Душой демона — она полетит к замку, как око Края. Замок встаёт к северу, воротами к вам</dd></div><div><dt>Где</dt><dd>на крыше Незера; один на сервер</dd></div><div><dt>Исчезает</dt><dd>опустевший замок растворяется, следующая душа найдёт новый. Король пробуждается в замке лишь однажды</dd></div><div><dt>Город</dt><dd>дома, рынок и таверна подданных короля</dd></div><div><dt>Жители</dt><dd>пока король жив, в замке появляются пиглины</dd></div><div><dt>Часовая башня</dt><dd>в атриуме висит Адская сущность; её охраняют Стражи пекла. Пока жив хоть один, поле не подпускает. В инвентаре сущность поджигает носителя. Наверху — Зал маятника: люк к нему открывается, только когда сущность взята</dd></div><div><dt>Донжон</dt><dd>большой зал, библиотека, спальня и тронный зал</dd></div><div><dt>Стража</dt><dd>пиглины-громилы и чемпионы: Мечники Бедствия и Берсерки короля</dd></div>", 8)),
+              createBaseVNode("dl", _hoisted_76, [
+                _cache[76] || (_cache[76] = createStaticVNode("<div><dt>Как найти</dt><dd>с любой формой крови: на крыше Незера нажмите ПКМ Душой демона — она полетит к замку, как око Края. Замок встаёт к северу, воротами к вам</dd></div><div><dt>Где</dt><dd>на крыше Незера; один на сервер</dd></div><div><dt>Исчезает</dt><dd>опустевший замок растворяется, следующая душа найдёт новый. Король пробуждается в замке лишь однажды</dd></div><div><dt>Город</dt><dd>дома, рынок и таверна подданных короля</dd></div><div><dt>Жители</dt><dd>пока король жив, в замке появляются пиглины</dd></div><div><dt>Часовая башня</dt><dd>в атриуме висит Адская сущность; её охраняют Стражи пекла. Пока жив хоть один, поле не подпускает. В инвентаре сущность поджигает носителя. Наверху — Зал маятника: люк к нему открывается, только когда сущность взята</dd></div><div><dt>Донжон</dt><dd>большой зал, библиотека, спальня и тронный зал</dd></div><div><dt>Стража</dt><dd>пиглины-громилы и чемпионы: Мечники Бедствия и Берсерки короля</dd></div>", 8)),
                 createBaseVNode("div", null, [
-                  _cache[78] || (_cache[78] = createBaseVNode("dt", null, "Добыча", -1)),
-                  createBaseVNode("dd", _hoisted_80, [
+                  _cache[75] || (_cache[75] = createBaseVNode("dt", null, "Добыча", -1)),
+                  createBaseVNode("dd", _hoisted_77, [
                     createBaseVNode("img", {
                       src: unref(data).icons.black_substance,
                       alt: ""
-                    }, null, 8, _hoisted_81),
-                    _cache[75] || (_cache[75] = createTextVNode("Чёрная душа в рамке над троном · ", -1)),
+                    }, null, 8, _hoisted_78),
+                    _cache[72] || (_cache[72] = createTextVNode("Чёрная душа в рамке над троном · ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.hell_essence,
                       alt: ""
-                    }, null, 8, _hoisted_82),
-                    _cache[76] || (_cache[76] = createTextVNode("Адская сущность в часовой башне · Призрачный страж в сокровищнице · ", -1)),
+                    }, null, 8, _hoisted_79),
+                    _cache[73] || (_cache[73] = createTextVNode("Адская сущность в часовой башне · Призрачный страж в сокровищнице · ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.royal_clock,
                       alt: ""
-                    }, null, 8, _hoisted_83),
-                    _cache[77] || (_cache[77] = createTextVNode("Королевские часы с Хронарха (Шестерня вспять — с шансом 15%, без смертей 30%) · сундуки с сокровищами", -1))
+                    }, null, 8, _hoisted_80),
+                    _cache[74] || (_cache[74] = createTextVNode("Королевские часы с Хронарха (Шестерня вспять — с шансом 15%, без смертей 30%) · сундуки с сокровищами", -1))
                   ])
                 ])
               ])
             ]),
-            createBaseVNode("div", _hoisted_84, [
+            createBaseVNode("div", _hoisted_81, [
               createVNode(_sfc_main$a, {
                 name: "Проклятый король",
                 colour: "red"
               }),
-              _cache[81] || (_cache[81] = createStaticVNode('<div class="boss-stats"><span class="pill">1200 здоровья</span><span class="pill">урон 10</span><span class="pill">броня 12</span><span class="pill">пиглин-громила</span></div><ul class="attacks"><li><b>Тронный зал.</b> Колонны — укрытие от указа. Пока король жив, Чёрную душу не снять; потом её достаёт любой, встав на трон.</li><li><b>Акт I. Удар короны.</b> Выйдите из золотого веера или зайдите за спину.</li><li><b>Рывок.</b> Несётся по золотой линии, потом уязвим.</li><li><b>Золото.</b> В круги рушится золото.</li><li><b>Указ.</b> Тянет к ногам всех на виду — спасают расстояние и колонны.</li><li><b>Бросок топора.</b> Топор летит по золотой дорожке и возвращается — сойдите с неё.</li><li><b>Поступь.</b> По полу бегут золотые волны — перепрыгивайте.</li><li><b>Акт II. Золотой бастион.</b> Жаровни гаснут. Король на троне под щитом, который считает удары, — бейте часто. С ворот идёт подмога, с трона летят копья.</li><li><b>Акт III. Проклятие короны.</b> Ярость. <b>Проклятие</b> жжёт края зала — бегите в середину. <b>Казнь</b>: прыгает на самого слабого. В центр зала падает <b>люстра-корона</b> и горит огненным кольцом до конца боя.</li><li><b>Рог.</b> В третьем акте весь замок бежит в тронный зал. Когда король падает, его народ теряет волю.</li><li><b>Дань.</b> Подданные в зале лечат короля — бейте сначала их.</li></ul>', 2))
+              _cache[78] || (_cache[78] = createStaticVNode('<div class="boss-stats"><span class="pill">1200 здоровья</span><span class="pill">урон 10</span><span class="pill">броня 12</span><span class="pill">пиглин-громила</span></div><ul class="attacks"><li><b>Тронный зал.</b> Колонны — укрытие от указа. Пока король жив, Чёрную душу не снять; потом её достаёт любой, встав на трон.</li><li><b>Акт I. Удар короны.</b> Выйдите из золотого веера или зайдите за спину.</li><li><b>Рывок.</b> Несётся по золотой линии, потом уязвим.</li><li><b>Золото.</b> В круги рушится золото.</li><li><b>Указ.</b> Тянет к ногам всех на виду — спасают расстояние и колонны.</li><li><b>Бросок топора.</b> Топор летит по золотой дорожке и возвращается — сойдите с неё.</li><li><b>Поступь.</b> По полу бегут золотые волны — перепрыгивайте.</li><li><b>Акт II. Золотой бастион.</b> Жаровни гаснут. Король на троне под щитом, который считает удары, — бейте часто. С ворот идёт подмога, с трона летят копья.</li><li><b>Акт III. Проклятие короны.</b> Ярость. <b>Проклятие</b> жжёт края зала — бегите в середину. <b>Казнь</b>: прыгает на самого слабого. В центр зала падает <b>люстра-корона</b> и горит огненным кольцом до конца боя.</li><li><b>Рог.</b> В третьем акте весь замок бежит в тронный зал. Когда король падает, его народ теряет волю.</li><li><b>Дань.</b> Подданные в зале лечат короля — бейте сначала их.</li></ul>', 2))
             ]),
-            createBaseVNode("div", _hoisted_85, [
+            createBaseVNode("div", _hoisted_82, [
               createVNode(_sfc_main$a, {
                 name: "Хронарх",
                 colour: "yellow"
               }),
-              _cache[87] || (_cache[87] = createStaticVNode('<div class="boss-stats"><span class="pill">1200 здоровья</span><span class="pill">броня 12</span><span class="pill">стрела каждые 0,5 с</span><span class="pill">бродяга с часами вместо головы</span><span class="pill">Зал маятника</span></div>', 1)),
-              createBaseVNode("ul", _hoisted_86, [
-                _cache[86] || (_cache[86] = createStaticVNode("<li><b>Путь.</b> Верх часовой башни. Люк над лестницей откроется, только когда Адская сущность взята.</li><li><b>Застывшее время.</b> На полу открываются три поля: в них вы медленны и не можете прыгать — обходите их.</li><li><b>Стрелки.</b> Две стрелки часов обходят его кругом — перепрыгивайте, но не из поля.</li><li><b>Бой часов.</b> Двенадцать часов на полу бьют по очереди по кругу.</li><li><b>Фаза 2 · Так (60%).</b> <b>Перемотка</b> возвращает всех на золотые метки. <b>Обратный отсчёт</b>: помеченным — под маятник за 8 секунд.</li><li><b>Фаза 3 · Полночь (25%).</b> Время стоит для всех, кроме одного: Хронарх нападает только на него и не трогает застывших. Он уязвим — бейте его; удары застывших его не ранят, а сбежать из полночи жемчугом или Шестернёй нельзя.</li>", 6)),
-                createBaseVNode("li", _hoisted_87, [
-                  _cache[82] || (_cache[82] = createBaseVNode("b", null, "Добыча.", -1)),
-                  _cache[83] || (_cache[83] = createTextVNode()),
+              _cache[84] || (_cache[84] = createStaticVNode('<div class="boss-stats"><span class="pill">1200 здоровья</span><span class="pill">броня 12</span><span class="pill">стрела каждые 0,5 с</span><span class="pill">бродяга с часами вместо головы</span><span class="pill">Зал маятника</span></div>', 1)),
+              createBaseVNode("ul", _hoisted_83, [
+                _cache[83] || (_cache[83] = createStaticVNode("<li><b>Путь.</b> Верх часовой башни. Люк над лестницей откроется, только когда Адская сущность взята.</li><li><b>Застывшее время.</b> На полу открываются три поля: в них вы медленны и не можете прыгать — обходите их.</li><li><b>Стрелки.</b> Две стрелки часов обходят его кругом — перепрыгивайте, но не из поля.</li><li><b>Бой часов.</b> Двенадцать часов на полу бьют по очереди по кругу.</li><li><b>Фаза 2 · Так (60%).</b> <b>Перемотка</b> возвращает всех на золотые метки. <b>Обратный отсчёт</b>: помеченным — под маятник за 8 секунд.</li><li><b>Фаза 3 · Полночь (25%).</b> Время стоит для всех, кроме одного: Хронарх нападает только на него и не трогает застывших. Он уязвим — бейте его; удары застывших его не ранят, а сбежать из полночи жемчугом или Шестернёй нельзя.</li>", 6)),
+                createBaseVNode("li", _hoisted_84, [
+                  _cache[79] || (_cache[79] = createBaseVNode("b", null, "Добыча.", -1)),
+                  _cache[80] || (_cache[80] = createTextVNode()),
                   createBaseVNode("img", {
                     src: unref(data).icons.royal_clock,
                     alt: ""
-                  }, null, 8, _hoisted_88),
-                  _cache[84] || (_cache[84] = createTextVNode("Королевские часы и ", -1)),
+                  }, null, 8, _hoisted_85),
+                  _cache[81] || (_cache[81] = createTextVNode("Королевские часы и ", -1)),
                   createBaseVNode("img", {
                     src: unref(data).icons.rewind_gear,
                     alt: ""
-                  }, null, 8, _hoisted_89),
-                  _cache[85] || (_cache[85] = createTextVNode("Шестерня вспять.", -1))
+                  }, null, 8, _hoisted_86),
+                  _cache[82] || (_cache[82] = createTextVNode("Шестерня вспять.", -1))
                 ])
               ])
             ])
           ])
         ]),
-        createBaseVNode("article", _hoisted_90, [
-          createBaseVNode("figure", _hoisted_91, [
-            createBaseVNode("div", _hoisted_92, [
+        createBaseVNode("article", _hoisted_87, [
+          createBaseVNode("figure", _hoisted_88, [
+            createBaseVNode("div", _hoisted_89, [
               (openBlock(), createElementBlock(Fragment, null, renderList(["green", "blue", "orange", "purple", "red", "gray"], (c) => {
                 return createBaseVNode("img", {
                   key: c,
                   src: unref(data).icons["wanderer_cube_" + c],
                   alt: c
-                }, null, 8, _hoisted_93);
+                }, null, 8, _hoisted_90);
               }), 64))
             ]),
-            _cache[88] || (_cache[88] = createBaseVNode("figcaption", null, "Цвет Тессеракта подсказывает, что он сделает", -1))
+            _cache[85] || (_cache[85] = createBaseVNode("figcaption", null, "Цвет Тессеракта подсказывает, что он сделает", -1))
           ]),
-          createBaseVNode("div", _hoisted_94, [
-            createBaseVNode("div", _hoisted_95, [
-              _cache[94] || (_cache[94] = createBaseVNode("div", { class: "sanctum-title" }, [
+          createBaseVNode("div", _hoisted_91, [
+            createBaseVNode("div", _hoisted_92, [
+              _cache[91] || (_cache[91] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Тессеракт"),
                 createBaseVNode("span", { class: "pill" }, "любая кровь")
               ], -1)),
-              createBaseVNode("dl", _hoisted_96, [
+              createBaseVNode("dl", _hoisted_93, [
                 createBaseVNode("div", null, [
-                  _cache[92] || (_cache[92] = createBaseVNode("dt", null, "Крафт", -1)),
-                  createBaseVNode("dd", _hoisted_97, [
-                    _cache[89] || (_cache[89] = createTextVNode("верстак: ", -1)),
+                  _cache[89] || (_cache[89] = createBaseVNode("dt", null, "Крафт", -1)),
+                  createBaseVNode("dd", _hoisted_94, [
+                    _cache[86] || (_cache[86] = createTextVNode("верстак: ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.terra_essence,
                       alt: ""
-                    }, null, 8, _hoisted_98),
-                    _cache[90] || (_cache[90] = createTextVNode("Терра-сущность, ", -1)),
+                    }, null, 8, _hoisted_95),
+                    _cache[87] || (_cache[87] = createTextVNode("Терра-сущность, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.hell_essence,
                       alt: ""
-                    }, null, 8, _hoisted_99),
-                    _cache[91] || (_cache[91] = createTextVNode("Адская сущность, звезда Незера и плачущий обсидиан", -1))
+                    }, null, 8, _hoisted_96),
+                    _cache[88] || (_cache[88] = createTextVNode("Адская сущность, звезда Незера и плачущий обсидиан", -1))
                   ])
                 ]),
-                _cache[93] || (_cache[93] = createStaticVNode("<div><dt>Как работает</dt><dd>правый клик; что он сделает, видно по цвету</dd></div><div><dt>Красный</dt><dd>вы стоите в чужом куполе — Сделке с дьяволом или Сборочном куполе — либо рядом с тем, кто вытянул чужую Луну: тессеракт развеивает это</dd></div><div><dt>Зелёный</dt><dd>здоровье не полное: лечит вас и своих рядом</dd></div><div><dt>Голубой, оранжевый, фиолетовый</dt><dd>полное здоровье (цвет — мир, где вы стоите): раскрывается карта граней — точка появления, ваша кровать и святилища. Наведите на точку — увидите координаты. Перезарядка начинается только после выбора: закрыли окно — тессеракт не остыл</dd></div><div><dt>Перенос</dt><dd>забирает всех живых рядом, кроме боссов и осколков Падшего нимба; из арены испытания и из Забытого мира не уводит. Если перенос сорвался, тессеракт не тратится</dd></div>", 5))
+                _cache[90] || (_cache[90] = createStaticVNode("<div><dt>Как работает</dt><dd>правый клик; что он сделает, видно по цвету</dd></div><div><dt>Красный</dt><dd>вы стоите в чужом куполе — Сделке с дьяволом или Сборочном куполе — либо рядом с тем, кто вытянул чужую Луну: тессеракт развеивает это</dd></div><div><dt>Зелёный</dt><dd>здоровье не полное: лечит вас и своих рядом</dd></div><div><dt>Голубой, оранжевый, фиолетовый</dt><dd>полное здоровье (цвет — мир, где вы стоите): раскрывается карта граней — точка появления, ваша кровать и святилища. Наведите на точку — увидите координаты. Перезарядка начинается только после выбора: закрыли окно — тессеракт не остыл</dd></div><div><dt>Перенос</dt><dd>забирает всех живых рядом, кроме боссов и осколков Падшего нимба; из арены испытания и из Забытого мира не уводит. Если перенос сорвался, тессеракт не тратится</dd></div>", 5))
               ])
             ])
           ])
         ]),
-        _cache[154] || (_cache[154] = createBaseVNode("div", { class: "prose small" }, [
+        _cache[151] || (_cache[151] = createBaseVNode("div", { class: "prose small" }, [
           createBaseVNode("p", null, [
             createBaseVNode("b", null, "Королевские часы"),
             createTextVNode(" работают как тотем бессмертия и, спасая от смерти, ненадолго останавливают время вокруг. "),
@@ -5927,294 +5953,294 @@ const _sfc_main$8 = {
             createTextVNode(" возвращает туда, где вы стояли 5 секунд назад, со здоровьем, какое было тогда; перезарядка 3 минуты.")
           ])
         ], -1)),
-        createBaseVNode("article", _hoisted_100, [
-          createBaseVNode("figure", _hoisted_101, [
+        createBaseVNode("article", _hoisted_97, [
+          createBaseVNode("figure", _hoisted_98, [
             createBaseVNode("img", {
               src: unref(data).icons.terra_essence,
               alt: "Терра-сущность"
-            }, null, 8, _hoisted_102),
-            _cache[95] || (_cache[95] = createBaseVNode("figcaption", null, "Терра-сущность", -1))
+            }, null, 8, _hoisted_99),
+            _cache[92] || (_cache[92] = createBaseVNode("figcaption", null, "Терра-сущность", -1))
           ]),
-          createBaseVNode("div", _hoisted_103, [
-            createBaseVNode("div", _hoisted_104, [
-              _cache[108] || (_cache[108] = createBaseVNode("div", { class: "sanctum-title" }, [
+          createBaseVNode("div", _hoisted_100, [
+            createBaseVNode("div", _hoisted_101, [
+              _cache[105] || (_cache[105] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Терра-подземелье"),
                 createBaseVNode("span", { class: "pill" }, "под землёй")
               ], -1)),
-              createBaseVNode("dl", _hoisted_105, [
+              createBaseVNode("dl", _hoisted_102, [
                 createBaseVNode("div", null, [
-                  _cache[97] || (_cache[97] = createBaseVNode("dt", null, "Как найти", -1)),
-                  createBaseVNode("dd", _hoisted_106, [
+                  _cache[94] || (_cache[94] = createBaseVNode("dt", null, "Как найти", -1)),
+                  createBaseVNode("dd", _hoisted_103, [
                     createBaseVNode("img", {
                       src: unref(data).icons.terra_compass,
                       alt: ""
-                    }, null, 8, _hoisted_107),
-                    _cache[96] || (_cache[96] = createTextVNode("Терра-компас; копайте к шахте, на которую он указывает", -1))
+                    }, null, 8, _hoisted_104),
+                    _cache[93] || (_cache[93] = createTextVNode("Терра-компас; копайте к шахте, на которую он указывает", -1))
                   ])
                 ]),
-                _cache[106] || (_cache[106] = createStaticVNode("<div><dt>Где</dt><dd>верхний мир, глубоко под землёй; одно на сервер</dd></div><div><dt>Исчезает</dt><dd>когда все игроки его покинули; вернётся через 7 игровых суток в другом месте</dd></div><div><dt>Загадки</dt><dd>рычаги, кнопки и ловушки; дальний зал открывается загадками</dd></div><div><dt>Библиотека</dt><dd>лабиринт стеллажей; присмотритесь к рычагам под сводом</dd></div><div><dt>Разбойники</dt><dd>выходят с постов в залах, когда вы подходите</dd></div><div><dt>Всадники апокалипсиса</dt><dd>Война и Смерть в зале свечей; пока жив хоть один, голем спит</dd></div><div><dt>Терра-сущность в зале</dt><dd>появляется, когда голем пал; забрать — подойти к ней</dd></div><div><dt>Пробуждение</dt><dd>когда голем пал и кто-то выходит из лабиринта в библиотеку (взята сущность или нет), из мха лезут болотники — 70 за всё время: 20 в зале голема и 50 в остальных комнатах</dd></div>", 8)),
+                _cache[103] || (_cache[103] = createStaticVNode("<div><dt>Где</dt><dd>верхний мир, глубоко под землёй; одно на сервер</dd></div><div><dt>Исчезает</dt><dd>когда все игроки его покинули; вернётся через 7 игровых суток в другом месте</dd></div><div><dt>Загадки</dt><dd>рычаги, кнопки и ловушки; дальний зал открывается загадками</dd></div><div><dt>Библиотека</dt><dd>лабиринт стеллажей; присмотритесь к рычагам под сводом</dd></div><div><dt>Разбойники</dt><dd>выходят с постов в залах, когда вы подходите</dd></div><div><dt>Всадники апокалипсиса</dt><dd>Война и Смерть в зале свечей; пока жив хоть один, голем спит</dd></div><div><dt>Терра-сущность в зале</dt><dd>появляется, когда голем пал; забрать — подойти к ней</dd></div><div><dt>Пробуждение</dt><dd>когда голем пал и кто-то выходит из лабиринта в библиотеку (взята сущность или нет), из мха лезут болотники — 70 за всё время: 20 в зале голема и 50 в остальных комнатах</dd></div>", 8)),
                 createBaseVNode("div", null, [
-                  _cache[100] || (_cache[100] = createBaseVNode("dt", null, "Путь в Забытый мир", -1)),
-                  createBaseVNode("dd", _hoisted_108, [
-                    _cache[98] || (_cache[98] = createTextVNode("голем пал и сущность взята — поверните в его зале ", -1)),
+                  _cache[97] || (_cache[97] = createBaseVNode("dt", null, "Путь в Забытый мир", -1)),
+                  createBaseVNode("dd", _hoisted_105, [
+                    _cache[95] || (_cache[95] = createTextVNode("голем пал и сущность взята — поверните в его зале ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.forgotten_key_moss,
                       alt: ""
-                    }, null, 8, _hoisted_109),
-                    _cache[99] || (_cache[99] = createTextVNode("ключ Забытого мира (ПКМ): за сущностью ляжет платформа для всех", -1))
+                    }, null, 8, _hoisted_106),
+                    _cache[96] || (_cache[96] = createTextVNode("ключ Забытого мира (ПКМ): за сущностью ляжет платформа для всех", -1))
                   ])
                 ]),
-                _cache[107] || (_cache[107] = createBaseVNode("div", null, [
+                _cache[104] || (_cache[104] = createBaseVNode("div", null, [
                   createBaseVNode("dt", null, "Терра-сущность"),
                   createBaseVNode("dd", null, "в инвентаре отравляет носителя, кроме Терра крови; технокровь спасает только чип стойкости к яду")
                 ], -1)),
                 createBaseVNode("div", null, [
-                  _cache[105] || (_cache[105] = createBaseVNode("dt", null, "Бочки", -1)),
-                  createBaseVNode("dd", _hoisted_110, [
-                    _cache[101] || (_cache[101] = createTextVNode("в одной из них — ", -1)),
+                  _cache[102] || (_cache[102] = createBaseVNode("dt", null, "Бочки", -1)),
+                  createBaseVNode("dd", _hoisted_107, [
+                    _cache[98] || (_cache[98] = createTextVNode("в одной из них — ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.ancient,
                       alt: ""
-                    }, null, 8, _hoisted_111),
-                    _cache[102] || (_cache[102] = createTextVNode("Шёпот Древнего Леса; в остальных осколки, ", -1)),
+                    }, null, 8, _hoisted_108),
+                    _cache[99] || (_cache[99] = createTextVNode("Шёпот Древнего Леса; в остальных осколки, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.terra_ingot,
                       alt: ""
-                    }, null, 8, _hoisted_112),
-                    _cache[103] || (_cache[103] = createTextVNode("терра-слитки, ", -1)),
+                    }, null, 8, _hoisted_109),
+                    _cache[100] || (_cache[100] = createTextVNode("терра-слитки, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.demon_soul,
                       alt: ""
-                    }, null, 8, _hoisted_113),
-                    _cache[104] || (_cache[104] = createTextVNode("Душа демона и припасы", -1))
+                    }, null, 8, _hoisted_110),
+                    _cache[101] || (_cache[101] = createTextVNode("Душа демона и припасы", -1))
                   ])
                 ])
               ])
             ]),
-            createBaseVNode("div", _hoisted_114, [
-              createBaseVNode("div", _hoisted_115, [
+            createBaseVNode("div", _hoisted_111, [
+              createBaseVNode("div", _hoisted_112, [
                 createVNode(_sfc_main$a, {
                   name: "Джунглевый голем",
                   colour: "green"
                 }),
-                _cache[109] || (_cache[109] = createStaticVNode('<div class="boss-stats"><span class="pill">900 здоровья</span><span class="pill">7 блоков ростом</span><span class="pill">большой зал</span></div><ul class="attacks"><li><b>Сотрясение.</b> Выйдите из зелёного круга или подпрыгните.</li><li><b>Валун.</b> Уйдите со светящегося диска.</li><li><b>Плеть.</b> Сойдите с линии лоз.</li><li><b>Мох-панцирь (60%).</b> Щит из мха считает удары, а не урон. Когда голем заносит кулаки, его спина открыта: удар сзади снимает сразу три удара щита.</li><li><b>Ярость (30%).</b> Быстрее, оставляет ядовитые споры, валун раскалывается на три осколка.</li><li><b>Награда.</b> Терра-слитки и Терра-сущность.</li></ul>', 2))
+                _cache[106] || (_cache[106] = createStaticVNode('<div class="boss-stats"><span class="pill">900 здоровья</span><span class="pill">7 блоков ростом</span><span class="pill">большой зал</span></div><ul class="attacks"><li><b>Сотрясение.</b> Выйдите из зелёного круга или подпрыгните.</li><li><b>Валун.</b> Уйдите со светящегося диска.</li><li><b>Плеть.</b> Сойдите с линии лоз.</li><li><b>Мох-панцирь (60%).</b> Щит из мха считает удары, а не урон. Когда голем заносит кулаки, его спина открыта: удар сзади снимает сразу три удара щита.</li><li><b>Ярость (30%).</b> Быстрее, оставляет ядовитые споры, валун раскалывается на три осколка.</li><li><b>Награда.</b> Терра-слитки и Терра-сущность.</li></ul>', 2))
               ]),
-              _cache[110] || (_cache[110] = createStaticVNode('<div class="boss"><div class="boss-name">Шёпот Древнего Леса</div><div class="boss-stats"><span class="pill">лук Терра крови, вторая форма</span></div><ul class="attacks"><li><b>Ядовитый шип.</b> Любая стрела из лука отравляет.</li><li><b>Сплетение корней.</b> 5 секунд натяжения — зелёный луч связывает врагов: урон по одному получают все.</li><li><b>Где взять.</b> В бочке Терра-подземелья.</li></ul></div>', 1))
+              _cache[107] || (_cache[107] = createStaticVNode('<div class="boss"><div class="boss-name">Шёпот Древнего Леса</div><div class="boss-stats"><span class="pill">лук Терра крови, вторая форма</span></div><ul class="attacks"><li><b>Ядовитый шип.</b> Любая стрела из лука отравляет.</li><li><b>Сплетение корней.</b> 5 секунд натяжения — зелёный луч связывает врагов: урон по одному получают все.</li><li><b>Где взять.</b> В бочке Терра-подземелья.</li></ul></div>', 1))
             ])
           ])
         ]),
-        _cache[155] || (_cache[155] = createBaseVNode("div", { class: "prose small" }, [
+        _cache[152] || (_cache[152] = createBaseVNode("div", { class: "prose small" }, [
           createBaseVNode("p", null, "Каждый, кто бился со стражем, получает свою долю добычи. Пали все бойцы — страж уходит.")
         ], -1)),
-        createBaseVNode("article", _hoisted_116, [
-          createBaseVNode("figure", _hoisted_117, [
+        createBaseVNode("article", _hoisted_113, [
+          createBaseVNode("figure", _hoisted_114, [
             createBaseVNode("img", {
               src: unref(data).icons.forgotten_key,
               alt: "Ключ Забытого мира"
-            }, null, 8, _hoisted_118),
-            _cache[111] || (_cache[111] = createBaseVNode("figcaption", null, "Ключ Забытого мира", -1))
+            }, null, 8, _hoisted_115),
+            _cache[108] || (_cache[108] = createBaseVNode("figcaption", null, "Ключ Забытого мира", -1))
           ]),
-          createBaseVNode("div", _hoisted_119, [
-            createBaseVNode("div", _hoisted_120, [
-              _cache[150] || (_cache[150] = createBaseVNode("div", { class: "sanctum-title" }, [
+          createBaseVNode("div", _hoisted_116, [
+            createBaseVNode("div", _hoisted_117, [
+              _cache[147] || (_cache[147] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Забытый мир"),
                 createBaseVNode("span", { class: "pill" }, "отдельный мир")
               ], -1)),
-              createBaseVNode("dl", _hoisted_121, [
+              createBaseVNode("dl", _hoisted_118, [
                 createBaseVNode("div", null, [
-                  _cache[115] || (_cache[115] = createBaseVNode("dt", null, "Ключи", -1)),
-                  createBaseVNode("dd", _hoisted_122, [
+                  _cache[112] || (_cache[112] = createBaseVNode("dt", null, "Ключи", -1)),
+                  createBaseVNode("dd", _hoisted_119, [
                     createBaseVNode("img", {
                       src: unref(data).icons.forgotten_key_moss,
                       alt: ""
-                    }, null, 8, _hoisted_123),
-                    _cache[112] || (_cache[112] = createTextVNode("Только Терра кровь. Джунглевый — с 3-й формы: 8 терра-слитков и по 16 осколков души, небесных и реликтовых; внизу Истинный Джунглевый голем. ", -1)),
+                    }, null, 8, _hoisted_120),
+                    _cache[109] || (_cache[109] = createTextVNode("Только Терра кровь. Джунглевый — с 3-й формы: 8 терра-слитков и по 16 осколков души, небесных и реликтовых; внизу Истинный Джунглевый голем. ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.forgotten_key,
                       alt: ""
-                    }, null, 8, _hoisted_124),
-                    _cache[113] || (_cache[113] = createTextVNode("Целестиальный — с 4-й формы: 16 терра-слитков, по 64 осколка каждого вида и ", -1)),
+                    }, null, 8, _hoisted_121),
+                    _cache[110] || (_cache[110] = createTextVNode("Целестиальный — с 4-й формы: 16 терра-слитков, по 64 осколка каждого вида и ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.jungle_heart,
                       alt: ""
-                    }, null, 8, _hoisted_125),
-                    _cache[114] || (_cache[114] = createTextVNode("Сердце джунглей; внизу Целестиал. Оба куются у алтаря Храма джунглей", -1))
+                    }, null, 8, _hoisted_122),
+                    _cache[111] || (_cache[111] = createTextVNode("Сердце джунглей; внизу Целестиал. Оба куются у алтаря Храма джунглей", -1))
                   ])
                 ]),
-                _cache[148] || (_cache[148] = createStaticVNode("<div><dt>Вход</dt><dd>в Терра-подземелье: когда Джунглевый голем пал и Терра-сущность взята, ключ поворачивают в его зале (ПКМ, ключ тратится) — за Терра-сущностью ложится платформа, её видят все; отсчёт 10 секунд, в мир уходят все, кто на ней стоит</dd></div><div><dt>Отряд</dt><dd>чем больше игроков, тем больше мобов в комнатах, тем они крепче, быстрее и сильнее; боссы — +40% здоровья и +10% урона за каждого игрока сверх первого</dd></div><div><dt>Как в данжах Skyblock</dt><dd>комнаты со звёздными ✯ мобами; классов, тайников и ключей нет — проход из комнаты открывается сам, как только пал её последний ✯-моб</dd></div><div><dt>Мобы</dt><dd>бьют сильнее и бегают быстрее обычных, но здоровья у них немного, а их железо и алмаз — бутафория: броня не держит удар. Мобы не превращаются (зомби в воде не станет утопленником)</dd></div><div><dt>Без полёта</dt><dd>весь путь и все хранители проходятся с двойным прыжком; на высокие уступы ведут колонны лиан, а маленькая библиотека перед красной дверью расчищена — к Наблюдателю идут напрямую</dd></div><div><dt>Карта</dt><dd>в 9-м слоте: запертые, открытые и зачищенные комнаты, двери и отряд</dd></div><div><dt>Головоломка</dt><dd>единственный секрет — «Три чудака» в Лестничном зале: правду говорит только один, откройте его сундук и заберите награду. Ошибка — награды нет, без урона и штрафа</dd></div><div><dt>Кровавая комната</dt><dd>в Библиотеке парит Наблюдатель — огромный налитый кровью глаз — и призывает кровавые копии боссов мира, у каждой свой удар; чем быстрее они падают, тем быстрее выходят новые. Красный круг под ногами — взгляд Наблюдателя: уйдите из него. Когда все пали — открывается путь вниз</dd></div><div><dt>Смерть</dt><dd>вы становитесь призраком, а на месте гибели остаётся ваша душа: союзник, простоявший у неё 3 секунды, поднимает вас; иначе вы встаёте сами через 30 секунд. Вещи не теряются</dd></div><div><dt>Погиб весь отряд</dt><dd>один раз за проход — «второе дыхание»: все встают у входа. Во второй раз забег провален; каждый возвращается к своей точке возрождения со всеми вещами</dd></div><div><dt>Выход с сервера</dt><dd>как смерть: вышедший — призрак отряда; зашёл, пока забег идёт, — снова в данже призраком, и его можно оживить; после победы над боссом возвращается живым</dd></div><div><dt>Оценка</dt><dd>только смерти и скорость: 100 очков минус 15 за каждую смерть и 200 за скорость, если босс пал за 15 минут (дальше −15 в минуту). S+ от 300, S от 270, A от 230, B от 160, C от 100; от оценки зависят наградные сундуки</dd></div>", 12)),
+                _cache[145] || (_cache[145] = createStaticVNode("<div><dt>Вход</dt><dd>в Терра-подземелье: когда Джунглевый голем пал и Терра-сущность взята, ключ поворачивают в его зале (ПКМ, ключ тратится) — за Терра-сущностью ложится платформа, её видят все; отсчёт 10 секунд, в мир уходят все, кто на ней стоит</dd></div><div><dt>Отряд</dt><dd>чем больше игроков, тем больше мобов в комнатах, тем они крепче, быстрее и сильнее; боссы — +40% здоровья и +10% урона за каждого игрока сверх первого</dd></div><div><dt>Как в данжах Skyblock</dt><dd>комнаты со звёздными ✯ мобами; классов, тайников и ключей нет — проход из комнаты открывается сам, как только пал её последний ✯-моб</dd></div><div><dt>Мобы</dt><dd>бьют сильнее и бегают быстрее обычных, но здоровья у них немного, а их железо и алмаз — бутафория: броня не держит удар. Мобы не превращаются (зомби в воде не станет утопленником)</dd></div><div><dt>Без полёта</dt><dd>весь путь и все хранители проходятся с двойным прыжком; на высокие уступы ведут колонны лиан, а маленькая библиотека перед красной дверью расчищена — к Наблюдателю идут напрямую</dd></div><div><dt>Карта</dt><dd>в 9-м слоте: запертые, открытые и зачищенные комнаты, двери и отряд</dd></div><div><dt>Головоломка</dt><dd>единственный секрет — «Три чудака» в Лестничном зале: правду говорит только один, откройте его сундук и заберите награду. Ошибка — награды нет, без урона и штрафа</dd></div><div><dt>Кровавая комната</dt><dd>в Библиотеке парит Наблюдатель — огромный налитый кровью глаз — и призывает кровавые копии боссов мира, у каждой свой удар; чем быстрее они падают, тем быстрее выходят новые. Красный круг под ногами — взгляд Наблюдателя: уйдите из него. Когда все пали — открывается путь вниз</dd></div><div><dt>Смерть</dt><dd>вы становитесь призраком, а на месте гибели остаётся ваша душа: союзник, простоявший у неё 3 секунды, поднимает вас; иначе вы встаёте сами через 30 секунд. Вещи не теряются</dd></div><div><dt>Погиб весь отряд</dt><dd>один раз за проход — «второе дыхание»: все встают у входа. Во второй раз забег провален; каждый возвращается к своей точке возрождения со всеми вещами</dd></div><div><dt>Выход с сервера</dt><dd>как смерть: вышедший — призрак отряда; зашёл, пока забег идёт, — снова в данже призраком, и его можно оживить; после победы над боссом возвращается живым</dd></div><div><dt>Оценка</dt><dd>только смерти и скорость: 100 очков минус 15 за каждую смерть и 200 за скорость, если босс пал за 15 минут (дальше −15 в минуту). S+ от 300, S от 270, A от 230, B от 160, C от 100; от оценки зависят наградные сундуки</dd></div>", 12)),
                 createBaseVNode("div", null, [
-                  _cache[122] || (_cache[122] = createBaseVNode("dt", null, "Награда", -1)),
-                  createBaseVNode("dd", _hoisted_126, [
-                    _cache[116] || (_cache[116] = createTextVNode("не меньше трёх сундуков: деревянный бесплатно и один платный на выбор за осколки своей крови (небесная и ночная — ", -1)),
+                  _cache[119] || (_cache[119] = createBaseVNode("dt", null, "Награда", -1)),
+                  createBaseVNode("dd", _hoisted_123, [
+                    _cache[113] || (_cache[113] = createTextVNode("не меньше трёх сундуков: деревянный бесплатно и один платный на выбор за осколки своей крови (небесная и ночная — ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.celestial_shard,
                       alt: ""
-                    }, null, 8, _hoisted_127),
-                    _cache[117] || (_cache[117] = createTextVNode("небесные, пепельная — ", -1)),
+                    }, null, 8, _hoisted_124),
+                    _cache[114] || (_cache[114] = createTextVNode("небесные, пепельная — ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.soul_shard,
                       alt: ""
-                    }, null, 8, _hoisted_128),
-                    _cache[118] || (_cache[118] = createTextVNode("осколки души, остальные — ", -1)),
+                    }, null, 8, _hoisted_125),
+                    _cache[115] || (_cache[115] = createTextVNode("осколки души, остальные — ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.jungle_shard,
                       alt: ""
-                    }, null, 8, _hoisted_129),
-                    _cache[119] || (_cache[119] = createTextVNode("реликтовые), в любом порядке. Внутри осколки всех видов, терра-слитки и призы ", -1)),
-                    _cache[120] || (_cache[120] = createBaseVNode("b", null, "своей крови", -1)),
-                    _cache[121] || (_cache[121] = createTextVNode(" из пула босса, без ограничения числа — чем выше форма, с которой предмет отвечает, тем реже", -1))
+                    }, null, 8, _hoisted_126),
+                    _cache[116] || (_cache[116] = createTextVNode("реликтовые), в любом порядке. Внутри осколки всех видов, терра-слитки и призы ", -1)),
+                    _cache[117] || (_cache[117] = createBaseVNode("b", null, "своей крови", -1)),
+                    _cache[118] || (_cache[118] = createTextVNode(" из пула босса, без ограничения числа — чем выше форма, с которой предмет отвечает, тем реже", -1))
                   ])
                 ]),
                 createBaseVNode("div", null, [
-                  _cache[134] || (_cache[134] = createBaseVNode("dt", null, "Сундуки голема", -1)),
-                  createBaseVNode("dd", _hoisted_130, [
+                  _cache[131] || (_cache[131] = createBaseVNode("dt", null, "Сундуки голема", -1)),
+                  createBaseVNode("dd", _hoisted_127, [
                     createBaseVNode("img", {
                       src: unref(data).icons.bouquet_of_lies,
                       alt: ""
-                    }, null, 8, _hoisted_131),
-                    _cache[123] || (_cache[123] = createTextVNode("Букет лжи, ", -1)),
+                    }, null, 8, _hoisted_128),
+                    _cache[120] || (_cache[120] = createTextVNode("Букет лжи, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.sower,
                       alt: ""
-                    }, null, 8, _hoisted_132),
-                    _cache[124] || (_cache[124] = createTextVNode("Сеятель, ", -1)),
+                    }, null, 8, _hoisted_129),
+                    _cache[121] || (_cache[121] = createTextVNode("Сеятель, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.solstice,
                       alt: ""
-                    }, null, 8, _hoisted_133),
-                    _cache[125] || (_cache[125] = createTextVNode("Солнцестояние, ", -1)),
+                    }, null, 8, _hoisted_130),
+                    _cache[122] || (_cache[122] = createTextVNode("Солнцестояние, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.hyperion,
                       alt: ""
-                    }, null, 8, _hoisted_134),
-                    _cache[126] || (_cache[126] = createTextVNode("Hyperion, ", -1)),
+                    }, null, 8, _hoisted_131),
+                    _cache[123] || (_cache[123] = createTextVNode("Hyperion, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.demon_slayer,
                       alt: ""
-                    }, null, 8, _hoisted_135),
-                    _cache[127] || (_cache[127] = createTextVNode("Убийца демонов, ", -1)),
+                    }, null, 8, _hoisted_132),
+                    _cache[124] || (_cache[124] = createTextVNode("Убийца демонов, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.cutter,
                       alt: ""
-                    }, null, 8, _hoisted_136),
-                    _cache[128] || (_cache[128] = createTextVNode("Резак, ", -1)),
+                    }, null, 8, _hoisted_133),
+                    _cache[125] || (_cache[125] = createTextVNode("Резак, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.twilight_axe,
                       alt: ""
-                    }, null, 8, _hoisted_137),
-                    _cache[129] || (_cache[129] = createTextVNode("Сумрачная секира, ", -1)),
+                    }, null, 8, _hoisted_134),
+                    _cache[126] || (_cache[126] = createTextVNode("Сумрачная секира, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.terra_helmet,
                       alt: ""
-                    }, null, 8, _hoisted_138),
-                    _cache[130] || (_cache[130] = createTextVNode("Терра-доспех (чаще обычного); пепельной крови ещё ", -1)),
+                    }, null, 8, _hoisted_135),
+                    _cache[127] || (_cache[127] = createTextVNode("Терра-доспех (чаще обычного); пепельной крови ещё ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.arachnid,
                       alt: ""
-                    }, null, 8, _hoisted_139),
-                    _cache[131] || (_cache[131] = createTextVNode("Арахнид, ", -1)),
+                    }, null, 8, _hoisted_136),
+                    _cache[128] || (_cache[128] = createTextVNode("Арахнид, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.demon_soul,
                       alt: ""
-                    }, null, 8, _hoisted_140),
-                    _cache[132] || (_cache[132] = createTextVNode("Душа демона и ", -1)),
+                    }, null, 8, _hoisted_137),
+                    _cache[129] || (_cache[129] = createTextVNode("Душа демона и ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.crimson,
                       alt: ""
-                    }, null, 8, _hoisted_141),
-                    _cache[133] || (_cache[133] = createTextVNode("Кримсон", -1))
+                    }, null, 8, _hoisted_138),
+                    _cache[130] || (_cache[130] = createTextVNode("Кримсон", -1))
                   ])
                 ]),
                 createBaseVNode("div", null, [
-                  _cache[147] || (_cache[147] = createBaseVNode("dt", null, "Сундуки Целестиала", -1)),
-                  createBaseVNode("dd", _hoisted_142, [
+                  _cache[144] || (_cache[144] = createBaseVNode("dt", null, "Сундуки Целестиала", -1)),
+                  createBaseVNode("dd", _hoisted_139, [
                     createBaseVNode("img", {
                       src: unref(data).icons.bouquet_of_lies,
                       alt: ""
-                    }, null, 8, _hoisted_143),
-                    _cache[135] || (_cache[135] = createTextVNode("Букет лжи, ", -1)),
+                    }, null, 8, _hoisted_140),
+                    _cache[132] || (_cache[132] = createTextVNode("Букет лжи, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.sower,
                       alt: ""
-                    }, null, 8, _hoisted_144),
-                    _cache[136] || (_cache[136] = createTextVNode("Сеятель, ", -1)),
+                    }, null, 8, _hoisted_141),
+                    _cache[133] || (_cache[133] = createTextVNode("Сеятель, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.berserker_axe,
                       alt: ""
-                    }, null, 8, _hoisted_145),
-                    _cache[137] || (_cache[137] = createTextVNode("Секира берсерка, ", -1)),
+                    }, null, 8, _hoisted_142),
+                    _cache[134] || (_cache[134] = createTextVNode("Секира берсерка, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.golden_phoenix,
                       alt: ""
-                    }, null, 8, _hoisted_146),
-                    _cache[138] || (_cache[138] = createTextVNode("Золотой феникс, ", -1)),
+                    }, null, 8, _hoisted_143),
+                    _cache[135] || (_cache[135] = createTextVNode("Золотой феникс, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.soul_collector,
                       alt: ""
-                    }, null, 8, _hoisted_147),
-                    _cache[139] || (_cache[139] = createTextVNode("Сборщик душ, ", -1)),
+                    }, null, 8, _hoisted_144),
+                    _cache[136] || (_cache[136] = createTextVNode("Сборщик душ, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.crimson,
                       alt: ""
-                    }, null, 8, _hoisted_148),
-                    _cache[140] || (_cache[140] = createTextVNode("Кримсон, ", -1)),
+                    }, null, 8, _hoisted_145),
+                    _cache[137] || (_cache[137] = createTextVNode("Кримсон, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.phantom_guard,
                       alt: ""
-                    }, null, 8, _hoisted_149),
-                    _cache[141] || (_cache[141] = createTextVNode("Призрачный страж, ", -1)),
+                    }, null, 8, _hoisted_146),
+                    _cache[138] || (_cache[138] = createTextVNode("Призрачный страж, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.night_fury,
                       alt: ""
-                    }, null, 8, _hoisted_150),
-                    _cache[142] || (_cache[142] = createTextVNode("Ночная фурия, ", -1)),
+                    }, null, 8, _hoisted_147),
+                    _cache[139] || (_cache[139] = createTextVNode("Ночная фурия, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.celestial,
                       alt: ""
-                    }, null, 8, _hoisted_151),
-                    _cache[143] || (_cache[143] = createTextVNode("Целестиал, ", -1)),
+                    }, null, 8, _hoisted_148),
+                    _cache[140] || (_cache[140] = createTextVNode("Целестиал, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.architect,
                       alt: ""
-                    }, null, 8, _hoisted_152),
-                    _cache[144] || (_cache[144] = createTextVNode("Архитектор, ", -1)),
+                    }, null, 8, _hoisted_149),
+                    _cache[141] || (_cache[141] = createTextVNode("Архитектор, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.celestial_helmet,
                       alt: ""
-                    }, null, 8, _hoisted_153),
-                    _cache[145] || (_cache[145] = createTextVNode("Целестиальный доспех (чаще обычного), карты таро, ", -1)),
+                    }, null, 8, _hoisted_150),
+                    _cache[142] || (_cache[142] = createTextVNode("Целестиальный доспех (чаще обычного), карты таро, ", -1)),
                     createBaseVNode("img", {
                       src: unref(data).icons.terra_magnet,
                       alt: ""
-                    }, null, 8, _hoisted_154),
-                    _cache[146] || (_cache[146] = createTextVNode("Терра-магнит (чаще обычного)", -1))
+                    }, null, 8, _hoisted_151),
+                    _cache[143] || (_cache[143] = createTextVNode("Терра-магнит (чаще обычного)", -1))
                   ])
                 ]),
-                _cache[149] || (_cache[149] = createBaseVNode("div", null, [
+                _cache[146] || (_cache[146] = createBaseVNode("div", null, [
                   createBaseVNode("dt", null, "Формы Терра крови"),
                   createBaseVNode("dd", null, "проход с Джунглевым ключом на оценку S или S+ поднимает Терра кровь с третьей формы до четвёртой, с Целестиальным — с четвёртой до пятой; ниже S форма не растёт")
                 ], -1))
               ])
             ]),
-            createBaseVNode("div", _hoisted_155, [
-              createBaseVNode("div", _hoisted_156, [
+            createBaseVNode("div", _hoisted_152, [
+              createBaseVNode("div", _hoisted_153, [
                 createVNode(_sfc_main$a, {
                   name: "Истинный Джунглевый голем",
                   colour: "green"
                 }),
-                _cache[151] || (_cache[151] = createStaticVNode('<div class="boss-stats"><span class="pill">2400 здоровья</span><span class="pill">≈11–13 блоков ростом</span><span class="pill">за Джунглевым ключом</span></div><ul class="attacks"><li><b>Двойное сотрясение.</b> Два зелёных круга один за другим: уйдите из обоих или будьте в воздухе.</li><li><b>Камнепад.</b> Валун в каждого из трёх бойцов, каждый раскалывается на три.</li><li><b>Плети.</b> Лозы к трём бойцам тянут к голему — сойдите с линии.</li><li><b>Терновое кольцо.</b> Три кольца шипов по полу — перепрыгните каждое.</li><li><b>Корневая темница.</b> Круг под вами: не ушли — три секунды в корнях.</li><li><b>Споровый ливень.</b> Споровые круги: яд и замедление.</li><li><b>Каменный сад (до 66%).</b> Голем спит под мхом и неуязвим. Разбейте его замшелых стражей — статуи просыпаются по нескольку, и каждая павшая откалывает кусок его полосы.</li><li><b>Три исполина (66–33%).</b> По одному встают Камнемёт, Лозохлёст и Тернодел — у каждого один приём голема.</li><li><b>Истинная форма (с 33%).</b> Голем просыпается, растёт и бьёт всеми приёмами сразу. На нём мох-панцирь — щит из ударов; удар в спину во время сотрясения снимает три. Четыре цветка под люстрами лечат его — затопчите их.</li></ul>', 2))
+                _cache[148] || (_cache[148] = createStaticVNode('<div class="boss-stats"><span class="pill">2400 здоровья</span><span class="pill">≈11–13 блоков ростом</span><span class="pill">за Джунглевым ключом</span></div><ul class="attacks"><li><b>Двойное сотрясение.</b> Два зелёных круга один за другим: уйдите из обоих или будьте в воздухе.</li><li><b>Камнепад.</b> Валун в каждого из трёх бойцов, каждый раскалывается на три.</li><li><b>Плети.</b> Лозы к трём бойцам тянут к голему — сойдите с линии.</li><li><b>Терновое кольцо.</b> Три кольца шипов по полу — перепрыгните каждое.</li><li><b>Корневая темница.</b> Круг под вами: не ушли — три секунды в корнях.</li><li><b>Споровый ливень.</b> Споровые круги: яд и замедление.</li><li><b>Каменный сад (до 66%).</b> Голем спит под мхом и неуязвим. Разбейте его замшелых стражей — статуи просыпаются по нескольку, и каждая павшая откалывает кусок его полосы.</li><li><b>Три исполина (66–33%).</b> По одному встают Камнемёт, Лозохлёст и Тернодел — у каждого один приём голема.</li><li><b>Истинная форма (с 33%).</b> Голем просыпается, растёт и бьёт всеми приёмами сразу. На нём мох-панцирь — щит из ударов; удар в спину во время сотрясения снимает три. Четыре цветка под люстрами лечат его — затопчите их.</li></ul>', 2))
               ]),
-              createBaseVNode("div", _hoisted_157, [
+              createBaseVNode("div", _hoisted_154, [
                 createVNode(_sfc_main$a, {
                   name: "Целестиал",
                   colour: "yellow"
                 }),
-                _cache[152] || (_cache[152] = createStaticVNode('<div class="boss-stats"><span class="pill">1100 здоровья</span><span class="pill">≈19 блоков ростом</span><span class="pill">пещера под библиотекой</span></div><ul class="attacks"><li><b>Звёздные нити.</b> Сойдите с красных линий, пока они не вспыхнули.</li><li><b>Небесная паутина.</b> Уйдите из фиолетового круга: внутри сильное замедление.</li><li><b>Взмах крыльев.</b> Волна по полу — перепрыгните её.</li><li><b>Небесный разрез.</b> Красный конус перед ним; после разреза он открыт.</li><li><b>Отражения (65–35%).</b> Он замирает за щитом и выходит из себя цветными отражениями. Настоящее — того же цвета, что его сияние: бейте только его. Ложное взрывается от удара. Каждые 10 секунд они меняются местами и цветами. Сверху падают звёзды — уходите из золотых кругов.</li><li><b>Затмение (35%).</b> Он за щитом: зажгите четыре фиолетовых круга под люстрами, стоя в каждом, — щит падает, урон по нему двойной. Пока круги не зажжены, каждые 3 секунды прилетает вредина.</li><li><b>Ближний бой.</b> Его обычные удары слабее, а способности бьют больно — уворачивайтесь.</li></ul>', 2))
+                _cache[149] || (_cache[149] = createStaticVNode('<div class="boss-stats"><span class="pill">1100 здоровья</span><span class="pill">≈19 блоков ростом</span><span class="pill">пещера под библиотекой</span></div><ul class="attacks"><li><b>Звёздные нити.</b> Сойдите с красных линий, пока они не вспыхнули.</li><li><b>Небесная паутина.</b> Уйдите из фиолетового круга: внутри сильное замедление.</li><li><b>Взмах крыльев.</b> Волна по полу — перепрыгните её.</li><li><b>Небесный разрез.</b> Красный конус перед ним; после разреза он открыт.</li><li><b>Отражения (65–35%).</b> Он замирает за щитом и выходит из себя цветными отражениями. Настоящее — того же цвета, что его сияние: бейте только его. Ложное взрывается от удара. Каждые 10 секунд они меняются местами и цветами. Сверху падают звёзды — уходите из золотых кругов.</li><li><b>Затмение (35%).</b> Он за щитом: зажгите четыре фиолетовых круга под люстрами, стоя в каждом, — щит падает, урон по нему двойной. Пока круги не зажжены, каждые 3 секунды прилетает вредина.</li><li><b>Ближний бой.</b> Его обычные удары слабее, а способности бьют больно — уворачивайтесь.</li></ul>', 2))
               ])
             ])
           ])
         ]),
-        _cache[156] || (_cache[156] = createStaticVNode('<h3>Платформа готовности</h3><div class="prose"><p>Перед испытанием, рейдом, призывом босса или боем с королём, Хронархом и големом там, где встанет босс, на полу появляется <b style="color:#4f9cff;">голубая платформа</b> 4 × 5 блоков. Встаньте на неё: в центре экрана пойдёт отсчёт от 5 до 1, платформа станет <b style="color:#4fe06a;">зелёной</b>. Встал ещё кто-то или кто-то сошёл — отсчёт начинается заново, а платформа на миг вспыхивает <b style="color:#ff3a3a;">красным</b>.</p><p>Бой, за который заплатили, ждёт создателя комнаты — без него отсчёт не начнётся («Ждём создателя комнаты...» над хотбаром). Все, кто стоял на платформе, — бойцы этого боя: кто сбежал из святилища или вышел с сервера, считается погибшим. Неначатая платформа исчезает через 5 минут и возвращает плату.</p><p>Все, кто стоял на платформе, — <b>союзники до конца боя</b>, даже из разных кланов: удары друг друга не проходят, способности друг друга не задевают. Союз распадается сам, когда босс пал или ушёл. Так же союзны отряд Забытого мира и подсудимые Небесного Трибунала.</p></div><h3>Как читать бой</h3><div class="prose"><p>У всех боссов один язык знаков на полу: <b style="color:#ff4d5e;">красный</b> — уйдите, <b style="color:#ffc24a;">жёлтый</b> — прыгайте или двигайтесь, <b style="color:#b77bff;">фиолетовый</b> — встаньте внутрь, <b style="color:#4fe08a;">зелёный</b> — укрытие, <b style="color:#5fd3ff;">голубой</b> — бейте, босс уязвим. Перед каждым ударом звучит сигнал, а над хотбаром видно, что летит и через сколько.</p><p>Между фазами босс две секунды неуязвим, меняет название и цвет полосы и отбрасывает всех рядом. В последней фазе знаки короче. Щит, считающий удары, — белая полоса над здоровьем.</p></div><h3>Награды за чистый бой</h3><div class="tbl"><table><thead><tr><th>Условие</th><th>Награда</th></tr></thead><tbody><tr><th scope="row">Шанс на реликвию</th><td>каждому бойцу 15%; если в бою никто из игроков не погиб — 30%. Реликвия — святилища босса; у Хронарха — Шестерня вспять. Стража испытания и Перцептрона рейда шанс считают по уровню: 15% / 25% / 30%, без смертей вдвое</td></tr><tr><th scope="row">Ни разу не задет красным знаком</th><td>+25% осколков босса</td></tr><tr><th scope="row">Победа в одиночку</th><td>босс вычеркнут из «Списка смертников» (страж испытания — с третьего уровня)</td></tr></tbody></table></div><div class="prose small"><p><b>Список смертников</b> — каждого босса нужно победить в одиночку: Горнило, Серафим Падшего Рассвета, Древний страж джунглей, Пустотный Серафим, Перцептрон, Джунглевый голем, Проклятый король, Хронарх, Целестиал и ещё один. Весь список — достижение и по реликвии кузни, Небесного храма и Храма джунглей.</p><p>После победы в чате — итог боя: время, чистые фазы и шанс на реликвию.</p></div>', 7))
+        _cache[153] || (_cache[153] = createStaticVNode('<h3>Платформа готовности</h3><div class="prose"><p>Перед испытанием, рейдом, призывом босса или боем с королём, Хронархом и големом там, где встанет босс, на полу появляется <b style="color:#4f9cff;">голубая платформа</b> 4 × 5 блоков. Встаньте на неё: в центре экрана пойдёт отсчёт от 5 до 1, платформа станет <b style="color:#4fe06a;">зелёной</b>. Встал ещё кто-то или кто-то сошёл — отсчёт начинается заново, а платформа на миг вспыхивает <b style="color:#ff3a3a;">красным</b>.</p><p>Бой, за который заплатили, ждёт создателя комнаты — без него отсчёт не начнётся («Ждём создателя комнаты...» над хотбаром). Все, кто стоял на платформе, — бойцы этого боя: кто сбежал из святилища или вышел с сервера, считается погибшим. Неначатая платформа исчезает через 5 минут и возвращает плату.</p><p>Все, кто стоял на платформе, — <b>союзники до конца боя</b>, даже из разных кланов: удары друг друга не проходят, способности друг друга не задевают. Союз распадается сам, когда босс пал или ушёл. Так же союзны отряд Забытого мира и подсудимые Небесного Трибунала.</p></div><h3>Как читать бой</h3><div class="prose"><p>У всех боссов один язык знаков на полу: <b style="color:#ff4d5e;">красный</b> — уйдите, <b style="color:#ffc24a;">жёлтый</b> — прыгайте или двигайтесь, <b style="color:#b77bff;">фиолетовый</b> — встаньте внутрь, <b style="color:#4fe08a;">зелёный</b> — укрытие, <b style="color:#5fd3ff;">голубой</b> — бейте, босс уязвим. Перед каждым ударом звучит сигнал, а над хотбаром видно, что летит и через сколько.</p><p>Между фазами босс две секунды неуязвим, меняет название и цвет полосы и отбрасывает всех рядом. В последней фазе знаки короче. Щит, считающий удары, — белая полоса над здоровьем.</p></div><h3>Награды за чистый бой</h3><div class="tbl"><table><thead><tr><th>Условие</th><th>Награда</th></tr></thead><tbody><tr><th scope="row">Шанс на реликвию</th><td>каждому бойцу 15%; если в бою никто из игроков не погиб — 30%. Реликвия — святилища босса; у Хронарха — Шестерня вспять. Стража испытания и Перцептрона рейда шанс считают по уровню: 15% / 25% / 30%, без смертей вдвое</td></tr><tr><th scope="row">Ни разу не задет красным знаком</th><td>+25% осколков босса</td></tr><tr><th scope="row">Победа в одиночку</th><td>босс вычеркнут из «Списка смертников» (страж испытания — с третьего уровня)</td></tr></tbody></table></div><div class="prose small"><p><b>Список смертников</b> — каждого босса нужно победить в одиночку: Горнило, Серафим Падшего Рассвета, Древний страж джунглей, Пустотный Серафим, Перцептрон, Джунглевый голем, Проклятый король, Хронарх, Целестиал и ещё один. Весь список — достижение и по реликвии кузни, Небесного храма и Храма джунглей.</p><p>После победы в чате — итог боя: время, чистые фазы и шанс на реликвию.</p></div>', 7))
       ]);
     };
   }
@@ -6262,7 +6288,7 @@ const _sfc_main$7 = {
       { blood: "ember", what: "Король пиглинов", from: "победить его — форму получают все пепельные третьей формы, кто в замке", where: "тронный зал Проклятого замка", icon: "demon_soul" },
       { blood: "sky", what: "Архонт Зенита", from: "сразить иссушителя → ночью взлететь с вершины Небесного храма и потратить весь полёт → найти упавшее перо → днём сжечь его в храме → выстоять испытание; победа в полную силу — пятая", where: "Небесный храм, арена Небесного Трибунала", icon: "sun_heart" },
       { blood: "steel", what: "Забытый мир на S", from: "Джунглевый ключ, Истинный Джунглевый голем — оценка S или S+; Целестиал на S — пятую", where: "Забытый мир", icon: "forgotten_key_moss" },
-      { blood: "night", what: "Пустотный Серафим", from: "победить его — форму получает каждый ночной боец третьей формы; пятая — сон Морфея в следующее полнолуние", where: "ротонда Тёмного храма", icon: "night_seal" },
+      { blood: "night", what: "Первый сон Морфея", from: "ночь полнолуния и Сердце хранителя в инвентаре; в конце сна — Пустотный Серафим. Пятая — второй сон, в Угасание с седьмых суток", where: "сон", icon: "night_seal" },
       { blood: "techno", what: "«Светофор»", from: "победа в симуляции: открыть — Душа иссушителя, попытка — Био-плата", where: "терминал фабрики: «Технокровь» → «Симуляции»", icon: "wither_soul" }
     ];
     const icon = (id) => {
@@ -7024,8 +7050,8 @@ const _sfc_main$3 = {
         "только возврат: кто уже был ночным и сменил кровь, снова приняв кровь у алтаря Небесного храма (20 небесных осколков), получает не небесную, а <b>ночную</b> 1-й формы",
         "при возврате — победа в испытании <b>I</b> уровня в Небесном храме",
         "??? → сломать <b>Печать ночи</b> в Небесном храме небесной кровью 3-й формы (ПКМ дважды) и победить <b>Небесного Трибунала</b> — кровь ночная, 3-й формы · при возврате — испытание <b>III</b> уровня в Небесном храме",
-        "победить <b>Пустотного Серафима</b> в ротонде Тёмного храма — форму получают все ночные бойцы 3-й формы",
-        "<b>сон Морфея</b>: в следующее полнолуние взлететь с самой вершины Тёмного храма и потратить весь полёт — и пройти пять глав сна"
+        "<b>первый сон Морфея</b>: в ночь полнолуния, с <b>Сердцем хранителя</b> в инвентаре — и пройти три главы, последняя — бой с <b>Пустотным Серафимом</b>. Попытка одна на полнолуние; чем уснуть, расскажет ваш голос",
+        "<b>второй сон Морфея</b>: в <b>Угасание</b>, с седьмых суток, с Сердцем хранителя и обычными <b>часами</b> — и пройти четыре главы. Попытка одна в игровые сутки"
       ] },
       { id: "steel", title: "Терра", home: "Храм джунглей", cells: [
         "выбор при первом входе (даром) · или 20 <b>реликтовых осколков</b> у алтаря храма",
@@ -7123,7 +7149,7 @@ const _sfc_main$3 = {
           ])]),
           _: 1
         }),
-        _cache[15] || (_cache[15] = createStaticVNode("<h3 data-v-5138aecc>Клинки крови</h3><p data-v-5138aecc>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-5138aecc>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-5138aecc>четвёртой форме</b>; корона Терра крови — <b data-v-5138aecc>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-5138aecc>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-5138aecc>две короны</b>: <b data-v-5138aecc>Незер Прайм</b> — с четвёртой формы, <b data-v-5138aecc>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
+        _cache[15] || (_cache[15] = createStaticVNode("<h3 data-v-f965a0d0>Клинки крови</h3><p data-v-f965a0d0>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-f965a0d0>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-f965a0d0>четвёртой форме</b>; корона Терра крови — <b data-v-f965a0d0>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-f965a0d0>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-f965a0d0>две короны</b>: <b data-v-f965a0d0>Незер Прайм</b> — с четвёртой формы, <b data-v-f965a0d0>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
         createBaseVNode("div", _hoisted_2$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(data).blood, (b) => {
             return openBlock(), createElementBlock("article", {
@@ -7223,9 +7249,9 @@ const _sfc_main$3 = {
           ]),
           _cache[6] || (_cache[6] = createBaseVNode("p", { class: "small muted" }, "Сменить кровь (снова с 1-й формы) можно у алтаря святилища новой крови за 20 его осколков — кроме ночной, бездны и техноорганической.", -1))
         ]),
-        _cache[16] || (_cache[16] = createStaticVNode('<p data-v-5138aecc><b data-v-5138aecc>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-5138aecc><b data-v-5138aecc>Крылья</b> растут не от формы, а от <b data-v-5138aecc>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, Доспех Зенита — золотые, Сумеречный доспех — лиловые, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — не крылья, а объёмные паучьи лапы Целестиала (они крепятся к шлему и поворачиваются вместе с головой): у Демонического доспеха — багрово-чёрные. Крылья рисуются вместе с нагрудником, как элитры, и двигаются вместе с телом, как быстро ни крути камеру: стоя они сложены за спиной, в полёте раскрыты. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-5138aecc>С <b data-v-5138aecc>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-5138aecc>Четвёртая форма</b> открывает корону крови и свой <b data-v-5138aecc>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-5138aecc>«Четвёртая форма»</a>.</p><h3 data-v-5138aecc>Дерево родословных</h3>', 4)),
+        _cache[16] || (_cache[16] = createStaticVNode('<p data-v-f965a0d0><b data-v-f965a0d0>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-f965a0d0><b data-v-f965a0d0>Крылья</b> растут не от формы, а от <b data-v-f965a0d0>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, Доспех Зенита — золотые, Сумеречный доспех — лиловые, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — не крылья, а объёмные паучьи лапы Целестиала (они крепятся к шлему и поворачиваются вместе с головой): у Демонического доспеха — багрово-чёрные. Крылья рисуются вместе с нагрудником, как элитры, и двигаются вместе с телом, как быстро ни крути камеру: стоя они сложены за спиной, в полёте раскрыты. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-f965a0d0>С <b data-v-f965a0d0>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-f965a0d0>Четвёртая форма</b> открывает корону крови и свой <b data-v-f965a0d0>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-f965a0d0>«Четвёртая форма»</a>.</p><h3 data-v-f965a0d0>Дерево родословных</h3>', 4)),
         createVNode(_sfc_main$4),
-        _cache[17] || (_cache[17] = createStaticVNode('<p class="small muted" data-v-5138aecc>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-5138aecc><b data-v-5138aecc>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-5138aecc>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-5138aecc>короны своей крови</b> (у пепельной — из Незер Прайма или Люцифера) и <b data-v-5138aecc>Чёрной души</b> у алтаря <b data-v-5138aecc>своего</b> храма — и храм за это <b data-v-5138aecc>гневается</b>. С носителем бездны <b data-v-5138aecc>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-5138aecc>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-5138aecc><b data-v-5138aecc>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-5138aecc>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-5138aecc>Энцефало-клинок</b>, а затем в <b data-v-5138aecc>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-5138aecc>Алтарь фабрики собирает своей крови <b data-v-5138aecc>призывные машины</b>: медного голема, малого Перцептрона и Сборочный купол. В строю одновременно — не больше 10 медных големов и <b data-v-5138aecc>один</b> малый Перцептрон: в его рецепте — <b data-v-5138aecc>Ядро Перцептрона</b>, и он в полный рост — 200 здоровья, луч, ракеты и дуги, как у настоящего, только слабее. Медного голема и малого Перцептрона — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-5138aecc>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-5138aecc><b data-v-5138aecc>Медные шахтёры — прокат.</b> Шахтёров больше не делают из големов: девять медных големов принадлежат цеху фабрики — <b data-v-5138aecc>Рудному конвейеру</b> (второй механизм фабрики, см. «Святилища»). У автоматона <b data-v-5138aecc>Бригадира</b> шахтёра берут в прокат: <b data-v-5138aecc>24 древние детали на 3 игровых суток</b> (час работы сервера), до трёх на игрока, любая кровь; в последние сутки — продление. На экране шахтёра выбирают ресурс (27 видов, с риском и ожидаемым уловом), число рейсов (1, 3, 5 или до конца аренды), длину рейса, порог сумки (100/75/50 %), осторожность, попутную добычу, рацию и журнал — и жмут «Отправить».</p><p class="small" data-v-5138aecc>Шахтёр сам идёт через двор в <b data-v-5138aecc>мех-портал</b> и попадает в свой участок <b data-v-5138aecc>мира шахт</b> (верхний мир или Незер — по ресурсу). Там он копает, как шахтёры всегда копали: видит только открывшуюся руду и роет ходы к глубине, где её больше. Вернувшись, складывает добычу в <b data-v-5138aecc>ящик выдачи</b> у своего стойла — его открывает только арендатор. Копает он железной неломаемой киркой фабрики или вашей (отдать у Бригадира). В шахте бывают набеги, обвалы и прорывы лавы: разбитый шахтёр теряет добычу рейса, ваша кирка ложится в ящик, а через 3 минуты он снова в стойле. Прежние шахтёры при обновлении сняты: их кирки и сумки вернулись владельцам.</p><h3 id="suit" data-v-5138aecc>Боевой костюм</h3><p data-v-5138aecc>Броня технокрови, только у терминала фабрики (экран «Костюм» в «Технокрови»). Со второй формы — <b data-v-5138aecc>16 деталей за элемент</b> (как железная); «+1» с третьей — <b data-v-5138aecc>32</b> за элемент (как алмазная); «+2» с четвёртой — <b data-v-5138aecc>64</b> (как незеритовая). Прочность каждого элемента <b data-v-5138aecc>вдвое выше</b>, чем у брони того же материала. Весь комплект даёт <b data-v-5138aecc>двойной прыжок</b>: в воздухе ещё раз нажмите прыжок — из-под подошв бьёт огонь реактивных сапог. <b data-v-5138aecc>Чипы стоят в нагруднике</b>: три гнезда, у «+1» четыре, у «+2» пять. Костюм не зачаровывается и не чинится наковальней; он изнашивается, но не ломается — на нуле элемент отключён и тускнеет с красным знаком. Ремонт — у терминала: не дороже половины вложенного в элемент. Чужую кровь костюм бьёт током.</p><h3 id="sims" data-v-5138aecc>Симуляции</h3><p data-v-5138aecc>Открываются победой в рейде фабрики <b data-v-5138aecc>III</b> уровня; каждая попытка тратит <b data-v-5138aecc>Био-плату</b> — её даёт каждая победа в рейде III уровня, любой крови. Внутри — отдельный мир, пустой инвентарь и режим приключения; ваши вещи сохраняются и возвращаются при любом исходе. Награда — детали и +2 за каждую оставшуюся секунду. После запуска симуляция <b data-v-5138aecc>перезаряжается игровые сутки</b> (20 минут); если попытка сорвалась не по вашей вине, ждать не нужно.</p><ul class="small" data-v-5138aecc><li data-v-5138aecc><b data-v-5138aecc>«Весы»</b> (Душа демона, 90 с) — спиральная шахта с десятью блейзами с подписанным здоровьем: сундук внизу — стрелять по возрастанию, вверху — по убыванию. Ошибка — провал. Победа — третья форма.</li><li data-v-5138aecc><b data-v-5138aecc>«Светофор»</b> (Душа иссушителя, 90 секунд) — 30 блоков вниз своими инструментами, потом задания над хотбаром: двигайся, не двигайся, шифт, прыгни, не прыгай, ударь, не бей; позже цвет врёт и окно короче. Первая ошибка или опоздание — минус 5 секунд, вторая — провал. Нужно 20 верных сигналов, сколько пройдено — не показывается. Победа — четвёртая форма.</li><li data-v-5138aecc><b data-v-5138aecc>«Контур»</b> (Чёрная душа) — гонка на вертолёте против четырёх ботов через кольца из частиц; кольцо даёт ускорение на 2 секунды, ускорения копятся. На трассе — провал далеко под платформу и спираль колец; Shift в гонке опускает вниз. Боты летят почти идеально — ошибаться нельзя. Первое место формы не даёт: оно открывает чип «Транспорт» — и ???</li></ul><h3 id="chips" data-v-5138aecc>Чипы технокрови</h3><p data-v-5138aecc>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-5138aecc>чипы</b>. Они встают в <b data-v-5138aecc>нагрудник Боевого костюма</b>: три гнезда, у «+1» четыре, у «+2» пять. Чипы собирают и улучшают только у <b data-v-5138aecc>терминала Древней фабрики</b> или в <b data-v-5138aecc>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-5138aecc>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-5138aecc>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 13)),
+        _cache[17] || (_cache[17] = createStaticVNode('<p class="small muted" data-v-f965a0d0>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-f965a0d0><b data-v-f965a0d0>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-f965a0d0>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-f965a0d0>короны своей крови</b> (у пепельной — из Незер Прайма или Люцифера) и <b data-v-f965a0d0>Чёрной души</b> у алтаря <b data-v-f965a0d0>своего</b> храма — и храм за это <b data-v-f965a0d0>гневается</b>. С носителем бездны <b data-v-f965a0d0>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-f965a0d0>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-f965a0d0><b data-v-f965a0d0>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-f965a0d0>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-f965a0d0>Энцефало-клинок</b>, а затем в <b data-v-f965a0d0>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-f965a0d0>Алтарь фабрики собирает своей крови <b data-v-f965a0d0>призывные машины</b>: медного голема, малого Перцептрона и Сборочный купол. В строю одновременно — не больше 10 медных големов и <b data-v-f965a0d0>один</b> малый Перцептрон: в его рецепте — <b data-v-f965a0d0>Ядро Перцептрона</b>, и он в полный рост — 200 здоровья, луч, ракеты и дуги, как у настоящего, только слабее. Медного голема и малого Перцептрона — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-f965a0d0>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-f965a0d0><b data-v-f965a0d0>Медные шахтёры — прокат.</b> Шахтёров больше не делают из големов: девять медных големов принадлежат цеху фабрики — <b data-v-f965a0d0>Рудному конвейеру</b> (второй механизм фабрики, см. «Святилища»). У автоматона <b data-v-f965a0d0>Бригадира</b> шахтёра берут в прокат: <b data-v-f965a0d0>24 древние детали на 3 игровых суток</b> (час работы сервера), до трёх на игрока, любая кровь; в последние сутки — продление. На экране шахтёра выбирают ресурс (27 видов, с риском и ожидаемым уловом), число рейсов (1, 3, 5 или до конца аренды), длину рейса, порог сумки (100/75/50 %), осторожность, попутную добычу, рацию и журнал — и жмут «Отправить».</p><p class="small" data-v-f965a0d0>Шахтёр сам идёт через двор в <b data-v-f965a0d0>мех-портал</b> и попадает в свой участок <b data-v-f965a0d0>мира шахт</b> (верхний мир или Незер — по ресурсу). Там он копает, как шахтёры всегда копали: видит только открывшуюся руду и роет ходы к глубине, где её больше. Вернувшись, складывает добычу в <b data-v-f965a0d0>ящик выдачи</b> у своего стойла — его открывает только арендатор. Копает он железной неломаемой киркой фабрики или вашей (отдать у Бригадира). В шахте бывают набеги, обвалы и прорывы лавы: разбитый шахтёр теряет добычу рейса, ваша кирка ложится в ящик, а через 3 минуты он снова в стойле. Прежние шахтёры при обновлении сняты: их кирки и сумки вернулись владельцам.</p><h3 id="suit" data-v-f965a0d0>Боевой костюм</h3><p data-v-f965a0d0>Броня технокрови, только у терминала фабрики (экран «Костюм» в «Технокрови»). Со второй формы — <b data-v-f965a0d0>16 деталей за элемент</b> (как железная); «+1» с третьей — <b data-v-f965a0d0>32</b> за элемент (как алмазная); «+2» с четвёртой — <b data-v-f965a0d0>64</b> (как незеритовая). Прочность каждого элемента <b data-v-f965a0d0>вдвое выше</b>, чем у брони того же материала. Весь комплект даёт <b data-v-f965a0d0>двойной прыжок</b>: в воздухе ещё раз нажмите прыжок — из-под подошв бьёт огонь реактивных сапог. <b data-v-f965a0d0>Чипы стоят в нагруднике</b>: три гнезда, у «+1» четыре, у «+2» пять. Костюм не зачаровывается и не чинится наковальней; он изнашивается, но не ломается — на нуле элемент отключён и тускнеет с красным знаком. Ремонт — у терминала: не дороже половины вложенного в элемент. Чужую кровь костюм бьёт током.</p><h3 id="sims" data-v-f965a0d0>Симуляции</h3><p data-v-f965a0d0>Открываются победой в рейде фабрики <b data-v-f965a0d0>III</b> уровня; каждая попытка тратит <b data-v-f965a0d0>Био-плату</b> — её даёт каждая победа в рейде III уровня, любой крови. Внутри — отдельный мир, пустой инвентарь и режим приключения; ваши вещи сохраняются и возвращаются при любом исходе. Награда — детали и +2 за каждую оставшуюся секунду. После запуска симуляция <b data-v-f965a0d0>перезаряжается игровые сутки</b> (20 минут); если попытка сорвалась не по вашей вине, ждать не нужно.</p><ul class="small" data-v-f965a0d0><li data-v-f965a0d0><b data-v-f965a0d0>«Весы»</b> (Душа демона, 90 с) — спиральная шахта с десятью блейзами с подписанным здоровьем: сундук внизу — стрелять по возрастанию, вверху — по убыванию. Ошибка — провал. Победа — третья форма.</li><li data-v-f965a0d0><b data-v-f965a0d0>«Светофор»</b> (Душа иссушителя, 90 секунд) — 30 блоков вниз своими инструментами, потом задания над хотбаром: двигайся, не двигайся, шифт, прыгни, не прыгай, ударь, не бей; позже цвет врёт и окно короче. Первая ошибка или опоздание — минус 5 секунд, вторая — провал. Нужно 20 верных сигналов, сколько пройдено — не показывается. Победа — четвёртая форма.</li><li data-v-f965a0d0><b data-v-f965a0d0>«Контур»</b> (Чёрная душа) — гонка на вертолёте против четырёх ботов через кольца из частиц; кольцо даёт ускорение на 2 секунды, ускорения копятся. На трассе — провал далеко под платформу и спираль колец; Shift в гонке опускает вниз. Боты летят почти идеально — ошибаться нельзя. Первое место формы не даёт: оно открывает чип «Транспорт» — и ???</li></ul><h3 id="chips" data-v-f965a0d0>Чипы технокрови</h3><p data-v-f965a0d0>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-f965a0d0>чипы</b>. Они встают в <b data-v-f965a0d0>нагрудник Боевого костюма</b>: три гнезда, у «+1» четыре, у «+2» пять. Чипы собирают и улучшают только у <b data-v-f965a0d0>терминала Древней фабрики</b> или в <b data-v-f965a0d0>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-f965a0d0>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-f965a0d0>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 13)),
         createBaseVNode("div", _hoisted_15, [
           (openBlock(), createElementBlock(Fragment, null, renderList(chipGroups, (g) => {
             return createBaseVNode("figure", {
@@ -7421,12 +7447,12 @@ const _sfc_main$3 = {
             ])
           ])
         ]),
-        _cache[23] || (_cache[23] = createStaticVNode('<p class="small muted" data-v-5138aecc>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-5138aecc>Путеводитель</h3><p data-v-5138aecc>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-5138aecc><table data-v-5138aecc><thead data-v-5138aecc><tr data-v-5138aecc><th data-v-5138aecc>Голос</th><th data-v-5138aecc>Какой</th><th data-v-5138aecc>Что знает</th></tr></thead><tbody data-v-5138aecc><tr data-v-5138aecc><td data-v-5138aecc>Путеводитель</td><td data-v-5138aecc>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-5138aecc>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-5138aecc><td data-v-5138aecc>ZorahM-GPT</td><td data-v-5138aecc>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-5138aecc>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-5138aecc><td data-v-5138aecc>Наблюдатель</td><td data-v-5138aecc>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-5138aecc>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-5138aecc>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-5138aecc>Книги</h3><p data-v-5138aecc>Выбрав кровь, игрок получает <b data-v-5138aecc>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-5138aecc>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
+        _cache[23] || (_cache[23] = createStaticVNode('<p class="small muted" data-v-f965a0d0>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-f965a0d0>Путеводитель</h3><p data-v-f965a0d0>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-f965a0d0><table data-v-f965a0d0><thead data-v-f965a0d0><tr data-v-f965a0d0><th data-v-f965a0d0>Голос</th><th data-v-f965a0d0>Какой</th><th data-v-f965a0d0>Что знает</th></tr></thead><tbody data-v-f965a0d0><tr data-v-f965a0d0><td data-v-f965a0d0>Путеводитель</td><td data-v-f965a0d0>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-f965a0d0>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-f965a0d0><td data-v-f965a0d0>ZorahM-GPT</td><td data-v-f965a0d0>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-f965a0d0>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-f965a0d0><td data-v-f965a0d0>Наблюдатель</td><td data-v-f965a0d0>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-f965a0d0>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-f965a0d0>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-f965a0d0>Книги</h3><p data-v-f965a0d0>Выбрав кровь, игрок получает <b data-v-f965a0d0>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-f965a0d0>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
       ]);
     };
   }
 };
-const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-5138aecc"]]);
+const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-f965a0d0"]]);
 const _hoisted_1$2 = { id: "trophies" };
 const _hoisted_2$2 = {
   class: "filters",
