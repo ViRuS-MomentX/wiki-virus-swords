@@ -4,23 +4,23 @@
 .islot-cell .spin-icon { position: relative; z-index: 1;
 }
 
-.patchx[data-v-f94bfcae] { margin: 1em 0 1.6em; padding: 14px 16px 6px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
+.patchx[data-v-d46132ed] { margin: 1em 0 1.6em; padding: 14px 16px 6px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
 }
-.patchx-head[data-v-f94bfcae] { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3em 1em; margin-bottom: .4em;
+.patchx-head[data-v-d46132ed] { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3em 1em; margin-bottom: .4em;
 }
-.patchx-head h3[data-v-f94bfcae] { margin: 0;
+.patchx-head h3[data-v-d46132ed] { margin: 0;
 }
-.patchx-notes[data-v-f94bfcae] { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4px 24px;
+.patchx-notes[data-v-d46132ed] { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4px 24px;
 }
-.patchx-note h4[data-v-f94bfcae] { margin: .6em 0 .3em;
+.patchx-note h4[data-v-d46132ed] { margin: .6em 0 .3em;
 }
-.patchx-note h4 a[data-v-f94bfcae] { color: var(--w1, inherit); text-decoration: none;
+.patchx-note h4 a[data-v-d46132ed] { color: var(--w1, inherit); text-decoration: none;
 }
-.patchx-note h4 a[data-v-f94bfcae]:hover { text-decoration: underline;
+.patchx-note h4 a[data-v-d46132ed]:hover { text-decoration: underline;
 }
-.patchx-note ul[data-v-f94bfcae] { margin: 0 0 .6em; padding-left: 1.1em;
+.patchx-note ul[data-v-d46132ed] { margin: 0 0 .6em; padding-left: 1.1em;
 }
-.patchx-note li[data-v-f94bfcae] { margin: .25em 0; line-height: 1.45;
+.patchx-note li[data-v-d46132ed] { margin: .25em 0; line-height: 1.45;
 }
 
 /* The days are ranges here, not single numbers: wider boxes, the range on one line. */
