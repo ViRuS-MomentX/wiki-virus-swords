@@ -2953,6 +2953,25 @@ const _sfc_main$h = {
   setup(__props) {
     const PATCHES = [
       {
+        name: "Тайны: вторая часть",
+        dates: "22 декабря 2026",
+        notes: [
+          {
+            title: "Тайны",
+            link: "#blood",
+            points: [
+              "Ещё пять тайн: небесной крови, ночной крови пятой формы, технокрови — и две для всех, какой бы ни была ваша кровь. Одну из них можно раскрыть только всем сервером.",
+              "Что они дают и где начинаются — ???"
+            ]
+          },
+          {
+            title: "Созвучие",
+            link: "#blood",
+            points: ["Двое союзников разной крови, если держатся рядом, получают общий дар. У каждой пары он свой: щит, лечение, крылья без падений."]
+          }
+        ]
+      },
+      {
         name: "Тайны",
         dates: "22 декабря 2026",
         notes: [
@@ -3772,7 +3791,7 @@ const _sfc_main$h = {
     };
   }
 };
-const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-579723d7"]]);
+const PatchesSection = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["__scopeId", "data-v-75f0838f"]]);
 const _hoisted_1$g = { id: "rarity" };
 const _hoisted_2$g = { class: "rarities" };
 const _hoisted_3$e = { class: "rhead" };
@@ -4184,7 +4203,7 @@ const _hoisted_38$2 = {
   class: "cv-stats statbars"
 };
 const _hoisted_39$2 = { class: "statbar" };
-const _hoisted_40$1 = {
+const _hoisted_40$2 = {
   class: "statbar-track",
   "aria-hidden": "true"
 };
@@ -4644,7 +4663,7 @@ const _sfc_main$e = {
             current.value.kind === "weapon" ? (openBlock(), createElementBlock("div", _hoisted_38$2, [
               createBaseVNode("div", _hoisted_39$2, [
                 _cache[15] || (_cache[15] = createBaseVNode("span", { class: "statbar-label" }, "Урон", -1)),
-                createBaseVNode("span", _hoisted_40$1, [
+                createBaseVNode("span", _hoisted_40$2, [
                   createBaseVNode("span", {
                     class: "statbar-fill",
                     style: normalizeStyle({ width: `${Math.round(current.value.damage / MAX.damage * 100)}%` })
@@ -5580,7 +5599,7 @@ const _hoisted_37$1 = {
 };
 const _hoisted_38$1 = ["src"];
 const _hoisted_39$1 = { class: "sanctum-body" };
-const _hoisted_40 = { class: "sanctum-info" };
+const _hoisted_40$1 = { class: "sanctum-info" };
 const _hoisted_41 = { class: "kv" };
 const _hoisted_42 = { class: "inline-icons" };
 const _hoisted_43 = ["src"];
@@ -5978,7 +5997,7 @@ const _sfc_main$8 = {
             _cache[33] || (_cache[33] = createBaseVNode("figcaption", null, "Снаружи · разрез · план", -1))
           ]),
           createBaseVNode("div", _hoisted_39$1, [
-            createBaseVNode("div", _hoisted_40, [
+            createBaseVNode("div", _hoisted_40$1, [
               _cache[38] || (_cache[38] = createBaseVNode("div", { class: "sanctum-title" }, [
                 createBaseVNode("h3", null, "Храм джунглей"),
                 createBaseVNode("span", { class: "pill" }, "джунгли")
@@ -7380,49 +7399,60 @@ const _hoisted_11$2 = { class: "tbl forms-table" };
 const _hoisted_12$1 = { scope: "row" };
 const _hoisted_13 = { class: "muted small forms-home" };
 const _hoisted_14 = ["data-label", "innerHTML"];
-const _hoisted_15 = { class: "chipx-groups" };
-const _hoisted_16 = { class: "chipx-strip" };
-const _hoisted_17 = ["title"];
-const _hoisted_18 = ["src", "alt"];
-const _hoisted_19 = { class: "muted small" };
-const _hoisted_20 = { class: "small" };
-const _hoisted_21 = { class: "tbl" };
+const _hoisted_15 = { class: "tbl" };
+const _hoisted_16 = { class: "chipx-groups" };
+const _hoisted_17 = { class: "chipx-strip" };
+const _hoisted_18 = ["title"];
+const _hoisted_19 = ["src", "alt"];
+const _hoisted_20 = { class: "muted small" };
+const _hoisted_21 = { class: "small" };
 const _hoisted_22 = { class: "tbl" };
-const _hoisted_23 = { class: "chipx-kinds" };
-const _hoisted_24 = { scope: "row" };
-const _hoisted_25 = ["src"];
-const _hoisted_26 = { class: "chipx-gcol" };
-const _hoisted_27 = { class: "chipx-span" };
-const _hoisted_28 = { class: "chipx-what" };
-const _hoisted_29 = { class: "chipx-abilities" };
-const _hoisted_30 = ["src"];
-const _hoisted_31 = {
+const _hoisted_23 = { class: "tbl" };
+const _hoisted_24 = { class: "chipx-kinds" };
+const _hoisted_25 = { scope: "row" };
+const _hoisted_26 = ["src"];
+const _hoisted_27 = { class: "chipx-gcol" };
+const _hoisted_28 = { class: "chipx-span" };
+const _hoisted_29 = { class: "chipx-what" };
+const _hoisted_30 = { class: "chipx-abilities" };
+const _hoisted_31 = ["src"];
+const _hoisted_32 = {
   key: 0,
   class: "small"
 };
-const _hoisted_32 = {
+const _hoisted_33 = {
   key: 1,
   class: "small"
 };
-const _hoisted_33 = {
+const _hoisted_34 = {
   key: 2,
   class: "small"
 };
-const _hoisted_34 = {
+const _hoisted_35 = {
   key: 3,
   class: "small"
 };
-const _hoisted_35 = {
+const _hoisted_36 = {
   key: 4,
   class: "small"
 };
-const _hoisted_36 = { class: "tbl" };
-const _hoisted_37 = { scope: "row" };
-const _hoisted_38 = { class: "inline-icons" };
-const _hoisted_39 = ["src"];
+const _hoisted_37 = { class: "tbl" };
+const _hoisted_38 = { scope: "row" };
+const _hoisted_39 = { class: "inline-icons" };
+const _hoisted_40 = ["src"];
 const _sfc_main$3 = {
   __name: "BloodSection",
   setup(__props) {
+    const ACCORDS = [
+      ["Пепельная и небесная", "Горящие крылья", "падение не ранит, удары поджигают"],
+      ["Пепельная и Терра", "Печь и корень", "вне боя раны затягиваются"],
+      ["Пепельная и ночная", "Тлеющая луна", "огонь не ранит, темнота прозрачна"],
+      ["Небесная и Терра", "Роса", "голода нет, раны вне боя затягиваются"],
+      ["Небесная и ночная", "Сумерки", "падение не ранит, темнота прозрачна"],
+      ["Терра и ночная", "Лунный корень", "удары по вам на 10% слабее, с ног почти не сбить, темнота прозрачна"],
+      ["Технокровь с любой другой", "Общий контур", "щит на 5 ударов, каждый слабее на 30%; складывается снова через 45 секунд"],
+      ["Бездна с любой, кроме технокрови", "Одна тень на двоих", "15% урона по одному принимает на себя другой"]
+    ];
     const colourOf = (id) => {
       var _a;
       return ((_a = data.blood.find((b) => b.id === id)) == null ? void 0 : _a.colour) ?? "#888";
@@ -7545,7 +7575,7 @@ const _sfc_main$3 = {
           ])]),
           _: 1
         }),
-        _cache[15] || (_cache[15] = createStaticVNode("<h3 data-v-f965a0d0>Клинки крови</h3><p data-v-f965a0d0>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-f965a0d0>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-f965a0d0>четвёртой форме</b>; корона Терра крови — <b data-v-f965a0d0>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-f965a0d0>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-f965a0d0>две короны</b>: <b data-v-f965a0d0>Незер Прайм</b> — с четвёртой формы, <b data-v-f965a0d0>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
+        _cache[16] || (_cache[16] = createStaticVNode("<h3 data-v-e1af3ae0>Клинки крови</h3><p data-v-e1af3ae0>Величайшие клинки привязаны к крови: в чужих руках они не работают. <b data-v-e1af3ae0>Короны</b> — Истинный Экскалибур и Антихрист — отвечают только крови в <b data-v-e1af3ae0>четвёртой форме</b>; корона Терра крови — <b data-v-e1af3ae0>Целестиал</b>, вместе с Архитектором он отвечает только <b data-v-e1af3ae0>пятой</b> форме (Энигма — великий клинок Терра крови с третьей формы, не корона). У пепельной крови <b data-v-e1af3ae0>две короны</b>: <b data-v-e1af3ae0>Незер Прайм</b> — с четвёртой формы, <b data-v-e1af3ae0>Люцифер</b> — уже с третьей. Все-Чёрный отвечает только крови бездны.</p>", 2)),
         createBaseVNode("div", _hoisted_2$3, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(data).blood, (b) => {
             return openBlock(), createElementBlock("article", {
@@ -7645,16 +7675,41 @@ const _sfc_main$3 = {
           ]),
           _cache[6] || (_cache[6] = createBaseVNode("p", { class: "small muted" }, "Сменить кровь (снова с 1-й формы) можно у алтаря святилища новой крови за 20 его осколков — кроме ночной, бездны и техноорганической.", -1))
         ]),
-        _cache[16] || (_cache[16] = createStaticVNode('<p data-v-f965a0d0><b data-v-f965a0d0>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-f965a0d0><b data-v-f965a0d0>Крылья</b> растут не от формы, а от <b data-v-f965a0d0>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, Доспех Зенита — золотые, Сумеречный доспех — лиловые, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — не крылья, а объёмные паучьи лапы Целестиала (они крепятся к шлему и поворачиваются вместе с головой): у Демонического доспеха — багрово-чёрные. Крылья рисуются вместе с нагрудником, как элитры, и двигаются вместе с телом, как быстро ни крути камеру: стоя они сложены за спиной, в полёте раскрыты. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-f965a0d0>С <b data-v-f965a0d0>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-f965a0d0>Четвёртая форма</b> открывает корону крови и свой <b data-v-f965a0d0>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-f965a0d0>«Четвёртая форма»</a>.</p><h3 data-v-f965a0d0>Дерево родословных</h3>', 4)),
-        createVNode(_sfc_main$4),
-        _cache[17] || (_cache[17] = createStaticVNode('<p class="small muted" data-v-f965a0d0>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-f965a0d0><b data-v-f965a0d0>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-f965a0d0>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-f965a0d0>короны своей крови</b> (у пепельной — из Незер Прайма или Люцифера) и <b data-v-f965a0d0>Чёрной души</b> у алтаря <b data-v-f965a0d0>своего</b> храма — и храм за это <b data-v-f965a0d0>гневается</b>. С носителем бездны <b data-v-f965a0d0>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-f965a0d0>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-f965a0d0><b data-v-f965a0d0>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-f965a0d0>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-f965a0d0>Энцефало-клинок</b>, а затем в <b data-v-f965a0d0>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-f965a0d0>Алтарь фабрики собирает своей крови <b data-v-f965a0d0>призывные машины</b>: медного голема, малого Перцептрона и Сборочный купол. В строю одновременно — не больше 10 медных големов и <b data-v-f965a0d0>один</b> малый Перцептрон: в его рецепте — <b data-v-f965a0d0>Ядро Перцептрона</b>, и он в полный рост — 200 здоровья, луч, ракеты и дуги, как у настоящего, только слабее. Медного голема и малого Перцептрона — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-f965a0d0>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-f965a0d0><b data-v-f965a0d0>Медные шахтёры — прокат.</b> Шахтёров больше не делают из големов: девять медных големов принадлежат цеху фабрики — <b data-v-f965a0d0>Рудному конвейеру</b> (второй механизм фабрики, см. «Святилища»). У автоматона <b data-v-f965a0d0>Бригадира</b> шахтёра берут в прокат: <b data-v-f965a0d0>24 древние детали на 3 игровых суток</b> (час работы сервера), до трёх на игрока, любая кровь; в последние сутки — продление. На экране шахтёра выбирают ресурс (27 видов, с риском и ожидаемым уловом), число рейсов (1, 3, 5 или до конца аренды), длину рейса, порог сумки (100/75/50 %), осторожность, попутную добычу, рацию и журнал — и жмут «Отправить».</p><p class="small" data-v-f965a0d0>Шахтёр сам идёт через двор в <b data-v-f965a0d0>мех-портал</b> и попадает в свой участок <b data-v-f965a0d0>мира шахт</b> (верхний мир или Незер — по ресурсу). Там он копает, как шахтёры всегда копали: видит только открывшуюся руду и роет ходы к глубине, где её больше. Вернувшись, складывает добычу в <b data-v-f965a0d0>ящик выдачи</b> у своего стойла — его открывает только арендатор. Копает он железной неломаемой киркой фабрики или вашей (отдать у Бригадира). В шахте бывают набеги, обвалы и прорывы лавы: разбитый шахтёр теряет добычу рейса, ваша кирка ложится в ящик, а через 3 минуты он снова в стойле. Прежние шахтёры при обновлении сняты: их кирки и сумки вернулись владельцам.</p><h3 id="suit" data-v-f965a0d0>Боевой костюм</h3><p data-v-f965a0d0>Броня технокрови, только у терминала фабрики (экран «Костюм» в «Технокрови»). Со второй формы — <b data-v-f965a0d0>16 деталей за элемент</b> (как железная); «+1» с третьей — <b data-v-f965a0d0>32</b> за элемент (как алмазная); «+2» с четвёртой — <b data-v-f965a0d0>64</b> (как незеритовая). Прочность каждого элемента <b data-v-f965a0d0>вдвое выше</b>, чем у брони того же материала. Весь комплект даёт <b data-v-f965a0d0>двойной прыжок</b>: в воздухе ещё раз нажмите прыжок — из-под подошв бьёт огонь реактивных сапог. <b data-v-f965a0d0>Чипы стоят в нагруднике</b>: три гнезда, у «+1» четыре, у «+2» пять. Костюм не зачаровывается и не чинится наковальней; он изнашивается, но не ломается — на нуле элемент отключён и тускнеет с красным знаком. Ремонт — у терминала: не дороже половины вложенного в элемент. Чужую кровь костюм бьёт током.</p><h3 id="sims" data-v-f965a0d0>Симуляции</h3><p data-v-f965a0d0>Открываются победой в рейде фабрики <b data-v-f965a0d0>III</b> уровня; каждая попытка тратит <b data-v-f965a0d0>Био-плату</b> — её даёт каждая победа в рейде III уровня, любой крови. Внутри — отдельный мир, пустой инвентарь и режим приключения; ваши вещи сохраняются и возвращаются при любом исходе. Награда — детали и +2 за каждую оставшуюся секунду. После запуска симуляция <b data-v-f965a0d0>перезаряжается игровые сутки</b> (20 минут); если попытка сорвалась не по вашей вине, ждать не нужно.</p><ul class="small" data-v-f965a0d0><li data-v-f965a0d0><b data-v-f965a0d0>«Весы»</b> (Душа демона, 90 с) — спиральная шахта с десятью блейзами с подписанным здоровьем: сундук внизу — стрелять по возрастанию, вверху — по убыванию. Ошибка — провал. Победа — третья форма.</li><li data-v-f965a0d0><b data-v-f965a0d0>«Светофор»</b> (Душа иссушителя, 90 секунд) — 30 блоков вниз своими инструментами, потом задания над хотбаром: двигайся, не двигайся, шифт, прыгни, не прыгай, ударь, не бей; позже цвет врёт и окно короче. Первая ошибка или опоздание — минус 5 секунд, вторая — провал. Нужно 20 верных сигналов, сколько пройдено — не показывается. Победа — четвёртая форма.</li><li data-v-f965a0d0><b data-v-f965a0d0>«Контур»</b> (Чёрная душа) — гонка на вертолёте против четырёх ботов через кольца из частиц; кольцо даёт ускорение на 2 секунды, ускорения копятся. На трассе — провал далеко под платформу и спираль колец; Shift в гонке опускает вниз. Боты летят почти идеально — ошибаться нельзя. Первое место формы не даёт: оно открывает чип «Транспорт» — и ???</li></ul><h3 id="chips" data-v-f965a0d0>Чипы технокрови</h3><p data-v-f965a0d0>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-f965a0d0>чипы</b>. Они встают в <b data-v-f965a0d0>нагрудник Боевого костюма</b>: три гнезда, у «+1» четыре, у «+2» пять. Чипы собирают и улучшают только у <b data-v-f965a0d0>терминала Древней фабрики</b> или в <b data-v-f965a0d0>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-f965a0d0>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-f965a0d0>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 13)),
+        _cache[17] || (_cache[17] = createStaticVNode('<p data-v-e1af3ae0><b data-v-e1af3ae0>Огонь не берёт своё.</b> Брошенные в лаву или огонь клинки пепельной крови и адские материалы не сгорают.</p><p data-v-e1af3ae0><b data-v-e1af3ae0>Крылья</b> растут не от формы, а от <b data-v-e1af3ae0>полного комплекта брони</b>: наденьте все четыре части — и за спиной раскроются крылья. Расплавленный доспех — солнечные, доспех паладина — светлые небесные, Доспех Зенита — золотые, Сумеречный доспех — лиловые, доспех Короля ночи — небесные, Терра-доспех — зелёные крылья мудреца, Целестиальный доспех — не крылья, а объёмные паучьи лапы Целестиала (они крепятся к шлему и поворачиваются вместе с головой): у Демонического доспеха — багрово-чёрные. Крылья рисуются вместе с нагрудником, как элитры, и двигаются вместе с телом, как быстро ни крути камеру: стоя они сложены за спиной, в полёте раскрыты. Снимите одну часть — крылья пропадут. Полёт небесной и ночной небесной крови от крыльев не зависит.</p><p data-v-e1af3ae0>С <b data-v-e1af3ae0>третьей формы</b> клинки своей крови бьют сильнее. <b data-v-e1af3ae0>Четвёртая форма</b> открывает корону крови и свой <b data-v-e1af3ae0>дар</b>: он просыпается сам, когда нужен, и потом отдыхает 10 минут. Как дойти до неё — в разделе <a href="#fourth" data-v-e1af3ae0>«Четвёртая форма»</a>.</p><h3 data-v-e1af3ae0>Созвучие</h3><p data-v-e1af3ae0>Два союзника (один клан или одно святилище) <b data-v-e1af3ae0>разной крови</b> простояли в 8 блоках друг от друга 10 секунд — и оба получают общий дар. Он держится, пока между ними не больше 14 блоков. У каждого созвучие одно — с ближайшим.</p>', 5)),
         createBaseVNode("div", _hoisted_15, [
+          createBaseVNode("table", null, [
+            _cache[7] || (_cache[7] = createBaseVNode("thead", null, [
+              createBaseVNode("tr", null, [
+                createBaseVNode("th", null, "Кто с кем"),
+                createBaseVNode("th", null, "Дар"),
+                createBaseVNode("th", null, "Что даёт")
+              ])
+            ], -1)),
+            createBaseVNode("tbody", null, [
+              (openBlock(), createElementBlock(Fragment, null, renderList(ACCORDS, (r) => {
+                return createBaseVNode("tr", {
+                  key: r[1]
+                }, [
+                  createBaseVNode("td", null, toDisplayString(r[0]), 1),
+                  createBaseVNode("td", null, [
+                    createBaseVNode("b", null, toDisplayString(r[1]), 1)
+                  ]),
+                  createBaseVNode("td", null, toDisplayString(r[2]), 1)
+                ]);
+              }), 64))
+            ])
+          ])
+        ]),
+        _cache[18] || (_cache[18] = createBaseVNode("h3", null, "Дерево родословных", -1)),
+        createVNode(_sfc_main$4),
+        _cache[19] || (_cache[19] = createStaticVNode('<p class="small muted" data-v-e1af3ae0>Сменить кровь можно у алтаря её святилища — кроме ночной, бездны и техноорганической.</p><p data-v-e1af3ae0><b data-v-e1af3ae0>Кровь бездны</b> не выбирают и не покупают. Её получает тот, кто выковал <b data-v-e1af3ae0>Все-Чёрный</b>: в тот же миг кровь меняется на бездну — навсегда. У бездны нет форм, подвигов и испытаний. Выковать Все-Чёрный можно из <b data-v-e1af3ae0>короны своей крови</b> (у пепельной — из Незер Прайма или Люцифера) и <b data-v-e1af3ae0>Чёрной души</b> у алтаря <b data-v-e1af3ae0>своего</b> храма — и храм за это <b data-v-e1af3ae0>гневается</b>. С носителем бездны <b data-v-e1af3ae0>жители не торгуют</b>: завидев его, они в панике разбегаются, а <b data-v-e1af3ae0>железные големы и нейтральные мобы</b> — волки, пчёлы, медведи, эндермены, пиглины и другие — нападают сами.</p><p data-v-e1af3ae0><b data-v-e1af3ae0>Техноорганическую кровь</b> принимают на терминале Древней фабрики. Вместе с ней вы получаете <b data-v-e1af3ae0>Энцефало-меч</b>: он сам растёт вместе с кровью — в <b data-v-e1af3ae0>Энцефало-клинок</b>, а затем в <b data-v-e1af3ae0>Антихрист</b> — и возвращается к вам после смерти.</p><p class="small" data-v-e1af3ae0>Алтарь фабрики собирает своей крови <b data-v-e1af3ae0>призывные машины</b>: медного голема, малого Перцептрона и Сборочный купол. В строю одновременно — не больше 10 медных големов и <b data-v-e1af3ae0>один</b> малый Перцептрон: в его рецепте — <b data-v-e1af3ae0>Ядро Перцептрона</b>, и он в полный рост — 200 здоровья, луч, ракеты и дуги, как у настоящего, только слабее. Медного голема и малого Перцептрона — а когда терминал их откроет, и Улучшенный крикун с Материальным разрушителем — продаёт <b data-v-e1af3ae0>Портативный терминал</b>, где угодно; купол — только на фабрике.</p><p class="small" data-v-e1af3ae0><b data-v-e1af3ae0>Медные шахтёры — прокат.</b> Шахтёров больше не делают из големов: девять медных големов принадлежат цеху фабрики — <b data-v-e1af3ae0>Рудному конвейеру</b> (второй механизм фабрики, см. «Святилища»). У автоматона <b data-v-e1af3ae0>Бригадира</b> шахтёра берут в прокат: <b data-v-e1af3ae0>24 древние детали на 3 игровых суток</b> (час работы сервера), до трёх на игрока, любая кровь; в последние сутки — продление. На экране шахтёра выбирают ресурс (27 видов, с риском и ожидаемым уловом), число рейсов (1, 3, 5 или до конца аренды), длину рейса, порог сумки (100/75/50 %), осторожность, попутную добычу, рацию и журнал — и жмут «Отправить».</p><p class="small" data-v-e1af3ae0>Шахтёр сам идёт через двор в <b data-v-e1af3ae0>мех-портал</b> и попадает в свой участок <b data-v-e1af3ae0>мира шахт</b> (верхний мир или Незер — по ресурсу). Там он копает, как шахтёры всегда копали: видит только открывшуюся руду и роет ходы к глубине, где её больше. Вернувшись, складывает добычу в <b data-v-e1af3ae0>ящик выдачи</b> у своего стойла — его открывает только арендатор. Копает он железной неломаемой киркой фабрики или вашей (отдать у Бригадира). В шахте бывают набеги, обвалы и прорывы лавы: разбитый шахтёр теряет добычу рейса, ваша кирка ложится в ящик, а через 3 минуты он снова в стойле. Прежние шахтёры при обновлении сняты: их кирки и сумки вернулись владельцам.</p><h3 id="suit" data-v-e1af3ae0>Боевой костюм</h3><p data-v-e1af3ae0>Броня технокрови, только у терминала фабрики (экран «Костюм» в «Технокрови»). Со второй формы — <b data-v-e1af3ae0>16 деталей за элемент</b> (как железная); «+1» с третьей — <b data-v-e1af3ae0>32</b> за элемент (как алмазная); «+2» с четвёртой — <b data-v-e1af3ae0>64</b> (как незеритовая). Прочность каждого элемента <b data-v-e1af3ae0>вдвое выше</b>, чем у брони того же материала. Весь комплект даёт <b data-v-e1af3ae0>двойной прыжок</b>: в воздухе ещё раз нажмите прыжок — из-под подошв бьёт огонь реактивных сапог. <b data-v-e1af3ae0>Чипы стоят в нагруднике</b>: три гнезда, у «+1» четыре, у «+2» пять. Костюм не зачаровывается и не чинится наковальней; он изнашивается, но не ломается — на нуле элемент отключён и тускнеет с красным знаком. Ремонт — у терминала: не дороже половины вложенного в элемент. Чужую кровь костюм бьёт током.</p><h3 id="sims" data-v-e1af3ae0>Симуляции</h3><p data-v-e1af3ae0>Открываются победой в рейде фабрики <b data-v-e1af3ae0>III</b> уровня; каждая попытка тратит <b data-v-e1af3ae0>Био-плату</b> — её даёт каждая победа в рейде III уровня, любой крови. Внутри — отдельный мир, пустой инвентарь и режим приключения; ваши вещи сохраняются и возвращаются при любом исходе. Награда — детали и +2 за каждую оставшуюся секунду. После запуска симуляция <b data-v-e1af3ae0>перезаряжается игровые сутки</b> (20 минут); если попытка сорвалась не по вашей вине, ждать не нужно.</p><ul class="small" data-v-e1af3ae0><li data-v-e1af3ae0><b data-v-e1af3ae0>«Весы»</b> (Душа демона, 90 с) — спиральная шахта с десятью блейзами с подписанным здоровьем: сундук внизу — стрелять по возрастанию, вверху — по убыванию. Ошибка — провал. Победа — третья форма.</li><li data-v-e1af3ae0><b data-v-e1af3ae0>«Светофор»</b> (Душа иссушителя, 90 секунд) — 30 блоков вниз своими инструментами, потом задания над хотбаром: двигайся, не двигайся, шифт, прыгни, не прыгай, ударь, не бей; позже цвет врёт и окно короче. Первая ошибка или опоздание — минус 5 секунд, вторая — провал. Нужно 20 верных сигналов, сколько пройдено — не показывается. Победа — четвёртая форма.</li><li data-v-e1af3ae0><b data-v-e1af3ae0>«Контур»</b> (Чёрная душа) — гонка на вертолёте против четырёх ботов через кольца из частиц; кольцо даёт ускорение на 2 секунды, ускорения копятся. На трассе — провал далеко под платформу и спираль колец; Shift в гонке опускает вниз. Боты летят почти идеально — ошибаться нельзя. Первое место формы не даёт: оно открывает чип «Транспорт» — и ???</li></ul><h3 id="chips" data-v-e1af3ae0>Чипы технокрови</h3><p data-v-e1af3ae0>Сама техноорганическая кровь больше ничего не даёт — у неё <b data-v-e1af3ae0>чипы</b>. Они встают в <b data-v-e1af3ae0>нагрудник Боевого костюма</b>: три гнезда, у «+1» четыре, у «+2» пять. Чипы собирают и улучшают только у <b data-v-e1af3ae0>терминала Древней фабрики</b> или в <b data-v-e1af3ae0>Портативном терминале</b> — кнопка «Чипы»; новый чип выходит своей первой редкостью. <b data-v-e1af3ae0>Вставить</b> — ПКМ чипом в руке, где угодно; <b data-v-e1af3ae0>Shift + ПКМ</b> чипом — гнёзда: клик по чипу снимает его. Улучшают только вставленный чип — у терминала, ЛКМ по нему в гнезде.</p>', 13)),
+        createBaseVNode("div", _hoisted_16, [
           (openBlock(), createElementBlock(Fragment, null, renderList(chipGroups, (g) => {
             return createBaseVNode("figure", {
               key: g.kind,
               class: "chipx-group"
             }, [
-              createBaseVNode("div", _hoisted_16, [
+              createBaseVNode("div", _hoisted_17, [
                 (openBlock(), createElementBlock(Fragment, null, renderList(RARITIES, (r) => {
                   return createBaseVNode("span", {
                     key: r.id,
@@ -7666,25 +7721,25 @@ const _sfc_main$3 = {
                       src: chipPic(g.kind, r.id),
                       alt: `${g.title}, ${r.title}`,
                       class: "chipx-pic"
-                    }, null, 8, _hoisted_18)) : createCommentVNode("", true)
-                  ], 8, _hoisted_17);
+                    }, null, 8, _hoisted_19)) : createCommentVNode("", true)
+                  ], 8, _hoisted_18);
                 }), 64))
               ]),
               createBaseVNode("figcaption", null, [
                 createBaseVNode("b", null, toDisplayString(g.title), 1),
-                _cache[7] || (_cache[7] = createTextVNode()),
-                createBaseVNode("span", _hoisted_19, "— " + toDisplayString(g.note) + ": все чипы группы выглядят одинаково, с редкостью меняется только фон", 1)
+                _cache[8] || (_cache[8] = createTextVNode()),
+                createBaseVNode("span", _hoisted_20, "— " + toDisplayString(g.note) + ": все чипы группы выглядят одинаково, с редкостью меняется только фон", 1)
               ])
             ]);
           }), 64))
         ]),
-        _cache[18] || (_cache[18] = createBaseVNode("p", { class: "small" }, [
+        _cache[20] || (_cache[20] = createBaseVNode("p", { class: "small" }, [
           createTextVNode("Два одинаковых чипа не встают: необычное и эпическое здоровье вместе — нельзя, броня и здоровье — можно. "),
           createBaseVNode("b", null, "Способность — только одна."),
           createTextVNode(" Снятый чип забирает своё сразу: дрон улетает, лодка исчезает.")
         ], -1)),
-        createBaseVNode("p", _hoisted_20, [
-          _cache[8] || (_cache[8] = createTextVNode("Редкости — ", -1)),
+        createBaseVNode("p", _hoisted_21, [
+          _cache[9] || (_cache[9] = createTextVNode("Редкости — ", -1)),
           (openBlock(), createElementBlock(Fragment, null, renderList(RARITIES, (r, i) => {
             return createBaseVNode("span", {
               key: r.id
@@ -7695,11 +7750,11 @@ const _sfc_main$3 = {
               createTextVNode(toDisplayString(i + 1 === RARITIES.length ? "" : ", "), 1)
             ]);
           }), 64)),
-          _cache[9] || (_cache[9] = createTextVNode(". Каждая следующая вдвое дороже предыдущей; улучшение до редкости стоит столько же, сколько чип этой редкости. Детали — древние детали фабрики.", -1))
+          _cache[10] || (_cache[10] = createTextVNode(". Каждая следующая вдвое дороже предыдущей; улучшение до редкости стоит столько же, сколько чип этой редкости. Детали — древние детали фабрики.", -1))
         ]),
-        createBaseVNode("div", _hoisted_21, [
+        createBaseVNode("div", _hoisted_22, [
           createBaseVNode("table", null, [
-            _cache[10] || (_cache[10] = createBaseVNode("thead", null, [
+            _cache[11] || (_cache[11] = createBaseVNode("thead", null, [
               createBaseVNode("tr", null, [
                 createBaseVNode("th", null, "Редкость"),
                 createBaseVNode("th", null, "Атака"),
@@ -7724,9 +7779,9 @@ const _sfc_main$3 = {
             ])
           ])
         ]),
-        createBaseVNode("div", _hoisted_22, [
-          createBaseVNode("table", _hoisted_23, [
-            _cache[11] || (_cache[11] = createBaseVNode("thead", null, [
+        createBaseVNode("div", _hoisted_23, [
+          createBaseVNode("table", _hoisted_24, [
+            _cache[12] || (_cache[12] = createBaseVNode("thead", null, [
               createBaseVNode("tr", null, [
                 createBaseVNode("th", null, "Чип"),
                 createBaseVNode("th", { class: "chipx-gcol" }, "Группа"),
@@ -7739,25 +7794,25 @@ const _sfc_main$3 = {
                 return openBlock(), createElementBlock("tr", {
                   key: k.kind
                 }, [
-                  createBaseVNode("th", _hoisted_24, [
+                  createBaseVNode("th", _hoisted_25, [
                     k.pic ? (openBlock(), createElementBlock("img", {
                       key: 0,
                       src: k.pic,
                       alt: "",
                       class: "chipx-pic chipx-small"
-                    }, null, 8, _hoisted_25)) : createCommentVNode("", true),
+                    }, null, 8, _hoisted_26)) : createCommentVNode("", true),
                     createTextVNode(toDisplayString(k.name), 1)
                   ]),
-                  createBaseVNode("td", _hoisted_26, toDisplayString(k.group), 1),
-                  createBaseVNode("td", _hoisted_27, toDisplayString(k.span), 1),
-                  createBaseVNode("td", _hoisted_28, toDisplayString(k.what), 1)
+                  createBaseVNode("td", _hoisted_27, toDisplayString(k.group), 1),
+                  createBaseVNode("td", _hoisted_28, toDisplayString(k.span), 1),
+                  createBaseVNode("td", _hoisted_29, toDisplayString(k.what), 1)
                 ]);
               }), 128))
             ])
           ])
         ]),
-        _cache[19] || (_cache[19] = createBaseVNode("p", { class: "small muted" }, "Огонь и молния срабатывают от удара в ближнем бою; удары способностей их не будят.", -1)),
-        createBaseVNode("div", _hoisted_29, [
+        _cache[21] || (_cache[21] = createBaseVNode("p", { class: "small muted" }, "Огонь и молния срабатывают от удара в ближнем бою; удары способностей их не будят.", -1)),
+        createBaseVNode("div", _hoisted_30, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(abilityChips), (c) => {
             return openBlock(), createElementBlock("article", {
               key: c.kind,
@@ -7768,29 +7823,29 @@ const _sfc_main$3 = {
                 src: c.pic,
                 alt: "",
                 class: "chipx-pic"
-              }, null, 8, _hoisted_30)) : createCommentVNode("", true),
+              }, null, 8, _hoisted_31)) : createCommentVNode("", true),
               createBaseVNode("div", null, [
                 createBaseVNode("h4", null, toDisplayString(c.name), 1),
-                c.kind === "boots" ? (openBlock(), createElementBlock("p", _hoisted_31, "Улучшают двойной прыжок Боевого костюма до полёта: прыгните, в воздухе нажмите прыжок ещё раз и держите — из-под ног бьёт огонь, сапоги поднимают, разгоняясь до 10 блоков/с, WASD ведут. Тяга — 2,5 секунды (у легендарных — 4); тратится, только пока сапоги работают, и заряжается всё остальное время. Шкала — над хотбаром.")) : c.kind === "drone" ? (openBlock(), createElementBlock("p", _hoisted_32, "Квадрокоптер над левым плечом. Раз в 8 секунд возвращает деление голода, раз в 1,5 секунды бьёт красным лазером ближайшего враждебного моба в 10 блоках — 3 урона (легендарный — 5). Убить его нельзя.")) : c.kind === "transport" ? (openBlock(), createElementBlock("p", _hoisted_33, [..._cache[12] || (_cache[12] = [
+                c.kind === "boots" ? (openBlock(), createElementBlock("p", _hoisted_32, "Улучшают двойной прыжок Боевого костюма до полёта: прыгните, в воздухе нажмите прыжок ещё раз и держите — из-под ног бьёт огонь, сапоги поднимают, разгоняясь до 10 блоков/с, WASD ведут. Тяга — 2,5 секунды (у легендарных — 4); тратится, только пока сапоги работают, и заряжается всё остальное время. Шкала — над хотбаром.")) : c.kind === "drone" ? (openBlock(), createElementBlock("p", _hoisted_33, "Квадрокоптер над левым плечом. Раз в 8 секунд возвращает деление голода, раз в 1,5 секунды бьёт красным лазером ближайшего враждебного моба в 10 блоках — 3 урона (легендарный — 5). Убить его нельзя.")) : c.kind === "transport" ? (openBlock(), createElementBlock("p", _hoisted_34, [..._cache[13] || (_cache[13] = [
                   createTextVNode("Пустой рукой держите ПКМ ", -1),
                   createBaseVNode("b", null, "4 секунды", -1),
                   createTextVNode(", глядя куда угодно, — внизу заполняется шкала. Прилетает дрон, на поводке у него двухместная лодка. Первый севший — пилот, второй — пассажир. Пилот летит туда, куда смотрит: W — вперёд, S — назад, A/D — вбок, пробел — вверх; вдвое быстрее счастливого гаста. ", -1),
                   createBaseVNode("b", null, "Shift", -1),
                   createTextVNode(" — выйти где угодно: высоко над землёй вы медленно падаете и приземляетесь без урона. Дрон всегда висит над лодкой, кто бы ей ни правил. Лодка исчезает, если снять чип или выйти из игры.", -1)
-                ])])) : c.kind === "stasis" ? (openBlock(), createElementBlock("p", _hoisted_34, [..._cache[13] || (_cache[13] = [
+                ])])) : c.kind === "stasis" ? (openBlock(), createElementBlock("p", _hoisted_35, [..._cache[14] || (_cache[14] = [
                   createTextVNode("Как стазис-модуль из Dead Space 2. Пустой рукой держите ПКМ ", -1),
                   createBaseVNode("b", null, "2 секунды", -1),
                   createTextVNode(", глядя куда угодно, даже в небо; над хотбаром заполняется шкала. Из руки летит сгусток туда, куда вы смотрите, и лопается о блок или врага: все враги рядом почти замирают — 3 секунды у редкого, 4 у эпического, 5,5 у легендарного. ", -1),
                   createBaseVNode("b", null, "Перезарядки нет", -1),
                   createTextVNode(": держите дальше — следующий сгусток через 2 секунды.", -1)
-                ])])) : (openBlock(), createElementBlock("p", _hoisted_35, "Чип защиты: его можно носить вместе со способностью. Каждая N-я атака по вам — удар или снаряд — проходит насквозь: ни урона, ни отбрасывания. Необычный чип — каждая 5-я, редкий — 4-я, эпический — 3-я, легендарный — 2-я."))
+                ])])) : (openBlock(), createElementBlock("p", _hoisted_36, "Чип защиты: его можно носить вместе со способностью. Каждая N-я атака по вам — удар или снаряд — проходит насквозь: ни урона, ни отбрасывания. Необычный чип — каждая 5-я, редкий — 4-я, эпический — 3-я, легендарный — 2-я."))
               ])
             ]);
           }), 128))
         ]),
-        _cache[20] || (_cache[20] = createBaseVNode("p", { class: "small muted" }, "Легендарная способность, собранная или улучшенная, требует ещё и незеритовый слиток. Транспорт бывает только легендарным.", -1)),
-        _cache[21] || (_cache[21] = createBaseVNode("h3", { id: "titles" }, "Звания", -1)),
-        _cache[22] || (_cache[22] = createBaseVNode("p", null, [
+        _cache[22] || (_cache[22] = createBaseVNode("p", { class: "small muted" }, "Легендарная способность, собранная или улучшенная, требует ещё и незеритовый слиток. Транспорт бывает только легендарным.", -1)),
+        _cache[23] || (_cache[23] = createBaseVNode("h3", { id: "titles" }, "Звания", -1)),
+        _cache[24] || (_cache[24] = createBaseVNode("p", null, [
           createTextVNode("Кто прошёл свою кровь до конца — "),
           createBaseVNode("b", null, "последняя форма"),
           createTextVNode(", "),
@@ -7801,9 +7856,9 @@ const _sfc_main$3 = {
           createBaseVNode("i", null, "«ViRuS стал Королём в Чёрном»"),
           createTextVNode(", а звание навсегда встаёт перед ником префиксом и переливается цветами редкостей короны и доспеха.")
         ], -1)),
-        createBaseVNode("div", _hoisted_36, [
+        createBaseVNode("div", _hoisted_37, [
           createBaseVNode("table", null, [
-            _cache[14] || (_cache[14] = createBaseVNode("thead", null, [
+            _cache[15] || (_cache[15] = createBaseVNode("thead", null, [
               createBaseVNode("tr", null, [
                 createBaseVNode("th", null, "Звание"),
                 createBaseVNode("th", null, "Кровь"),
@@ -7817,7 +7872,7 @@ const _sfc_main$3 = {
                 return openBlock(), createElementBlock("tr", {
                   key: t.name
                 }, [
-                  createBaseVNode("th", _hoisted_37, [
+                  createBaseVNode("th", _hoisted_38, [
                     createBaseVNode("span", {
                       class: "btitle",
                       style: normalizeStyle(t.style)
@@ -7829,12 +7884,12 @@ const _sfc_main$3 = {
                     }, null, 8, ["colour"]),
                     createTextVNode(toDisplayString(t.line.title), 1)
                   ]),
-                  createBaseVNode("td", _hoisted_38, [
+                  createBaseVNode("td", _hoisted_39, [
                     t.icon ? (openBlock(), createElementBlock("img", {
                       key: 0,
                       src: t.icon,
                       alt: ""
-                    }, null, 8, _hoisted_39)) : createCommentVNode("", true),
+                    }, null, 8, _hoisted_40)) : createCommentVNode("", true),
                     createTextVNode(toDisplayString((_a = t.item) == null ? void 0 : _a.name), 1)
                   ]),
                   createBaseVNode("td", null, toDisplayString(t.armour), 1)
@@ -7843,12 +7898,12 @@ const _sfc_main$3 = {
             ])
           ])
         ]),
-        _cache[23] || (_cache[23] = createStaticVNode('<p class="small muted" data-v-f965a0d0>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-f965a0d0>Путеводитель</h3><p data-v-f965a0d0>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-f965a0d0><table data-v-f965a0d0><thead data-v-f965a0d0><tr data-v-f965a0d0><th data-v-f965a0d0>Голос</th><th data-v-f965a0d0>Какой</th><th data-v-f965a0d0>Что знает</th></tr></thead><tbody data-v-f965a0d0><tr data-v-f965a0d0><td data-v-f965a0d0>Путеводитель</td><td data-v-f965a0d0>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-f965a0d0>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-f965a0d0><td data-v-f965a0d0>ZorahM-GPT</td><td data-v-f965a0d0>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-f965a0d0>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-f965a0d0><td data-v-f965a0d0>Наблюдатель</td><td data-v-f965a0d0>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-f965a0d0>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-f965a0d0>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-f965a0d0>Книги</h3><p data-v-f965a0d0>Выбрав кровь, игрок получает <b data-v-f965a0d0>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-f965a0d0>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
+        _cache[25] || (_cache[25] = createStaticVNode('<p class="small muted" data-v-e1af3ae0>Последняя форма бездны — сама кровь бездны: форм у неё нет, и доспех ей не нужен — хватает Все-Чёрного. Техноорганической крови тоже хватает формы и Антихриста.</p><h3 data-v-e1af3ae0>Путеводитель</h3><p data-v-e1af3ae0>Сразу после крови выбирается голос, что будет с вами в пути: он даёт советы, рассказывает легенды и отзывается на то, что с вами происходит. Каждая реплика звучит один раз.</p><div class="tbl" data-v-e1af3ae0><table data-v-e1af3ae0><thead data-v-e1af3ae0><tr data-v-e1af3ae0><th data-v-e1af3ae0>Голос</th><th data-v-e1af3ae0>Какой</th><th data-v-e1af3ae0>Что знает</th></tr></thead><tbody data-v-e1af3ae0><tr data-v-e1af3ae0><td data-v-e1af3ae0>Путеводитель</td><td data-v-e1af3ae0>старый хранитель знаний о клинках: тёплый, насмешливый, говорит загадками</td><td data-v-e1af3ae0>все секреты пепельной, небесной и ночной крови и Терра крови; о технокрови — ничего; бездну считает злом и пути к ней не назовёт</td></tr><tr data-v-e1af3ae0><td data-v-e1af3ae0>ZorahM-GPT</td><td data-v-e1af3ae0>разум Древней фабрики: обидчивый, язвительный, драматичный, с комплексом бога; презирает органику и не скрывает своих целей</td><td data-v-e1af3ae0>путь технокрови — точно; формы других кровей — догадками; о бездне наслышан, но считает её слабой</td></tr><tr data-v-e1af3ae0><td data-v-e1af3ae0>Наблюдатель</td><td data-v-e1af3ae0>древний свидетель: торжественный и печальный, рассказывает легенды о Все-Чёрном</td><td data-v-e1af3ae0>о начальных кровях и технокрови — почти ничего; единственный знает путь к крови бездны и все её особенности</td></tr></tbody></table></div><p class="small muted" data-v-e1af3ae0>Кровь бездны всегда слышит Наблюдателя, техноорганическая — ZorahM-GPT: их выбор голоса не касается. Дороги ко всем постройкам — от кузни и храмов до Проклятого замка, Терра-подземелья и Забытого мира — знают все трое и подскажут, пока вы там не побывали.</p><h3 data-v-e1af3ae0>Книги</h3><p data-v-e1af3ae0>Выбрав кровь, игрок получает <b data-v-e1af3ae0>книгу своей крови</b>; сразу за обложкой — «Первые шаги»: чем найти святилище, что даёт первое испытание и какой клинок добыть первым. Оператор сервера получает ещё и <b data-v-e1af3ae0>книгу хранителя</b> — её первые страницы стали панелью с кнопками.</p>', 7))
       ]);
     };
   }
 };
-const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-f965a0d0"]]);
+const BloodSection = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["__scopeId", "data-v-e1af3ae0"]]);
 const _hoisted_1$2 = { id: "trophies" };
 const _hoisted_2$2 = {
   class: "filters",
