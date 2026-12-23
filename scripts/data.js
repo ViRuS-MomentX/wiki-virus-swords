@@ -273,6 +273,9 @@ const chips = {
   fire_epic: "images/other/1e269eeda7.png",
   fire_legendary: "images/other/4e4c143902.png",
   fire_rare: "images/other/8b7450e527.png",
+  fire_resistance_epic: "images/other/4fb40ddf40.png",
+  fire_resistance_legendary: "images/other/76f9cf89ac.png",
+  fire_resistance_rare: "images/other/6972fb7f91.png",
   fire_resistance_uncommon: "images/other/6ee24b1dc9.png",
   fire_uncommon: "images/other/73e0251212.png",
   health_common: "images/other/d109e7c879.png",
@@ -287,7 +290,6 @@ const chips = {
   phasing_legendary: "images/other/76f9cf89ac.png",
   phasing_rare: "images/other/6972fb7f91.png",
   phasing_uncommon: "images/other/6ee24b1dc9.png",
-  poison_resistance_uncommon: "images/other/6ee24b1dc9.png",
   reach_epic: "images/other/1e269eeda7.png",
   reach_legendary: "images/other/4e4c143902.png",
   reach_rare: "images/other/8b7450e527.png",
@@ -298,8 +300,7 @@ const chips = {
   stasis_epic: "images/other/ba7ef9c144.png",
   stasis_legendary: "images/other/e2875ae79f.png",
   stasis_rare: "images/other/4539952dac.png",
-  transport_legendary: "images/other/491eb8e3ba.png",
-  wither_resistance_uncommon: "images/other/6ee24b1dc9.png"
+  transport_legendary: "images/other/491eb8e3ba.png"
 };
 const rarities = [
   {
@@ -730,7 +731,7 @@ const items = [
         trigger: null,
         kind: null,
         rest: null,
-        text: "<span>Первый, кого вы ударите, на 30 секунд становится</span> <span>жертвой: от её руки вы не умрёте.</span>"
+        text: "<span>Первый, кого вы ударите, на 30 секунд становится</span> <span>жертвой: от её руки вы не умрёте, а лечится</span> <span>она на 35% слабее.</span>"
       },
       {
         name: "Затмение",
@@ -2300,7 +2301,7 @@ const items = [
         trigger: "Shift + правый клик",
         kind: "other",
         rest: "60 с",
-        text: "<span>Четыре луча гарды улетают дронами:</span> <span>каждый берёт врага, на цель под взглядом —</span> <span>двое. 8 секунд режут лазером: 1 урон</span> <span>4 раза в секунду, убитого меняют на</span> <span>ближайшего. Потом возвращаются в гарду.</span>"
+        text: "<span>Четыре луча гарды улетают дронами:</span> <span>каждый берёт врага, на цель под взглядом —</span> <span>двое. 8 секунд режут лазером: 1 урон</span> <span>4 раза в секунду (игроку — вдвое меньше),</span> <span>броню не портят, убитого меняют на</span> <span>ближайшего. Потом возвращаются в гарду.</span>"
       }
     ],
     stats: "Урон 15 · Скорость 1.6",
@@ -6720,7 +6721,7 @@ const blood = [
     motto: "Кровь, что видит в темноте. Ночь ей мать, тень — укрытие.",
     perks: [
       "Зажмите ПКМ с мечом, топором или Все-Чёрным: на 10 секунд вы — тень, невидимая и неуязвимая, а враги рядом иссыхают.",
-      "Смертельный удар не убивает, а все, кого коснулась бездна Все-Чёрного, становятся её жертвами: бездна терзает их и взрывает. Раз в 10 минут.",
+      "Смертельный удар не убивает, а будит кровь на 10 секунд: пока она не уснёт, умереть нельзя, а все существа в 48 блоках — её жертвы: бездна терзает их и взрывает. Раз в 10 минут.",
       "Жители не торгуют с вами и в панике разбегаются; железные големы и нейтральные мобы нападают."
     ],
     formless: true,
