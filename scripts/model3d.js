@@ -1,8 +1,11 @@
-import { G as Group, B as Box3, V as Vector3, T as TextureLoader, N as NearestFilter, S as SRGBColorSpace, a as BufferGeometry, F as Float32BufferAttribute, M as Mesh, b as MeshLambertMaterial, D as DoubleSide } from "./three.js";
+import { T as TextureLoader, G as Group, B as Box3, V as Vector3, N as NearestFilter, S as SRGBColorSpace, a as BufferGeometry, F as Float32BufferAttribute, M as Mesh, b as MeshLambertMaterial, D as DoubleSide } from "./three.js";
 import { t } from "./three.js";
-import { d as data } from "./data.js";
-const bundle = data.models || { textures: [], models: {} };
-const hasModel = (id) => !!bundle.models[id];
+let bundle = { textures: [], model: null };
+function use(file) {
+  for (const { tex } of textures.values()) tex.dispose();
+  textures.clear();
+  bundle = file;
+}
 const FRAME = [
   [[1, 1, 0], [-1, 0, 0], [0, -1, 0], [0, 0, -1]],
   [[0, 1, 1], [1, 0, 0], [0, -1, 0], [0, 0, 1]],
@@ -152,9 +155,9 @@ function sprite(model) {
   img.src = entry.src;
   return g;
 }
-function build(id, size = 2.6) {
+function build(size = 2.6) {
   var _a;
-  const model = bundle.models[id];
+  const { model } = bundle;
   if (!model) return null;
   const raw = model.g ? sprite(model) : cuboids(model);
   const inner = new Group();
@@ -201,5 +204,5 @@ export {
   animate,
   build,
   dispose,
-  hasModel
+  use
 };

@@ -1,5 +1,8 @@
-import { d as data } from "./data.js";
-const bundle = data.models || { textures: [], models: {} };
+let bundle = { textures: [], model: null };
+function use(file) {
+  pixels.clear();
+  bundle = file;
+}
 const FRAME = [
   [[1, 1, 0], [-1, 0, 0], [0, -1, 0], [0, 0, -1]],
   [[0, 1, 1], [1, 0, 0], [0, -1, 0], [0, 0, 1]],
@@ -64,9 +67,9 @@ function poser(gui) {
     return q;
   };
 }
-async function build(id, size = 2.6) {
+async function build(size = 2.6) {
   var _a;
-  const model = bundle.models[id];
+  const { model } = bundle;
   if (!model) return null;
   const tex = await Promise.all(model.t.map(pixelsOf));
   const pose = poser((_a = model.d) == null ? void 0 : _a.gui);
@@ -197,5 +200,6 @@ function draw(ctx, w, h, quads, yaw, lift = 0, grow = 1) {
 }
 export {
   build,
-  draw
+  draw,
+  use
 };

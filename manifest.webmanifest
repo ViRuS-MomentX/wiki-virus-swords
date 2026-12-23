@@ -1,13 +1,13 @@
 {
-  "name": "Кодекс VirusSwords",
-  "short_name": "Кодекс",
+  "name": "VirusSwords: вики сервера",
+  "short_name": "VirusSwords",
   "lang": "ru",
-  "description": "Вики плагина VirusSwords: клинки, родословные, святилища и испытания.",
+  "description": "Кровь, клинки, боссы, места и тайны сервера VirusSwords.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#150f1c",
-  "theme_color": "#150f1c",
+  "background_color": "#250705",
+  "theme_color": "#3a0e0a",
   "icons": [
     {
       "src": "assets/icon-192.png",

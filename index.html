@@ -1,59 +1,23 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-field="hall">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#14171b">
-<title>Кодекс VirusSwords</title>
-<meta name="description" content="Энциклопедия плагина VirusSwords для Paper 1.21.11: каталог клинков и материалов с 3D-моделями, кровь и формы, святилища и боссы, испытания, крафт и достижения.">
-<meta name="keywords" content="VirusSwords, Minecraft, Paper, плагин, клинки, святилища, кровь, боссы, вики">
-<meta name="author" content="VirusSwords">
-<meta name="robots" content="index, follow">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:site_name" content="Кодекс VirusSwords">
-<meta property="og:title" content="Кодекс VirusSwords — клинки, кровь и святилища">
-<meta property="og:description" content="Каталог клинков с 3D-моделями, линии крови, святилища, боссы и испытания плагина VirusSwords.">
-<meta property="og:url" content="https://virus-momentx.github.io/wiki-virus-swords/">
-<meta property="og:image" content="https://virus-momentx.github.io/wiki-virus-swords/assets/social.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Кодекс VirusSwords — вики плагина о клинках, крови и святилищах">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="./"><script>{ const b = document.querySelector('base'); b.href = b.href }</script>
+<title>VirusSwords — вики сервера</title>
+<meta name="description" content="Кровь, клинки, боссы, места и тайны сервера VirusSwords. Адрес: 91.218.10.71:25565.">
+<meta property="og:site_name" content="VirusSwords"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="VirusSwords — вики сервера"><meta property="og:description" content="Кровь, клинки, боссы, места и тайны сервера VirusSwords. Адрес: 91.218.10.71:25565."><meta property="og:image" content="https://virus-momentx.github.io/wiki-virus-swords/pictures/hall-s.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://virus-momentx.github.io/wiki-virus-swords/assets/social.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Кодекс VirusSwords","alternateName":"VirusSwords Wiki","url":"https://virus-momentx.github.io/wiki-virus-swords/","inLanguage":"ru","description":"Энциклопедия плагина VirusSwords для Paper 1.21.11: клинки, кровь, святилища, боссы, испытания и достижения."}</script>
 <link rel="canonical" href="https://virus-momentx.github.io/wiki-virus-swords/">
-<meta name="twitter:title" content="Кодекс VirusSwords">
-<meta name="twitter:description" content="Каталог клинков с 3D-моделями, линии крови, святилища, боссы и испытания плагина VirusSwords.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' rx='3' fill='%23150f1c'/%3E%3Cpath fill='%23c9a8ff' d='M12 2h2v2h-1v1h-1v1h-1v1h-1v1H9V7h1V6h1V5h1z'/%3E%3Cpath fill='%23e8dcff' d='M8 8h1v1H8zM7 9h1v1H7zM6 10h1v1H6z'/%3E%3Cpath fill='%23f0b44a' d='M3 9h2v1h1v1h1v2H6v-1H5v-1H4v-1H3zM2 12h2v2H2z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Press+Start+2P&display=swap">
-  <script type="module" crossorigin src="./scripts/wiki.js"></script>
-  <link rel="modulepreload" crossorigin href="./scripts/data.js">
-  <link rel="modulepreload" crossorigin href="./scripts/vue.js">
-  <link rel="stylesheet" crossorigin href="./styles/index.css">
-  <link rel="apple-touch-icon" href="assets/icon-180.png">
-  <link rel="manifest" href="manifest.webmanifest">
-  <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}))</script>
+<link rel="icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+  <script type="module" src="./scripts/index.js"></script>
+  <link rel="modulepreload" href="./scripts/vue.js">
+  <link rel="modulepreload" href="./scripts/codex.js">
+  <link rel="stylesheet" href="./styles/style.css">
 </head>
-<style>
-  /* Until the codex has mounted - a moment on a slow phone - the page is not a blank: Vue replaces all of it. */
-  body { margin: 0; background: #14171b; }
-  .boot { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 14px; color: #ecebe6; }
-  .boot svg { filter: drop-shadow(0 0 18px #e58a4e66); animation: boot-glow 1.6s ease-in-out infinite alternate; }
-  .boot-name { margin: 0; font: 800 1.2rem/1 Unbounded, system-ui, sans-serif; text-transform: uppercase; }
-  .boot-bar { width: 140px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, #e58a4e, transparent) 0 0 / 50% 100% no-repeat, #ffffff14; animation: boot-run 1.1s linear infinite; }
-  @keyframes boot-run { from { background-position: -100% 0, 0 0 } to { background-position: 200% 0, 0 0 } }
-  @keyframes boot-glow { to { filter: drop-shadow(0 0 28px #e58a4eaa); } }
-  @media (prefers-reduced-motion: reduce) { .boot svg, .boot-bar { animation: none; } }
-</style>
 <body>
-<div id="app"><div class="boot" role="status" aria-label="Кодекс открывается">
-  <svg viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges" aria-hidden="true"><path fill="#c9a8ff" d="M12 2h2v2h-1v1h-1v1h-1v1h-1v1H9V7h1V6h1V5h1z"/><path fill="#e8dcff" d="M8 8h1v1H8zM7 9h1v1H7zM6 10h1v1H6z"/><path fill="#f0b44a" d="M3 9h2v1h1v1h1v2H6v-1H5v-1H4v-1H3zM2 12h2v2H2z"/></svg>
-  <p class="boot-name">Кодекс VirusSwords</p><span class="boot-bar" aria-hidden="true"></span>
-</div></div>
-<noscript><p style="font:16px/1.5 system-ui,sans-serif;color:#ecebe6;background:#14171b;padding:24px;margin:0">Кодексу VirusSwords нужен JavaScript: включите его, чтобы открыть каталог, фильтры и 3D-модели.</p></noscript>
+<div id="app"><!--[--><a class="skip" href="#main">К содержанию</a><header class="over top"><a class="brand" href="./" aria-current="page">VirusSwords</a><nav class="rod" aria-label="Разделы"><!--[--><a href="start/" data-field="green" class="pennant"><span>Начало</span></a><a href="blood/" data-field="blood-ember" class="pennant"><span>Кровь</span></a><a href="catalog/" data-field="walnut" class="pennant"><span>Каталог</span></a><a href="forge/" data-field="copper" class="pennant"><span>Кузница</span></a><a href="world/" data-field="slate" class="pennant"><span>Мир</span></a><a href="bosses/" data-field="crimson" class="pennant"><span>Боссы</span></a><a href="secrets/" data-field="ink" class="pennant"><span>Тайны</span></a><a href="trophies/" data-field="gold" class="pennant"><span>Трофеи</span></a><a href="patches/" data-field="stone" class="pennant"><span>Патчи</span></a><!--]--></nav><button class="find" type="button"><svg viewBox="0 0 16 16" width="22" height="22" aria-hidden="true"><path d="M5 1h5v2h2v5h-1v2l4 4-1 1-4-4H8v1H5v-1H3V9H1V5h2V3h2zm0 2v2H3v3h2v2h4V8h2V5H9V3z" fill="currentColor"></path></svg><span>Найти</span></button></header><main id="main" tabindex="-1"><!--[--><div class="hero"><div class="hero-pic"><img src="pictures/hall.webp" srcset="pictures/hall-s.webp 1000w, pictures/hall.webp 2000w" sizes="100vw" alt="Двое игроков со светящимися клинками перед троном Проклятого короля" width="2000" height="1125" fetchpriority="high"><button type="button" class="hero-eye" aria-label="Глаз над троном"></button></div><!----></div><div class="page"><section class="intro"><div><h1>VirusSwords</h1><p class="intro-lead">Сервер, где клинки растут вместе с вами, а кровь решает, кто вы. Здесь всё, что нужно знать, и немного того, о чём лучше догадаться самим.</p></div><div class="intro-act"><button type="button" class="address"><b>91.218.10.71:25565</b><span aria-live="polite">Скопировать адрес</span></button><p class="soft">Minecraft 1.21.11. <a href="start/">Как зайти</a></p></div></section><section class="part"><h2>Что вы хотите узнать?</h2><button type="button" class="ask">Найти клинок, босса или ответ</button><div class="qa"><!--[--><details name="qa"><summary>Как зайти на сервер?</summary><div class="qa-a"><p></p><a href="start/">Вход по шагам</a></div></details><details name="qa"><summary>Какую кровь выбрать?</summary><div class="qa-a"><p></p><a href="blood/">Сравнить кровь</a></div></details><details name="qa"><summary>Где взять первый клинок?</summary><div class="qa-a"><p></p><a href="catalog/">Весь каталог</a></div></details><details name="qa"><summary>Как найти храм?</summary><div class="qa-a"><p></p><a href="forge/bench/">Рецепты компасов</a></div></details><details name="qa"><summary>Как поднять форму крови?</summary><div class="qa-a"><p></p><a href="world/trials/">Про испытания</a></div></details><details name="qa"><summary>Как сделать клинок сильнее?</summary><div class="qa-a"><p></p><a href="forge/">Посчитать заточку</a></div></details><details name="qa"><summary>Где взять Душу демона?</summary><div class="qa-a"><p></p><a href="item/demon_soul/">Страница предмета</a></div></details><details name="qa"><summary>Меня убивает босс. Что делать?</summary><div class="qa-a"><p></p><a href="bosses/">Все боссы и их удары</a></div></details><details name="qa"><summary>Как вызвать рейд пиглинов?</summary><div class="qa-a"><p></p><a href="world/raid/">Как отбиться</a></div></details><details name="qa"><summary>Почему темнеет солнце?</summary><div class="qa-a"><p></p><a href="world/fading/">Что будет дальше</a></div></details><details name="qa"><summary>Как включить маяк на базе?</summary><div class="qa-a"><p></p><a href="forge/beacon/">Усиления маяка</a></div></details><!--]--></div></section><section class="part"><h2>Кровь решает, кто вы</h2><div class="hall"><!--[--><section class="hall-side"><h3 class="hall-title">Выбирают при входе</h3><div class="hall-rod"><!--[--><a href="blood/ember/" class="banner" data-field="blood-ember"><img class="pixel" src="images/crests/ember.png" alt="" width="96" height="96"><b>Пепельная</b><span>Огонь не ранит, лава — дорога, удары поджигают.</span></a><a href="blood/sky/" class="banner" data-field="blood-sky"><img class="pixel" src="images/crests/sky.png" alt="" width="96" height="96"><b>Небесная</b><span>Двойной прыжок, а потом настоящий полёт.</span></a><a href="blood/steel/" class="banner" data-field="blood-steel"><img class="pixel" src="images/crests/steel.png" alt="" width="96" height="96"><b>Терра</b><span>Вас не сдвинуть, не отравить и трудно убить.</span></a><!--]--></div></section><section class="hall-side"><h3 class="hall-title">Получают в игре</h3><div class="hall-rod"><!--[--><a href="blood/night/" class="banner" data-field="blood-night"><img class="pixel" src="images/crests/night.png" alt="" width="96" height="96"><b>Ночная</b><span>Смерть вам только снится, а враги засыпают.</span></a><a href="blood/techno/" class="banner" data-field="blood-techno"><img class="pixel" src="images/crests/techno.png" alt="" width="96" height="96"><b>Техно</b><span>Сила не в крови, а в костюме и чипах.</span></a><a href="blood/abyss/" class="banner" data-field="blood-abyss"><img class="pixel" src="images/crests/abyss.png" alt="" width="96" height="96"><b>Бездна</b><span>Ни форм, ни испытаний. Одна тень и один клинок.</span></a><!--]--></div></section><!--]--></div></section></div><section class="lab" data-field="ink"><img src="pictures/lab.webp" srcset="pictures/lab-s.webp 1000w, pictures/lab.webp 2000w" sizes="100vw" alt="Вид изнутри капсулы: лаборатория за стеклом, учёные у пультов и летописец с раскрытой книгой" width="2000" height="1125" loading="lazy"><div class="lab-in"><h2>О чём этот сайт молчит</h2><p>На сервере пять секретных квестов. Решений здесь нет. Есть загадки, замки и подсказки для тех, кто умеет смотреть.</p><a class="tag" href="secrets/">Открыть «Тайны»</a></div></section><div class="page"><section class="part"><h2>Все разделы</h2><ul class="index"><!--[--><li><a href="start/"><b>Начало</b><span>Как зайти, первый вечер, словарь</span></a></li><li><a href="blood/"><b>Кровь</b><span>Шесть кровей и их путеводители</span></a></li><li><a href="catalog/"><b>Каталог</b><span>Клинки, доспехи, вещи</span></a></li><li><a href="forge/"><b>Кузница</b><span>Заточка, алтарь, верстак, таро, маяк</span></a></li><li><a href="world/"><b>Мир</b><span>Карта мест, рейд, Угасание</span></a></li><li><a href="bosses/"><b>Боссы</b><span>Видишь знак — знаешь, что делать</span></a></li><li><a href="secrets/"><b>Тайны</b><span>Пять загадок без ответов</span></a></li><li><a href="trophies/"><b>Трофеи</b><span>Все достижения</span></a></li><li><a href="patches/"><b>Патчи</b><span>История обновлений</span></a></li><!--]--></ul></section></div><!--]--></main><footer class="foot"><hr class="seam"><div class="foot-in"><p><a href="./">VirusSwords</a> — вики сервера. Числа взяты из самого плагина.</p><p class="soft">Нашли ошибку или не нашли ответ? Скажите в чате сервера.</p></div></footer><nav class="tabs" aria-label="Разделы"><!--[--><a href="./" aria-current="page">Главная</a><a href="blood/">Кровь</a><a href="catalog/">Каталог</a><a href="world/">Мир</a><!--]--><button type="button" aria-expanded="false">Ещё</button></nav><!----><!----><div role="status" aria-live="polite" class="toast"></div><!--]--></div>
 </body>
 </html>
