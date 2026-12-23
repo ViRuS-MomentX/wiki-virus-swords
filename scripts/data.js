@@ -1,9 +1,9 @@
 const counts = {
   weapons: 43,
   materials: 65,
-  trophies: 62
+  trophies: 63
 };
-const built = "2026-12-22";
+const built = "2026-12-23";
 const words = {
   weapons: "клинка",
   materials: "материалов",
@@ -6436,6 +6436,16 @@ const achievements = [
         condition: "Победить Пустотного Серафима",
         icon: "images/icons/night_king_helmet.png",
         caption: ""
+      },
+      {
+        key: "night_given_back",
+        title: "Вернувший ночь",
+        description: "Он сжёг все тени, чтобы вы не увидели звёзд. Ты нашёл последнюю.",
+        frame: "challenge",
+        frameLabel: "Испытание",
+        condition: "Победить в финале Второго Угасания",
+        icon: "",
+        caption: "minecraft:clock"
       },
       {
         key: "lucid",
