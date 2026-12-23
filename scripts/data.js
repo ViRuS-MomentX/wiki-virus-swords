@@ -1,7 +1,7 @@
 const counts = {
   weapons: 43,
   materials: 62,
-  trophies: 60
+  trophies: 59
 };
 const built = "2026-12-23";
 const words = {
@@ -6339,16 +6339,6 @@ const achievements = [
         condition: "Увидеть все семь глав сна осознанно",
         icon: "images/guide/minecraft:writable_book.png",
         caption: "minecraft:writable_book"
-      },
-      {
-        key: "word_of_sleep",
-        title: "Слово Сна",
-        description: "Он велел закрыть глаза, и ты закрыл. Он велел смотреть, и ты смотрел. Он велел проснуться — и ты сделал вид, что не расслышал.",
-        frame: "challenge",
-        frameLabel: "Испытание",
-        condition: "Пройти погасшими все главы сна, кроме Стража",
-        icon: "images/guide/minecraft:ender_eye.png",
-        caption: "Око Края"
       },
       {
         key: "stone_heart",
