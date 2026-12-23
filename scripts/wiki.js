@@ -5872,7 +5872,7 @@ const _sfc_main$8 = {
             }, null, 8, ["recipe"]),
             _cache[5] || (_cache[5] = createBaseVNode("div", null, [
               createBaseVNode("h4", null, "Ночной компас"),
-              createBaseVNode("p", { class: "small muted" }, "Указывает на Тёмный храм, пока тот стоит.")
+              createBaseVNode("p", { class: "small muted" }, "В руке показывает фазу луны и сколько ночей до полнолуния. Если в полнолуние встал Тёмный храм, ведёт к нему.")
             ], -1))
           ]),
           createBaseVNode("div", _hoisted_10$7, [
