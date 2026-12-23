@@ -101,7 +101,6 @@ const guideIcons = {
   sculk_shrieker: "images/guide/sculk_shrieker.png",
   ancient_debris: "images/guide/ancient_debris.png",
   air_compass: "images/guide/compass.png",
-  night_compass: "images/guide/compass.png",
   unknown_compass: "images/guide/compass.png",
   forge_compass: "images/guide/compass.png",
   jungle_compass: "images/guide/compass.png",
@@ -7013,21 +7012,6 @@ const recipes = [
       "v:emerald",
       null
     ]
-  },
-  {
-    result: "g:night_compass",
-    grid: [
-      "g:air_compass",
-      "v:nether_star",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    shapeless: true
   }
 ];
 const vanillaNames = {
@@ -7066,8 +7050,7 @@ const vanillaNames = {
 const guideNames = {
   air_compass: "Компас воздуха",
   forge_compass: "Компас кузни",
-  jungle_compass: "Компас джунглей",
-  night_compass: "Ночной компас"
+  jungle_compass: "Компас джунглей"
 };
 const models = {
   textures: [
