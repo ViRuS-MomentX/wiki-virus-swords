@@ -1,12 +1,12 @@
 const counts = {
   weapons: 43,
-  materials: 62,
+  materials: 61,
   trophies: 59
 };
 const built = "2026-12-23";
 const words = {
   weapons: "клинка",
-  materials: "материала",
+  materials: "материал",
   trophies: "достижений"
 };
 const icons = {
@@ -51,7 +51,6 @@ const icons = {
   sun_heart: "images/icons/sun_heart.webp",
   black_feather: "images/icons/black_feather.webp",
   purified_feather: "images/icons/purified_feather.webp",
-  sleeping_seed: "images/icons/sleeping_seed.webp",
   arachnid: "images/icons/arachnid.png",
   berserker_axe: "images/icons/berserker_axe.png",
   bouquet_of_lies: "images/icons/bouquet_of_lies.png",
@@ -201,10 +200,6 @@ const stills = {
   seraph_feather: [
     "images/icons/seraph_feather.webp",
     "images/icons/seraph_feather.png"
-  ],
-  sleeping_seed: [
-    "images/icons/sleeping_seed.webp",
-    "images/icons/sleeping_seed.png"
   ],
   smoke_mushroom: [
     "images/icons/smoke_mushroom.webp",
@@ -444,7 +439,6 @@ const rarities = [
       "Джунглевый ключ Забытого мира",
       "Терра-магнит",
       "Джунглевая коробка",
-      "Спящее зерно",
       "Терра-доспех"
     ]
   },
@@ -4281,28 +4275,6 @@ const items = [
   },
   {
     kind: "material",
-    id: "sleeping_seed",
-    name: "Спящее зерно",
-    rarity: "TERRA",
-    rarityLabel: "Терра",
-    line: "material",
-    lore: [
-      '<span style="color:#808080"><em>Внутри что-то ворочается во сне.</em></span>',
-      "",
-      '<span style="color:#AAAAAA">ПКМ — прислушаться.</span>',
-      '<span style="color:#808080">Прорастает ночью и не там, где упало.</span>'
-    ],
-    abilities: [],
-    stats: "",
-    obtain: "???",
-    icon: "images/icons/sleeping_seed.webp",
-    method: "secret",
-    methodLabel: "Секрет",
-    recipe: false,
-    model3d: false
-  },
-  {
-    kind: "material",
     id: "sun_heart",
     name: "Солнечное сердце",
     rarity: "CELESTIAL",
@@ -6533,8 +6505,7 @@ const blood = [
       "Огнестойкость: огонь, лава и магма не ранят.",
       "Ходит по лаве, как по камню, а с Shift ныряет в неё; в Незере бьёт сильнее.",
       "Удар поджигает цель, а по горящим и по рождённым в огне бьёт на 10% сильнее; кто ударит вас, загорится сам.",
-      "Смертельный удар не убивает, как тотем: 30 секунд пламени — сопротивление, пять огненных шаров бьют всех вокруг, а Незер Прайм разъедает броню быстрее. Раз в 10 минут.",
-      "???"
+      "Смертельный удар не убивает, как тотем: 30 секунд пламени — сопротивление, пять огненных шаров бьют всех вокруг, а Незер Прайм разъедает броню быстрее. Раз в 10 минут."
     ],
     formless: false,
     sanctum: "Незеритовая кузня",
@@ -7851,25 +7822,6 @@ const models = {
       src: "images/models/9e54e39069.png",
       w: 16,
       h: 16
-    },
-    {
-      src: "images/models/0fe2a6f420.png",
-      w: 32,
-      h: 32,
-      n: 10,
-      ft: 3,
-      o: [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ]
     },
     {
       src: "images/models/b82abcdaeb.png",
@@ -358300,21 +358252,15 @@ const models = {
         }
       }
     },
-    sleeping_seed: {
+    smoke_mushroom: {
       t: [
         85
       ],
       g: 1
     },
-    smoke_mushroom: {
-      t: [
-        86
-      ],
-      g: 1
-    },
     solstice: {
       t: [
-        87
+        86
       ],
       e: [
         [
@@ -384944,13 +384890,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        88
+        87
       ],
       g: 1
     },
     sower: {
       t: [
-        89
+        88
       ],
       e: [
         [
@@ -471885,8 +471831,8 @@ const models = {
     },
     stars_edge: {
       t: [
-        90,
-        91
+        89,
+        90
       ],
       e: [
         [
@@ -474429,31 +474375,31 @@ const models = {
     },
     sun_heart: {
       t: [
-        92
+        91
       ],
       g: 1
     },
     tarot_hierophant: {
       t: [
-        93
+        92
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        94
+        93
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        95
+        94
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        96
+        95
       ],
       e: [
         [
@@ -479253,13 +479199,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        97
+        96
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        98
+        97
       ],
       e: [
         [
@@ -485489,8 +485435,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        99,
-        100
+        98,
+        99
       ],
       e: [
         [
@@ -485910,21 +485856,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        101
+        100
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        102
+        101
       ],
       g: 1
     },
     true_excalibur: {
       t: [
+        102,
         103,
-        104,
-        105
+        104
       ],
       e: [
         [
@@ -504834,7 +504780,7 @@ const models = {
     },
     verdict: {
       t: [
-        106
+        105
       ],
       e: [
         [
@@ -509038,7 +508984,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        107
+        106
       ],
       e: [
         [
@@ -509943,25 +509889,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        108
+        107
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        109
+        108
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        110
+        109
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        111
+        110
       ],
       e: [
         [
@@ -515700,9 +515646,9 @@ const models = {
     },
     armour_molten: {
       t: [
+        111,
         112,
-        113,
-        114
+        113
       ],
       e: [
         [
@@ -516837,9 +516783,9 @@ const models = {
     },
     armour_paladin: {
       t: [
-        112,
-        115,
-        116
+        111,
+        114,
+        115
       ],
       e: [
         [
@@ -517974,9 +517920,9 @@ const models = {
     },
     armour_zenith: {
       t: [
-        112,
-        117,
-        118
+        111,
+        116,
+        117
       ],
       e: [
         [
@@ -519111,9 +519057,9 @@ const models = {
     },
     armour_twilight: {
       t: [
-        112,
-        119,
-        120
+        111,
+        118,
+        119
       ],
       e: [
         [
@@ -520248,9 +520194,9 @@ const models = {
     },
     armour_night_king: {
       t: [
-        112,
-        121,
-        122
+        111,
+        120,
+        121
       ],
       e: [
         [
@@ -521385,9 +521331,9 @@ const models = {
     },
     armour_terra: {
       t: [
-        112,
-        123,
-        124
+        111,
+        122,
+        123
       ],
       e: [
         [
@@ -522522,9 +522468,9 @@ const models = {
     },
     armour_celestial: {
       t: [
-        112,
-        125,
-        126
+        111,
+        124,
+        125
       ],
       e: [
         [
@@ -523659,9 +523605,9 @@ const models = {
     },
     armour_demon: {
       t: [
-        112,
-        127,
-        128
+        111,
+        126,
+        127
       ],
       e: [
         [
@@ -524796,9 +524742,9 @@ const models = {
     },
     armour_combat_suit: {
       t: [
-        112,
-        129,
-        130
+        111,
+        128,
+        129
       ],
       e: [
         [
@@ -525933,9 +525879,9 @@ const models = {
     },
     armour_combat_suit_plus1: {
       t: [
-        112,
-        131,
-        132
+        111,
+        130,
+        131
       ],
       e: [
         [
@@ -527070,9 +527016,9 @@ const models = {
     },
     armour_combat_suit_plus2: {
       t: [
-        112,
-        133,
-        134
+        111,
+        132,
+        133
       ],
       e: [
         [
