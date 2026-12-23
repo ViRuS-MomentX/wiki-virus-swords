@@ -1,13 +1,13 @@
 const counts = {
   weapons: 43,
   materials: 62,
-  trophies: 62
+  trophies: 60
 };
 const built = "2026-12-23";
 const words = {
   weapons: "клинка",
   materials: "материала",
-  trophies: "достижения"
+  trophies: "достижений"
 };
 const icons = {
   forge_heart: "images/icons/forge_heart.webp",
@@ -6281,26 +6281,6 @@ const achievements = [
         caption: "minecraft:writable_book"
       },
       {
-        key: "first_dimmed",
-        title: "Погаси звезду",
-        description: "Она погасла однажды. Ты пришёл проследить, чтобы не зажглась снова.",
-        frame: "goal",
-        frameLabel: "Цель",
-        condition: "Победить погасшего босса",
-        icon: "images/guide/nether_star.png",
-        caption: "Звезда Незера"
-      },
-      {
-        key: "last_light",
-        title: "Последний свет",
-        description: "Десять звёзд больше не горят. Светишься теперь только ты.",
-        frame: "challenge",
-        frameLabel: "Испытание",
-        condition: "Победить всех десятерых из Списка погасших",
-        icon: "",
-        caption: "minecraft:glowstone_dust"
-      },
-      {
         key: "empire_strikes_back",
         title: "Империя наносит ответный удар",
         description: "Он ударил в ответ. Ты ударил последним.",
@@ -6366,7 +6346,7 @@ const achievements = [
         description: "Он велел закрыть глаза, и ты закрыл. Он велел смотреть, и ты смотрел. Он велел проснуться — и ты сделал вид, что не расслышал.",
         frame: "challenge",
         frameLabel: "Испытание",
-        condition: "Пройти все семь глав сна погасшими",
+        condition: "Пройти погасшими все главы сна, кроме Стража",
         icon: "images/guide/minecraft:ender_eye.png",
         caption: "Око Края"
       },
