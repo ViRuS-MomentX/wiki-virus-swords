@@ -149,14 +149,6 @@ const stills = {
     "images/icons/demon_soul.webp",
     "images/icons/demon_soul.png"
   ],
-  dim_shard: [
-    "images/icons/dim_shard.webp",
-    "images/icons/dim_shard.png"
-  ],
-  dim_star: [
-    "images/icons/dim_star.webp",
-    "images/icons/dim_star.png"
-  ],
   energy_turret: [
     "images/icons/energy_turret.webp",
     "images/icons/energy_turret.png"
@@ -212,10 +204,6 @@ const stills = {
   smoke_mushroom: [
     "images/icons/smoke_mushroom.webp",
     "images/icons/smoke_mushroom.png"
-  ],
-  star_dust: [
-    "images/icons/star_dust.webp",
-    "images/icons/star_dust.png"
   ],
   sun_heart: [
     "images/icons/sun_heart.webp",
