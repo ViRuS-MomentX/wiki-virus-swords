@@ -1,12 +1,12 @@
 const counts = {
   weapons: 43,
-  materials: 65,
-  trophies: 63
+  materials: 62,
+  trophies: 62
 };
 const built = "2026-12-23";
 const words = {
   weapons: "клинка",
-  materials: "материалов",
+  materials: "материала",
   trophies: "достижения"
 };
 const icons = {
@@ -150,14 +150,6 @@ const stills = {
     "images/icons/demon_soul.webp",
     "images/icons/demon_soul.png"
   ],
-  dim_shard: [
-    "images/icons/dim_shard.webp",
-    "images/icons/dim_shard.png"
-  ],
-  dim_star: [
-    "images/icons/dim_star.webp",
-    "images/icons/dim_star.png"
-  ],
   energy_turret: [
     "images/icons/energy_turret.webp",
     "images/icons/energy_turret.png"
@@ -217,10 +209,6 @@ const stills = {
   smoke_mushroom: [
     "images/icons/smoke_mushroom.webp",
     "images/icons/smoke_mushroom.png"
-  ],
-  star_dust: [
-    "images/icons/star_dust.webp",
-    "images/icons/star_dust.png"
   ],
   sun_heart: [
     "images/icons/sun_heart.webp",
@@ -358,9 +346,7 @@ const rarities = [
     motion: "неподвижная",
     used: [
       "Демонический резак",
-      "Мятежник",
-      "Осколок погасшей звезды",
-      "Погасшая звезда"
+      "Мятежник"
     ]
   },
   {
@@ -509,7 +495,6 @@ const rarities = [
       "Горн ветра",
       "Очищенное перо",
       "Солнечное сердце",
-      "Звёздная пыль",
       "Доспех паладина",
       "Доспех Зенита"
     ]
@@ -4340,78 +4325,6 @@ const items = [
     model3d: false
   },
   {
-    kind: "material",
-    id: "dim_shard",
-    name: "Осколок погасшей звезды",
-    rarity: "EPIC",
-    rarityLabel: "Эпическая",
-    line: "material",
-    lore: [
-      '<span style="color:#808080"><em>Луч, который погас раньше, чем дошёл до земли.</em></span>',
-      "",
-      '<span style="color:#AAAAAA">Иногда остаётся там, где пал страж.</span>',
-      '<span style="color:#AAAAAA">Возьмите три в одну руку и нажмите ПКМ:</span>',
-      '<span style="color:#AAAAAA">они сойдутся в Погасшую звезду.</span>'
-    ],
-    abilities: [],
-    stats: "",
-    obtain: "",
-    icon: "images/icons/dim_shard.webp",
-    method: "place",
-    methodLabel: "Святилище",
-    recipe: false,
-    model3d: false
-  },
-  {
-    kind: "material",
-    id: "dim_star",
-    name: "Погасшая звезда",
-    rarity: "EPIC",
-    rarityLabel: "Эпическая",
-    line: "material",
-    lore: [
-      '<span style="color:#808080"><em>Она помнит, как светила. И кого освещала.</em></span>',
-      "",
-      '<span style="color:#AAAAAA">Зовёт погасшего стража: того, кого вы уже</span>',
-      '<span style="color:#AAAAAA">победили, — тяжелее и злее прежнего.</span>',
-      '<span style="color:#AAAAAA">ПКМ на платформе перед боем — положить звезду.</span>',
-      '<span style="color:#AAAAAA">ПКМ в другом месте — где её кладут.</span>',
-      "",
-      '<span style="color:#808080">Проиграете — звезда вернётся к вам.</span>'
-    ],
-    abilities: [],
-    stats: "",
-    obtain: "",
-    icon: "images/icons/dim_star.webp",
-    method: "place",
-    methodLabel: "Святилище",
-    recipe: false,
-    model3d: false
-  },
-  {
-    kind: "material",
-    id: "star_dust",
-    name: "Звёздная пыль",
-    rarity: "CELESTIAL",
-    rarityLabel: "Небесная",
-    line: "material",
-    lore: [
-      '<span style="color:#808080"><em>Всё, что осталось от второй смерти звезды.</em></span>',
-      "",
-      '<span style="color:#AAAAAA">Три щепотки на алтаре святилища пробудят</span>',
-      '<span style="color:#AAAAAA">уже пробуждённый клинок во второй раз:</span>',
-      '<span style="color:#AAAAAA">+5% урона и одна из двух черт на выбор.</span>'
-    ],
-    abilities: [],
-    stats: "",
-    obtain: "",
-    icon: "images/icons/star_dust.webp",
-    method: "place",
-    methodLabel: "Святилище",
-    recipe: false,
-    model3d: false
-  },
-  {
     kind: "armour",
     id: "armour_molten",
     name: "Расплавленный доспех",
@@ -6368,24 +6281,14 @@ const achievements = [
         caption: "minecraft:writable_book"
       },
       {
-        key: "second_light",
-        title: "Проснись ещё раз",
-        description: "Один раз клинок будят словом. Второй раз — светом, которого больше нет.",
-        frame: "goal",
-        frameLabel: "Цель",
-        condition: "Пробудить клинок во второй раз",
-        icon: "images/icons/star_dust.webp",
-        caption: "Звёздная пыль"
-      },
-      {
         key: "first_dimmed",
         title: "Погаси звезду",
         description: "Она погасла однажды. Ты пришёл проследить, чтобы не зажглась снова.",
         frame: "goal",
         frameLabel: "Цель",
         condition: "Победить погасшего босса",
-        icon: "images/icons/dim_star.webp",
-        caption: "Погасшая звезда"
+        icon: "images/guide/nether_star.png",
+        caption: "Звезда Незера"
       },
       {
         key: "last_light",
@@ -6394,8 +6297,8 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Победить всех десятерых из Списка погасших",
-        icon: "images/icons/star_dust.webp",
-        caption: "Звёздная пыль"
+        icon: "",
+        caption: "minecraft:glowstone_dust"
       },
       {
         key: "empire_strikes_back",
@@ -6464,8 +6367,8 @@ const achievements = [
         frame: "challenge",
         frameLabel: "Испытание",
         condition: "Пройти все семь глав сна погасшими",
-        icon: "images/icons/dim_star.webp",
-        caption: "Погасшая звезда"
+        icon: "images/guide/minecraft:ender_eye.png",
+        caption: "Око Края"
       },
       {
         key: "stone_heart",
@@ -7571,46 +7474,6 @@ const models = {
       h: 128
     },
     {
-      src: "images/models/42d4b2fb11.png",
-      w: 32,
-      h: 32,
-      n: 10,
-      ft: 3,
-      o: [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ]
-    },
-    {
-      src: "images/models/e03b696b4d.png",
-      w: 32,
-      h: 32,
-      n: 12,
-      ft: 3,
-      o: [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
-    },
-    {
       src: "images/models/49678b1945.png",
       w: 128,
       h: 128
@@ -8073,27 +7936,6 @@ const models = {
       src: "images/models/7895157dee.png",
       w: 128,
       h: 128
-    },
-    {
-      src: "images/models/59335de1d5.png",
-      w: 32,
-      h: 32,
-      n: 12,
-      ft: 3,
-      o: [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
     },
     {
       src: "images/models/1f2c5e0251.png",
@@ -133684,21 +133526,9 @@ const models = {
         }
       }
     },
-    dim_shard: {
-      t: [
-        42
-      ],
-      g: 1
-    },
-    dim_star: {
-      t: [
-        43
-      ],
-      g: 1
-    },
     doom: {
       t: [
-        44
+        42
       ],
       e: [
         [
@@ -148553,13 +148383,13 @@ const models = {
     },
     energy_turret: {
       t: [
-        45
+        43
       ],
       g: 1
     },
     enigma: {
       t: [
-        46
+        44
       ],
       e: [
         [
@@ -154206,19 +154036,19 @@ const models = {
     },
     fire_pouch: {
       t: [
-        47
+        45
       ],
       g: 1
     },
     forge_heart: {
       t: [
-        48
+        46
       ],
       g: 1
     },
     forgotten_key: {
       t: [
-        49
+        47
       ],
       e: [
         [
@@ -154956,7 +154786,7 @@ const models = {
     },
     forgotten_key_moss: {
       t: [
-        50
+        48
       ],
       e: [
         [
@@ -155694,7 +155524,7 @@ const models = {
     },
     golden_phoenix: {
       t: [
-        52
+        50
       ],
       e: [
         [
@@ -174274,14 +174104,14 @@ const models = {
     },
     harbinger_core: {
       t: [
-        54
+        52
       ],
       g: 1
     },
     hell_essence: {
       t: [
-        55,
-        56
+        53,
+        54
       ],
       e: [
         [
@@ -174701,7 +174531,7 @@ const models = {
     },
     hyperion: {
       t: [
-        57
+        55
       ],
       e: [
         [
@@ -195101,7 +194931,7 @@ const models = {
     },
     hyperion_plus: {
       t: [
-        58
+        56
       ],
       e: [
         [
@@ -215501,7 +215331,7 @@ const models = {
     },
     imperium: {
       t: [
-        59
+        57
       ],
       e: [
         [
@@ -221235,32 +221065,32 @@ const models = {
     },
     jungle_box: {
       t: [
-        60
+        58
       ],
       g: 1
     },
     jungle_heart: {
       t: [
-        61
+        59
       ],
       g: 1
     },
     jungle_shard: {
       t: [
-        62
+        60
       ],
       g: 1
     },
     lord_soul: {
       t: [
-        63
+        61
       ],
       g: 1
     },
     lucifer: {
       t: [
-        64,
-        65
+        62,
+        63
       ],
       e: [
         [
@@ -238829,8 +238659,8 @@ const models = {
     },
     material_destroyer: {
       t: [
-        66,
-        67
+        64,
+        65
       ],
       e: [
         [
@@ -239219,7 +239049,7 @@ const models = {
     },
     moon_blade: {
       t: [
-        68
+        66
       ],
       e: [
         [
@@ -259619,7 +259449,7 @@ const models = {
     },
     moon_phoenix: {
       t: [
-        69
+        67
       ],
       e: [
         [
@@ -278199,7 +278029,7 @@ const models = {
     },
     moonless_guard: {
       t: [
-        70
+        68
       ],
       e: [
         [
@@ -294767,7 +294597,7 @@ const models = {
     },
     night_fury: {
       t: [
-        71
+        69
       ],
       e: [
         [
@@ -313152,13 +312982,13 @@ const models = {
     },
     night_seal: {
       t: [
-        72
+        70
       ],
       g: 1
     },
     phantom_guard: {
       t: [
-        73
+        71
       ],
       e: [
         [
@@ -326538,25 +326368,25 @@ const models = {
     },
     portable_terminal: {
       t: [
-        74
+        72
       ],
       g: 1
     },
     portal_anchor: {
       t: [
-        75
+        73
       ],
       g: 1
     },
     purified_feather: {
       t: [
-        76
+        74
       ],
       g: 1
     },
     rebel: {
       t: [
-        77
+        75
       ],
       e: [
         [
@@ -335347,7 +335177,7 @@ const models = {
     },
     requiem: {
       t: [
-        82
+        80
       ],
       e: [
         [
@@ -354249,13 +354079,13 @@ const models = {
     },
     rewind_gear: {
       t: [
-        83
+        81
       ],
       g: 1
     },
     royal_clock: {
       t: [
-        84
+        82
       ],
       e: [
         [
@@ -355232,13 +355062,13 @@ const models = {
     },
     seraph_feather: {
       t: [
-        85
+        83
       ],
       g: 1
     },
     sky_harp: {
       t: [
-        86
+        84
       ],
       e: [
         [
@@ -358502,19 +358332,19 @@ const models = {
     },
     sleeping_seed: {
       t: [
-        87
+        85
       ],
       g: 1
     },
     smoke_mushroom: {
       t: [
-        88
+        86
       ],
       g: 1
     },
     solstice: {
       t: [
-        89
+        87
       ],
       e: [
         [
@@ -371504,7 +371334,7 @@ const models = {
     },
     soul_collector: {
       t: [
-        53
+        51
       ],
       e: [
         [
@@ -385144,13 +384974,13 @@ const models = {
     },
     soul_shard: {
       t: [
-        90
+        88
       ],
       g: 1
     },
     sower: {
       t: [
-        91
+        89
       ],
       e: [
         [
@@ -395306,7 +395136,7 @@ const models = {
     },
     sparda: {
       t: [
-        78
+        76
       ],
       e: [
         [
@@ -433442,7 +433272,7 @@ const models = {
     },
     sparda_blade: {
       t: [
-        79
+        77
       ],
       e: [
         [
@@ -459529,7 +459359,7 @@ const models = {
     },
     sparda_guard: {
       t: [
-        80
+        78
       ],
       e: [
         [
@@ -466285,7 +466115,7 @@ const models = {
     },
     sparda_hilt: {
       t: [
-        81
+        79
       ],
       e: [
         [
@@ -472083,16 +471913,10 @@ const models = {
         }
       }
     },
-    star_dust: {
-      t: [
-        92
-      ],
-      g: 1
-    },
     stars_edge: {
       t: [
-        93,
-        94
+        90,
+        91
       ],
       e: [
         [
@@ -474635,31 +474459,31 @@ const models = {
     },
     sun_heart: {
       t: [
-        95
+        92
       ],
       g: 1
     },
     tarot_hierophant: {
       t: [
-        96
+        93
       ],
       g: 1
     },
     tarot_justice: {
       t: [
-        97
+        94
       ],
       g: 1
     },
     tarot_moon: {
       t: [
-        98
+        95
       ],
       g: 1
     },
     terra_blade: {
       t: [
-        99
+        96
       ],
       e: [
         [
@@ -479459,13 +479283,13 @@ const models = {
     },
     terra_compass: {
       t: [
-        100
+        97
       ],
       g: 1
     },
     terra_cutter: {
       t: [
-        101
+        98
       ],
       e: [
         [
@@ -485695,8 +485519,8 @@ const models = {
     },
     terra_essence: {
       t: [
-        102,
-        103
+        99,
+        100
       ],
       e: [
         [
@@ -486116,21 +485940,21 @@ const models = {
     },
     terra_ingot: {
       t: [
-        104
+        101
       ],
       g: 1
     },
     terra_magnet: {
       t: [
-        105
+        102
       ],
       g: 1
     },
     true_excalibur: {
       t: [
-        106,
-        107,
-        108
+        103,
+        104,
+        105
       ],
       e: [
         [
@@ -491205,7 +491029,7 @@ const models = {
     },
     twilight_axe: {
       t: [
-        51
+        49
       ],
       e: [
         [
@@ -505040,7 +504864,7 @@ const models = {
     },
     verdict: {
       t: [
-        109
+        106
       ],
       e: [
         [
@@ -509244,7 +509068,7 @@ const models = {
     },
     wanderer_cube: {
       t: [
-        110
+        107
       ],
       e: [
         [
@@ -510149,25 +509973,25 @@ const models = {
     },
     warden_heart: {
       t: [
-        111
+        108
       ],
       g: 1
     },
     wind_horn: {
       t: [
-        112
+        109
       ],
       g: 1
     },
     wither_soul: {
       t: [
-        113
+        110
       ],
       g: 1
     },
     x_calibre: {
       t: [
-        114
+        111
       ],
       e: [
         [
@@ -515906,9 +515730,9 @@ const models = {
     },
     armour_molten: {
       t: [
-        115,
-        116,
-        117
+        112,
+        113,
+        114
       ],
       e: [
         [
@@ -517043,9 +516867,9 @@ const models = {
     },
     armour_paladin: {
       t: [
+        112,
         115,
-        118,
-        119
+        116
       ],
       e: [
         [
@@ -518180,9 +518004,9 @@ const models = {
     },
     armour_zenith: {
       t: [
-        115,
-        120,
-        121
+        112,
+        117,
+        118
       ],
       e: [
         [
@@ -519317,9 +519141,9 @@ const models = {
     },
     armour_twilight: {
       t: [
-        115,
-        122,
-        123
+        112,
+        119,
+        120
       ],
       e: [
         [
@@ -520454,9 +520278,9 @@ const models = {
     },
     armour_night_king: {
       t: [
-        115,
-        124,
-        125
+        112,
+        121,
+        122
       ],
       e: [
         [
@@ -521591,9 +521415,9 @@ const models = {
     },
     armour_terra: {
       t: [
-        115,
-        126,
-        127
+        112,
+        123,
+        124
       ],
       e: [
         [
@@ -522728,9 +522552,9 @@ const models = {
     },
     armour_celestial: {
       t: [
-        115,
-        128,
-        129
+        112,
+        125,
+        126
       ],
       e: [
         [
@@ -523865,9 +523689,9 @@ const models = {
     },
     armour_demon: {
       t: [
-        115,
-        130,
-        131
+        112,
+        127,
+        128
       ],
       e: [
         [
@@ -525002,9 +524826,9 @@ const models = {
     },
     armour_combat_suit: {
       t: [
-        115,
-        132,
-        133
+        112,
+        129,
+        130
       ],
       e: [
         [
@@ -526139,9 +525963,9 @@ const models = {
     },
     armour_combat_suit_plus1: {
       t: [
-        115,
-        134,
-        135
+        112,
+        131,
+        132
       ],
       e: [
         [
@@ -527276,9 +527100,9 @@ const models = {
     },
     armour_combat_suit_plus2: {
       t: [
-        115,
-        136,
-        137
+        112,
+        133,
+        134
       ],
       e: [
         [
