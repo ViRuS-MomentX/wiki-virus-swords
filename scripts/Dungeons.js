@@ -10,7 +10,10 @@ const _sfc_main = {
   setup(__props) {
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "Подземелья" }, {
+        createVNode(_sfc_main$1, {
+          title: "Подземелья",
+          arts: ["crowd"]
+        }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "Туда ходят за сущностями, душами и коронами. Опустевшее подземелье через пять минут уходит, а потом встаёт в новом месте.", -1)
           ])]),
