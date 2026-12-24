@@ -1,5 +1,5 @@
-import { B as thing } from "./index.js";
-import { a as openBlock, c as createElementBlock, F as Fragment, e as renderList, g as createBlock, C as withCtx, u as unref, j as createCommentVNode, h as resolveDynamicComponent, b as createBaseVNode, t as toDisplayString, i as createTextVNode } from "./vue.js";
+import { C as thing } from "./index.js";
+import { a as openBlock, c as createElementBlock, F as Fragment, e as renderList, f as createBlock, D as withCtx, u as unref, i as createCommentVNode, g as resolveDynamicComponent, b as createBaseVNode, t as toDisplayString, h as createTextVNode } from "./vue.js";
 const _hoisted_1 = { class: "bench" };
 const _hoisted_2 = {
   key: 0,
@@ -28,8 +28,8 @@ const _sfc_main = {
                   class: "pixel",
                   src: unref(thing)(k).icon,
                   alt: unref(thing)(k).name,
-                  width: "40",
-                  height: "40"
+                  width: "38",
+                  height: "38"
                 }, null, 8, _hoisted_3)) : createCommentVNode("", true)
               ]),
               _: 2

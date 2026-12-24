@@ -15,11 +15,11 @@ const _sfc_main = {
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("button", {
         type: "button",
-        class: "address",
+        class: "address btn lit",
         onClick: take
       }, [
         createBaseVNode("b", null, toDisplayString(unref(ADDRESS)), 1),
-        createBaseVNode("span", _hoisted_1, toDisplayString(done.value ? "Адрес скопирован" : "Скопировать адрес"), 1)
+        createBaseVNode("span", _hoisted_1, toDisplayString(done.value ? "Скопировано" : "Скопировать"), 1)
       ]);
     };
   }

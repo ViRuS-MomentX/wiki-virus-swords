@@ -1,5 +1,5 @@
-import { B as thing } from "./index.js";
-import { a as openBlock, g as createBlock, C as withCtx, b as createBaseVNode, c as createElementBlock, t as toDisplayString, j as createCommentVNode, i as createTextVNode, h as resolveDynamicComponent, p as computed } from "./vue.js";
+import { C as thing } from "./index.js";
+import { a as openBlock, f as createBlock, D as withCtx, b as createBaseVNode, h as createTextVNode, t as toDisplayString, c as createElementBlock, i as createCommentVNode, g as resolveDynamicComponent, p as computed } from "./vue.js";
 const _hoisted_1 = { class: "slot-pic" };
 const _hoisted_2 = ["src"];
 const _hoisted_3 = { class: "slot-name" };
@@ -24,14 +24,14 @@ const _sfc_main = {
               class: "pixel",
               src: t.value.icon,
               alt: "",
-              width: "40",
-              height: "40",
+              width: "36",
+              height: "36",
               loading: "lazy"
             }, null, 8, _hoisted_2)
           ]),
           createBaseVNode("span", _hoisted_3, [
-            __props.n ? (openBlock(), createElementBlock("b", _hoisted_4, toDisplayString(__props.n), 1)) : createCommentVNode("", true),
-            createTextVNode(" " + toDisplayString(t.value.name), 1)
+            createTextVNode(toDisplayString(t.value.name), 1),
+            __props.n && __props.n > 1 ? (openBlock(), createElementBlock("b", _hoisted_4, " ×" + toDisplayString(__props.n), 1)) : createCommentVNode("", true)
           ])
         ]),
         _: 1

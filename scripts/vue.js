@@ -5994,6 +5994,11 @@ function cloneVNode(vnode, extraProps, mergeRef = false, cloneTransition = false
 function createTextVNode(text = " ", flag = 0) {
   return createVNode(Text, null, text, flag);
 }
+function createStaticVNode(content, numberOfNodes) {
+  const vnode = createVNode(Static, null, content);
+  vnode.staticCount = numberOfNodes;
+  return vnode;
+}
 function createCommentVNode(text = "", asBlock = false) {
   return asBlock ? (openBlock(), createBlock(Comment, null, text)) : createVNode(Comment, null, text);
 }
@@ -7187,23 +7192,24 @@ function normalizeContainer(container) {
 export {
   vShow as A,
   createVNode as B,
-  withCtx as C,
-  vModelCheckbox as D,
-  normalizeStyle as E,
+  createStaticVNode as C,
+  withCtx as D,
+  vModelCheckbox as E,
   Fragment as F,
-  vModelSelect as G,
-  useModel as H,
-  renderSlot as I,
+  useModel as G,
+  normalizeStyle as H,
+  vModelSelect as I,
+  renderSlot as J,
   openBlock as a,
   createBaseVNode as b,
   createElementBlock as c,
   withModifiers as d,
   renderList as e,
-  normalizeClass as f,
-  createBlock as g,
-  resolveDynamicComponent as h,
-  createTextVNode as i,
-  createCommentVNode as j,
+  createBlock as f,
+  resolveDynamicComponent as g,
+  createTextVNode as h,
+  createCommentVNode as i,
+  normalizeClass as j,
   ref as k,
   defineAsyncComponent as l,
   mergeProps as m,

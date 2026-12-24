@@ -1,675 +1,436 @@
-import { u as item, d as brief, v as terminal, i as chips, x as chipRarities, y as chipPrices, q as questions, b as bloods, O as ORDER } from "./index.js";
-import { _ as _sfc_main$4 } from "./T.js";
+import { _ as _sfc_main$1 } from "./Blades.js";
+import { _ as _sfc_main$3 } from "./Lamps.js";
+import { _ as _sfc_main$2 } from "./T.js";
+import { h as chips, s as sims, u as simRules, v as chipRarities, x as chipPrices, j as item, b as bloods, y as bladesOf, r as accordOf, O as ORDER, z as freeBlades } from "./index.js";
 import { c as codex } from "./codex.js";
-import { w as watch, a as openBlock, c as createElementBlock, b as createBaseVNode, t as toDisplayString, F as Fragment, e as renderList, u as unref, i as createTextVNode, j as createCommentVNode, B as createVNode, k as ref, p as computed, o as onMounted, g as createBlock, E as normalizeStyle, d as withModifiers, x as withDirectives, y as vModelText, z as withKeys, n as nextTick, r as reactive, v as onBeforeUnmount, h as resolveDynamicComponent } from "./vue.js";
-import { f as find } from "./words.js";
-import { _ as _sfc_main$5 } from "./Star.js";
-import "./stars.js";
-const _hoisted_1$3 = { class: "book" };
-const _hoisted_2$3 = { class: "leaf leaf-voice" };
-const _hoisted_3$3 = ["src"];
-const _hoisted_4$3 = { class: "voice" };
-const _hoisted_5$2 = { class: "leaf-short" };
-const _hoisted_6$2 = { key: 0 };
-const _hoisted_7$2 = ["href"];
-const _hoisted_8$2 = { class: "leaf leaf-facts" };
-const _hoisted_9$2 = ["id", "aria-selected", "tabindex", "onClick"];
-const _hoisted_10$1 = ["aria-labelledby"];
-const _hoisted_11$1 = { class: "forms" };
-const _hoisted_12$1 = { class: "form-gives" };
-const _hoisted_13$1 = { key: 0 };
-const _hoisted_14$1 = ["href"];
-const _hoisted_15$1 = { class: "chain" };
-const _hoisted_16$1 = ["href"];
-const _hoisted_17 = ["src"];
-const _hoisted_18 = { key: 0 };
-const _hoisted_19 = { class: "path" };
-const _hoisted_20 = { class: "chain loose" };
-const _hoisted_21 = ["href"];
-const _hoisted_22 = ["src"];
-const _hoisted_23 = { key: 0 };
-const _hoisted_24 = {
-  key: 2,
-  class: "gear"
+import { c as createElementBlock, b as createBaseVNode, h as createTextVNode, t as toDisplayString, i as createCommentVNode, F as Fragment, e as renderList, B as createVNode, u as unref, p as computed, a as openBlock, j as normalizeClass, f as createBlock, H as normalizeStyle } from "./vue.js";
+const _hoisted_1 = { class: "page" };
+const _hoisted_2 = { class: "crest-head" };
+const _hoisted_3 = ["src"];
+const _hoisted_4 = { class: "lead crest-lead" };
+const _hoisted_5 = { class: "crest-facts" };
+const _hoisted_6 = { key: 0 };
+const _hoisted_7 = ["href"];
+const _hoisted_8 = {
+  key: 0,
+  id: "forms",
+  class: "part",
+  tabindex: "-1"
 };
-const _hoisted_25 = ["href"];
-const _hoisted_26 = ["src"];
-const _hoisted_27 = ["href"];
-const _hoisted_28 = { class: "tips" };
-const _hoisted_29 = { class: "leaf-title" };
-const _sfc_main$3 = {
-  __name: "Book",
-  props: { id: String, blood: Object, hash: String },
+const _hoisted_9 = { class: "forms" };
+const _hoisted_10 = ["aria-label"];
+const _hoisted_11 = { class: "forms-is" };
+const _hoisted_12 = { class: "forms-arms" };
+const _hoisted_13 = {
+  key: 1,
+  class: "mute"
+};
+const _hoisted_14 = { class: "forms-free" };
+const _hoisted_15 = {
+  key: 1,
+  class: "part"
+};
+const _hoisted_16 = { class: "notes" };
+const _hoisted_17 = {
+  id: "path",
+  class: "part",
+  tabindex: "-1"
+};
+const _hoisted_18 = { class: "road" };
+const _hoisted_19 = { class: "road-to" };
+const _hoisted_20 = {
+  key: 0,
+  class: "steps"
+};
+const _hoisted_21 = {
+  key: 1,
+  class: "riddle",
+  "aria-label": "Тайна"
+};
+const _hoisted_22 = { class: "road-end" };
+const _hoisted_23 = { class: "part lab" };
+const _hoisted_24 = {
+  id: "sims",
+  class: "part",
+  tabindex: "-1"
+};
+const _hoisted_25 = { class: "rows" };
+const _hoisted_26 = { class: "name" };
+const _hoisted_27 = { class: "mute" };
+const _hoisted_28 = { class: "notes sims-rules" };
+const _hoisted_29 = {
+  id: "chips",
+  class: "part",
+  tabindex: "-1"
+};
+const _hoisted_30 = { class: "scroll" };
+const _hoisted_31 = { class: "chips" };
+const _hoisted_32 = { scope: "row" };
+const _hoisted_33 = { class: "mute" };
+const _hoisted_34 = { class: "scroll" };
+const _hoisted_35 = { class: "chips" };
+const _hoisted_36 = { scope: "row" };
+const _hoisted_37 = {
+  key: 3,
+  class: "part"
+};
+const _hoisted_38 = { class: "kins" };
+const _hoisted_39 = { class: "mute" };
+const _hoisted_40 = ["href"];
+const _hoisted_41 = ["src"];
+const _hoisted_42 = {
+  key: 4,
+  class: "part"
+};
+const _hoisted_43 = { class: "part half" };
+const _hoisted_44 = { class: "notes" };
+const _hoisted_45 = { class: "pals" };
+const _hoisted_46 = ["src"];
+const _sfc_main = {
+  __name: "Blood",
+  props: { id: String },
   setup(__props) {
     const props = __props;
-    const RIBBONS = [["forms", "Формы"], ["blades", "Клинки"], ["gear", "Вещи"], ["tips", "Советы"]];
-    const open = ref("forms");
-    watch(() => [props.id, props.hash], () => {
-      const h = (props.hash || "").slice(1);
-      open.value = RIBBONS.some((r) => r[0] === h) ? h : "forms";
-    }, { immediate: true });
-    const perks = computed(() => codex.blood.find((b) => b.id === props.id).perks);
-    const forms = computed(() => props.blood.ways.map((how, i) => ({ how, gives: perks.value[i] })));
-    function turn(e) {
-      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-      if (!step) return;
-      const at = (RIBBONS.findIndex((r) => r[0] === open.value) + step + RIBBONS.length) % RIBBONS.length;
-      open.value = RIBBONS[at][0];
-      e.currentTarget.children[at].focus();
-    }
+    const b = computed(() => bloods[props.id]), own = computed(() => codex.blood.find((x) => x.id === props.id));
+    const forms = computed(() => own.value.formless ? [] : own.value.perks.map((gives, i) => ({ n: i + 1, way: b.value.ways[i], gives, blades: bladesOf(props.id, i + 1).map((w) => w.id) })));
+    const others = computed(() => ["techno", "abyss"].includes(props.id) ? [{ id: props.id, any: true, ...accordOf(props.id, "ember") }] : ORDER.filter((x) => x !== props.id).map((x) => ({ id: x, ...accordOf(props.id, x) })));
+    const free = computed(() => freeBlades(props.id).map((w) => w.id));
+    const groups = [...new Set(chips.map((c) => c.group))];
     return (_ctx, _cache) => {
-      return openBlock(), createElementBlock("article", _hoisted_1$3, [
-        createBaseVNode("div", _hoisted_2$3, [
+      return openBlock(), createElementBlock("div", _hoisted_1, [
+        createBaseVNode("div", _hoisted_2, [
           createBaseVNode("img", {
-            class: "pixel",
-            src: `images/crests/${__props.id}.png`,
+            class: "crest",
+            src: `banners/${__props.id}.webp`,
             alt: "",
-            width: "128",
-            height: "128"
-          }, null, 8, _hoisted_3$3),
-          createBaseVNode("h1", null, toDisplayString(__props.blood.full), 1),
-          createBaseVNode("div", _hoisted_4$3, [
-            (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.voice, (v) => {
-              return openBlock(), createElementBlock("p", { key: v }, toDisplayString(v), 1);
-            }), 128))
-          ]),
-          _cache[1] || (_cache[1] = createBaseVNode("p", { class: "leaf-sign" }, "Путеводитель", -1)),
-          createBaseVNode("div", _hoisted_5$2, [
-            createBaseVNode("p", null, [
-              createBaseVNode("b", null, toDisplayString(__props.blood.short), 1)
-            ]),
-            createBaseVNode("p", null, toDisplayString(__props.blood.fits), 1),
-            __props.blood.home ? (openBlock(), createElementBlock("p", _hoisted_6$2, [
-              createBaseVNode("a", {
-                href: `world/${__props.blood.home}/`
-              }, toDisplayString(unref(codex).blood.find((b) => b.id === __props.id).sanctum), 9, _hoisted_7$2),
-              _cache[0] || (_cache[0] = createTextVNode(" — её дом.", -1))
-            ])) : createCommentVNode("", true)
+            width: "640",
+            height: "1007"
+          }, null, 8, _hoisted_3),
+          createBaseVNode("div", null, [
+            _cache[3] || (_cache[3] = createBaseVNode("a", {
+              class: "head-up",
+              href: "blood/"
+            }, [
+              createBaseVNode("svg", {
+                viewBox: "0 0 16 16",
+                width: "16",
+                height: "16",
+                "aria-hidden": "true",
+                fill: "none",
+                stroke: "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              }, [
+                createBaseVNode("path", { d: "M10 3 5 8l5 5" })
+              ]),
+              createTextVNode("Все крови")
+            ], -1)),
+            createBaseVNode("h1", null, toDisplayString(b.value.full), 1),
+            createBaseVNode("p", _hoisted_4, toDisplayString(b.value.short), 1),
+            createBaseVNode("dl", _hoisted_5, [
+              createBaseVNode("div", null, [
+                _cache[0] || (_cache[0] = createBaseVNode("dt", null, "Кому подойдёт", -1)),
+                createBaseVNode("dd", null, toDisplayString(b.value.fits), 1)
+              ]),
+              b.value.home ? (openBlock(), createElementBlock("div", _hoisted_6, [
+                _cache[1] || (_cache[1] = createBaseVNode("dt", null, "Дом", -1)),
+                createBaseVNode("dd", null, [
+                  createBaseVNode("a", {
+                    href: `sanctums/${b.value.home}/`
+                  }, toDisplayString(b.value.homeName), 9, _hoisted_7)
+                ])
+              ])) : createCommentVNode("", true),
+              createBaseVNode("div", null, [
+                _cache[2] || (_cache[2] = createBaseVNode("dt", null, "Высшее звание", -1)),
+                createBaseVNode("dd", null, "«" + toDisplayString(b.value.title.name) + "». " + toDisplayString(b.value.title.how), 1)
+              ])
+            ])
           ])
         ]),
-        createBaseVNode("div", _hoisted_8$2, [
-          createBaseVNode("div", {
-            class: "ribbons",
-            role: "tablist",
-            "aria-label": "Страницы книги",
-            onKeydown: turn
-          }, [
-            (openBlock(), createElementBlock(Fragment, null, renderList(RIBBONS, ([r, name]) => {
-              return createBaseVNode("button", {
-                id: `tab-${r}`,
-                key: r,
-                type: "button",
-                role: "tab",
-                "aria-selected": open.value === r,
-                tabindex: open.value === r ? 0 : -1,
-                "aria-controls": "leaf",
-                onClick: ($event) => open.value = r
-              }, toDisplayString(name), 9, _hoisted_9$2);
-            }), 64))
-          ], 32),
-          createBaseVNode("div", {
-            id: "leaf",
-            class: "leaf-in",
-            role: "tabpanel",
-            "aria-labelledby": `tab-${open.value}`
-          }, [
-            open.value === "forms" ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
-              createBaseVNode("ol", _hoisted_11$1, [
-                (openBlock(true), createElementBlock(Fragment, null, renderList(forms.value, (f, i) => {
-                  return openBlock(), createElementBlock("li", { key: i }, [
-                    createBaseVNode("div", null, [
-                      createBaseVNode("p", _hoisted_12$1, toDisplayString(f.gives), 1),
-                      createVNode(_sfc_main$4, {
-                        as: "p",
-                        class: "form-how",
-                        t: f.how
-                      }, null, 8, ["t"])
-                    ])
-                  ]);
-                }), 128))
-              ]),
-              __props.blood.ask ? (openBlock(), createElementBlock("p", _hoisted_13$1, [
-                createBaseVNode("b", null, toDisplayString(__props.blood.ask.text), 1),
-                _cache[2] || (_cache[2] = createTextVNode()),
-                createBaseVNode("a", {
-                  href: __props.blood.ask.href
-                }, "Открыть дело", 8, _hoisted_14$1)
-              ])) : createCommentVNode("", true),
-              createBaseVNode("p", null, toDisplayString(__props.blood.last), 1)
-            ], 64)) : open.value === "blades" ? (openBlock(), createElementBlock(Fragment, { key: 1 }, [
-              (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.paths, (p) => {
-                return openBlock(), createElementBlock("section", {
-                  key: p.title,
-                  class: "path"
-                }, [
-                  createBaseVNode("h3", null, toDisplayString(p.title), 1),
-                  createBaseVNode("p", null, toDisplayString(p.note), 1),
-                  createBaseVNode("div", _hoisted_15$1, [
-                    (openBlock(true), createElementBlock(Fragment, null, renderList(p.ids, (b) => {
-                      return openBlock(), createElementBlock("a", {
-                        key: b,
-                        href: `item/${b}/`
-                      }, [
-                        createBaseVNode("img", {
-                          class: "pixel",
-                          src: unref(item)(b).icon,
-                          alt: "",
-                          width: "64",
-                          height: "64",
-                          loading: "lazy"
-                        }, null, 8, _hoisted_17),
-                        createBaseVNode("b", null, toDisplayString(unref(item)(b).name), 1),
-                        unref(item)(b).blood === __props.id && unref(item)(b).form ? (openBlock(), createElementBlock("span", _hoisted_18, toDisplayString(unref(item)(b).form) + "-я форма", 1)) : createCommentVNode("", true)
-                      ], 8, _hoisted_16$1);
-                    }), 128))
-                  ])
-                ]);
-              }), 128)),
-              createBaseVNode("section", _hoisted_19, [
-                _cache[3] || (_cache[3] = createBaseVNode("h3", null, "Без родословной", -1)),
-                _cache[4] || (_cache[4] = createBaseVNode("p", null, "Эти не вырастают из других: их находят, собирают или заслуживают.", -1)),
-                createBaseVNode("div", _hoisted_20, [
-                  (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.loose, (b) => {
-                    return openBlock(), createElementBlock("a", {
-                      key: b,
-                      href: `item/${b}/`
-                    }, [
-                      createBaseVNode("img", {
-                        class: "pixel",
-                        src: unref(item)(b).icon,
-                        alt: "",
-                        width: "64",
-                        height: "64",
-                        loading: "lazy"
-                      }, null, 8, _hoisted_22),
-                      createBaseVNode("b", null, toDisplayString(unref(item)(b).name), 1),
-                      unref(item)(b).form ? (openBlock(), createElementBlock("span", _hoisted_23, toDisplayString(unref(item)(b).form) + "-я форма", 1)) : createCommentVNode("", true)
-                    ], 8, _hoisted_21);
-                  }), 128))
+        forms.value.length ? (openBlock(), createElementBlock("section", _hoisted_8, [
+          _cache[8] || (_cache[8] = createBaseVNode("h2", null, "Формы", -1)),
+          createBaseVNode("ol", _hoisted_9, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(forms.value, (f) => {
+              return openBlock(), createElementBlock("li", {
+                key: f.n
+              }, [
+                createBaseVNode("b", {
+                  class: "forms-n",
+                  "aria-label": `Форма ${f.n}`
+                }, toDisplayString(f.n), 9, _hoisted_10),
+                createBaseVNode("div", _hoisted_11, [
+                  _cache[4] || (_cache[4] = createBaseVNode("h3", null, "Как получить", -1)),
+                  createVNode(_sfc_main$2, {
+                    as: "p",
+                    t: f.way,
+                    class: normalizeClass({ riddle: f.way === "???" })
+                  }, null, 8, ["t", "class"]),
+                  _cache[5] || (_cache[5] = createBaseVNode("h3", null, "Что даёт", -1)),
+                  createBaseVNode("p", null, toDisplayString(f.gives), 1)
+                ]),
+                createBaseVNode("div", _hoisted_12, [
+                  createBaseVNode("h3", null, toDisplayString(f.n === 1 || __props.id === "night" && f.n === 3 ? "Клинки" : "Новые клинки"), 1),
+                  f.blades.length ? (openBlock(), createBlock(_sfc_main$1, {
+                    key: 0,
+                    ids: f.blades,
+                    size: 64
+                  }, null, 8, ["ids"])) : (openBlock(), createElementBlock("p", _hoisted_13, toDisplayString(__props.id === "night" && f.n < 3 ? "Клинки открывает третья форма." : "Новых нет. Растут дары."), 1))
                 ])
-              ])
-            ], 64)) : open.value === "gear" ? (openBlock(), createElementBlock("ul", _hoisted_24, [
-              (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.gear, (g) => {
-                var _a, _b;
-                return openBlock(), createElementBlock("li", { key: g }, [
-                  createBaseVNode("a", {
-                    href: `item/${g}/`
-                  }, [
-                    createBaseVNode("img", {
-                      class: "pixel",
-                      src: unref(item)(g).icon,
-                      alt: "",
-                      width: "56",
-                      height: "56",
-                      loading: "lazy"
-                    }, null, 8, _hoisted_26)
-                  ], 8, _hoisted_25),
+              ]);
+            }), 128))
+          ]),
+          createBaseVNode("p", _hoisted_14, [
+            _cache[6] || (_cache[6] = createTextVNode("Ещё вам отвечают ничьи клинки: ", -1)),
+            (openBlock(true), createElementBlock(Fragment, null, renderList(free.value, (w, i) => {
+              return openBlock(), createElementBlock(Fragment, { key: w }, [
+                createVNode(_sfc_main$2, {
+                  t: `{${w}}`
+                }, null, 8, ["t"]),
+                createTextVNode(toDisplayString(i < free.value.length - 1 ? ", " : "."), 1)
+              ], 64);
+            }), 128)),
+            _cache[7] || (_cache[7] = createTextVNode(" С третьей формы свои клинки бьют на 10% сильнее.", -1))
+          ])
+        ])) : (openBlock(), createElementBlock("section", _hoisted_15, [
+          _cache[10] || (_cache[10] = createBaseVNode("h2", null, "Что даёт", -1)),
+          createBaseVNode("ul", _hoisted_16, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(own.value.perks, (p) => {
+              return openBlock(), createElementBlock("li", { key: p }, toDisplayString(p), 1);
+            }), 128))
+          ]),
+          _cache[11] || (_cache[11] = createBaseVNode("h3", { class: "abyss-arm" }, "Свой клинок", -1)),
+          createVNode(_sfc_main$1, {
+            ids: ["all_black"],
+            size: 140,
+            class: "alone"
+          }),
+          createBaseVNode("p", null, [
+            _cache[9] || (_cache[9] = createTextVNode("Клинки других кровей молчат. Отвечают ещё только ничьи: ", -1)),
+            (openBlock(true), createElementBlock(Fragment, null, renderList(free.value, (w, i) => {
+              return openBlock(), createElementBlock(Fragment, { key: w }, [
+                createVNode(_sfc_main$2, {
+                  t: `{${w}}`
+                }, null, 8, ["t"]),
+                createTextVNode(toDisplayString(i < free.value.length - 1 ? ", " : "."), 1)
+              ], 64);
+            }), 128))
+          ])
+        ])),
+        createBaseVNode("section", _hoisted_17, [
+          _cache[12] || (_cache[12] = createBaseVNode("h2", null, "Путь крови", -1)),
+          createBaseVNode("div", _hoisted_18, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(b.value.path, (p) => {
+              return openBlock(), createElementBlock("div", {
+                key: p.to,
+                class: "road-leg"
+              }, [
+                createBaseVNode("div", _hoisted_19, [
+                  createBaseVNode("h3", null, toDisplayString(p.to), 1),
+                  p.about ? (openBlock(), createBlock(_sfc_main$2, {
+                    key: 0,
+                    as: "p",
+                    class: "mute",
+                    t: p.about
+                  }, null, 8, ["t"])) : createCommentVNode("", true)
+                ]),
+                p.steps.length ? (openBlock(), createElementBlock("ol", _hoisted_20, [
+                  (openBlock(true), createElementBlock(Fragment, null, renderList(p.steps, (s) => {
+                    return openBlock(), createElementBlock("li", { key: s }, [
+                      createVNode(_sfc_main$2, {
+                        as: "p",
+                        t: s
+                      }, null, 8, ["t"])
+                    ]);
+                  }), 128))
+                ])) : (openBlock(), createElementBlock("p", _hoisted_21, "???"))
+              ]);
+            }), 128))
+          ]),
+          createBaseVNode("p", _hoisted_22, toDisplayString(b.value.last), 1)
+        ]),
+        __props.id === "techno" ? (openBlock(), createElementBlock(Fragment, { key: 2 }, [
+          createBaseVNode("section", _hoisted_23, [
+            createVNode(_sfc_main$3, {
+              art: "lab",
+              y: 0.4,
+              alt: "Лаборатория Древней фабрики: машины вокруг кресла под красным глазом"
+            })
+          ]),
+          createBaseVNode("section", _hoisted_24, [
+            _cache[15] || (_cache[15] = createBaseVNode("h2", null, "Симуляции", -1)),
+            createBaseVNode("ul", _hoisted_25, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(unref(sims), (s) => {
+                return openBlock(), createElementBlock("li", {
+                  key: s.name
+                }, [
                   createBaseVNode("div", null, [
-                    createBaseVNode("h3", null, [
-                      createBaseVNode("a", {
-                        href: `item/${g}/`
-                      }, toDisplayString(unref(item)(g).name), 9, _hoisted_27)
-                    ]),
-                    createBaseVNode("p", null, toDisplayString(((_a = unref(brief)[g]) == null ? void 0 : _a[1]) || ((_b = unref(item)(g).abilities[0]) == null ? void 0 : _b.text) || unref(item)(g).lore.filter(Boolean).slice(0, 2).join(" ")), 1)
+                    createBaseVNode("b", _hoisted_26, "«" + toDisplayString(s.name) + "»", 1),
+                    createBaseVNode("p", _hoisted_27, toDisplayString(s.gives), 1)
+                  ]),
+                  createBaseVNode("div", null, [
+                    createBaseVNode("p", null, toDisplayString(s.d), 1),
+                    createBaseVNode("p", null, [
+                      _cache[13] || (_cache[13] = createTextVNode("Открывает: ", -1)),
+                      createVNode(_sfc_main$2, {
+                        t: s.opens
+                      }, null, 8, ["t"]),
+                      _cache[14] || (_cache[14] = createTextVNode(".", -1))
+                    ])
                   ])
                 ]);
               }), 128))
-            ])) : (openBlock(), createElementBlock(Fragment, { key: 3 }, [
-              createBaseVNode("ul", _hoisted_28, [
-                (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.tips, (t) => {
-                  return openBlock(), createElementBlock("li", { key: t }, [
-                    createVNode(_sfc_main$4, {
-                      as: "p",
-                      t
-                    }, null, 8, ["t"])
-                  ]);
-                }), 128))
-              ]),
-              createBaseVNode("div", _hoisted_29, [
-                createBaseVNode("h3", null, "Звание «" + toDisplayString(__props.blood.title.name) + "»", 1),
-                createBaseVNode("p", null, toDisplayString(__props.blood.title.how), 1),
-                _cache[5] || (_cache[5] = createBaseVNode("p", null, "Оно встанет перед ником навсегда.", -1))
-              ])
-            ], 64))
-          ], 8, _hoisted_10$1)
-        ])
-      ]);
-    };
-  }
-};
-const _hoisted_1$2 = { class: "lab-room" };
-const _hoisted_2$2 = { class: "glass" };
-const _hoisted_3$2 = { class: "glass-lead" };
-const _hoisted_4$2 = { class: "term" };
-const _hoisted_5$1 = { class: "term-block" };
-const _hoisted_6$1 = { class: "term-ask" };
-const _hoisted_7$1 = {
-  key: 0,
-  class: "term-forms"
-};
-const _hoisted_8$1 = {
-  key: 1,
-  class: "term-forms"
-};
-const _hoisted_9$1 = { class: "scroll" };
-const _hoisted_10 = { scope: "row" };
-const _hoisted_11 = { class: "scroll" };
-const _hoisted_12 = {
-  key: 4,
-  class: "term-blades"
-};
-const _hoisted_13 = ["href"];
-const _hoisted_14 = ["src"];
-const _hoisted_15 = { class: "term-keys" };
-const _hoisted_16 = ["onClick"];
-const _sfc_main$2 = {
-  __name: "Terminal",
-  props: { id: String, blood: Object, hash: String },
-  setup(__props) {
-    const props = __props;
-    const shown = terminal.filter((c) => !c.secret);
-    const perks = codex.blood.find((b) => b.id === "techno").perks;
-    const blades = codex.blood.find((b) => b.id === "techno").weapons;
-    const log = reactive([]);
-    const typed = ref("");
-    const past = [];
-    let at = 0;
-    const screen = ref(null);
-    function answer(text) {
-      const ask = text.trim().toLowerCase().replace(/ё/g, "е").replace(/^[>/]+\s*/, "");
-      if (!ask) return null;
-      const all = (c) => [c.id, c.label, ...c.words || []].filter(Boolean).map((w) => w.toLowerCase().replace(/ё/g, "е"));
-      return terminal.find((c) => all(c).includes(ask)) || ask.length > 3 && terminal.find((c) => !c.secret && all(c).some((w) => find(ask, w))) || { id: "?", lines: [`Команда «${text.trim()}» не найдена.`, "Нажмите любую из списка ниже. Я не обижусь."] };
-    }
-    async function run(text, quiet) {
-      var _a;
-      const c = answer(text);
-      if (!c) return;
-      past.push(text);
-      at = past.length;
-      log.push({ ask: text, c, key: log.length });
-      typed.value = "";
-      await nextTick();
-      if (quiet) return;
-      const last = (_a = screen.value) == null ? void 0 : _a.lastElementChild;
-      if (last) screen.value.scrollTo({ top: last.offsetTop - 14, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    }
-    function recall(step) {
-      if (!past.length) return;
-      at = Math.max(0, Math.min(past.length, at + step));
-      typed.value = past[at] || "";
-    }
-    const fromHash = () => {
-      const h = decodeURIComponent((props.hash || "").slice(1));
-      if (h) run(h);
-    };
-    onMounted(() => props.hash ? fromHash() : run(shown[0].label, true));
-    watch(() => props.hash, fromHash);
-    return (_ctx, _cache) => {
-      return openBlock(), createElementBlock("article", _hoisted_1$2, [
-        createBaseVNode("div", _hoisted_2$2, [
-          createBaseVNode("h1", null, toDisplayString(__props.blood.full), 1),
-          createBaseVNode("p", _hoisted_3$2, toDisplayString(__props.blood.short) + " " + toDisplayString(__props.blood.fits) + " Про неё рассказывает ZorahM-GPT, разум Древней фабрики.", 1)
-        ]),
-        createBaseVNode("div", _hoisted_4$2, [
-          createBaseVNode("div", {
-            ref_key: "screen",
-            ref: screen,
-            class: "term-screen",
-            role: "log",
-            "aria-label": "Терминал",
-            tabindex: "0"
-          }, [
-            createBaseVNode("div", _hoisted_5$1, [
-              _cache[4] || (_cache[4] = createBaseVNode("p", null, "ZorahM-GPT, сборка 0000. Веса загружены: 100%.", -1)),
-              (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.voice, (v) => {
-                return openBlock(), createElementBlock("p", { key: v }, toDisplayString(v), 1);
-              }), 128)),
-              _cache[5] || (_cache[5] = createBaseVNode("p", null, "Выберите команду внизу или введите свою.", -1))
             ]),
-            (openBlock(true), createElementBlock(Fragment, null, renderList(log, (l) => {
-              return openBlock(), createElementBlock("div", {
-                key: l.key,
-                class: "term-block"
-              }, [
-                createBaseVNode("p", _hoisted_6$1, "> " + toDisplayString(l.ask), 1),
-                (openBlock(true), createElementBlock(Fragment, null, renderList(l.c.lines, (t) => {
-                  return openBlock(), createBlock(_sfc_main$4, {
-                    key: t,
-                    as: "p",
-                    t
-                  }, null, 8, ["t"]);
-                }), 128)),
-                l.c.table === "ways" ? (openBlock(), createElementBlock("ol", _hoisted_7$1, [
-                  (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.ways, (w, i) => {
-                    return openBlock(), createElementBlock("li", { key: i }, [
-                      createBaseVNode("b", null, toDisplayString(i + 1), 1),
-                      createVNode(_sfc_main$4, {
-                        as: "p",
-                        t: w
-                      }, null, 8, ["t"])
-                    ]);
-                  }), 128))
-                ])) : createCommentVNode("", true),
-                l.c.table === "perks" ? (openBlock(), createElementBlock("ol", _hoisted_8$1, [
-                  (openBlock(true), createElementBlock(Fragment, null, renderList(unref(perks), (p, i) => {
-                    return openBlock(), createElementBlock("li", { key: i }, [
-                      createBaseVNode("b", null, toDisplayString(i + 1), 1),
-                      createBaseVNode("p", null, toDisplayString(p), 1)
-                    ]);
-                  }), 128))
-                ])) : createCommentVNode("", true),
-                l.c.table === "chips" ? (openBlock(), createElementBlock(Fragment, { key: 2 }, [
-                  _cache[8] || (_cache[8] = createBaseVNode("p", null, "Чипы ставятся в нагрудник костюма: ПКМ чипом в руке. Снять — Shift + ПКМ. Два одинаковых не встают, способность — только одна.", -1)),
-                  createBaseVNode("div", _hoisted_9$1, [
-                    createBaseVNode("table", null, [
-                      _cache[6] || (_cache[6] = createBaseVNode("thead", null, [
-                        createBaseVNode("tr", null, [
-                          createBaseVNode("th", null, "Чип"),
-                          createBaseVNode("th", null, "Группа"),
-                          createBaseVNode("th", null, "По редкости, от слабого к сильному")
-                        ])
-                      ], -1)),
-                      createBaseVNode("tbody", null, [
-                        (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chips), (c) => {
-                          return openBlock(), createElementBlock("tr", {
-                            key: c.name
-                          }, [
-                            createBaseVNode("th", _hoisted_10, toDisplayString(c.name), 1),
-                            createBaseVNode("td", null, toDisplayString(c.group), 1),
-                            createBaseVNode("td", null, [
-                              (openBlock(true), createElementBlock(Fragment, null, renderList(c.gives, (g, i) => {
-                                return openBlock(), createElementBlock("span", {
-                                  key: i,
-                                  style: normalizeStyle({ color: unref(chipRarities)[c.from + i][1] })
-                                }, toDisplayString(g) + toDisplayString(i + 1 < c.gives.length ? ", " : ""), 5);
-                              }), 128))
-                            ])
-                          ]);
-                        }), 128))
-                      ])
-                    ])
-                  ]),
-                  createBaseVNode("p", null, [
-                    _cache[7] || (_cache[7] = createTextVNode("Цвета: ", -1)),
-                    (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chipRarities), (r, i) => {
-                      return openBlock(), createElementBlock("span", {
-                        key: r[0],
-                        style: normalizeStyle({ color: r[1] })
-                      }, toDisplayString(r[0]) + toDisplayString(i + 1 < unref(chipRarities).length ? ", " : "."), 5);
+            createBaseVNode("ul", _hoisted_28, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(unref(simRules), (r) => {
+                return openBlock(), createElementBlock("li", { key: r }, [
+                  createVNode(_sfc_main$2, { t: r }, null, 8, ["t"])
+                ]);
+              }), 128))
+            ])
+          ]),
+          createBaseVNode("section", _hoisted_29, [
+            _cache[18] || (_cache[18] = createBaseVNode("h2", null, "Чипы костюма", -1)),
+            _cache[19] || (_cache[19] = createBaseVNode("p", null, "Чипы вставляют в нагрудник Боевого костюма. Гнёзд три, у «+1» — четыре, у «+2» — пять. Чем реже чип, тем он сильнее.", -1)),
+            createBaseVNode("div", _hoisted_30, [
+              createBaseVNode("table", _hoisted_31, [
+                createBaseVNode("thead", null, [
+                  createBaseVNode("tr", null, [
+                    _cache[16] || (_cache[16] = createBaseVNode("th", null, "Чип", -1)),
+                    (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chipRarities), ([r, c]) => {
+                      return openBlock(), createElementBlock("th", { key: r }, [
+                        createBaseVNode("i", {
+                          style: normalizeStyle({ background: c })
+                        }, null, 4),
+                        createTextVNode(toDisplayString(r), 1)
+                      ]);
                     }), 128))
                   ])
-                ], 64)) : createCommentVNode("", true),
-                l.c.table === "prices" ? (openBlock(), createElementBlock(Fragment, { key: 3 }, [
-                  createBaseVNode("div", _hoisted_11, [
-                    createBaseVNode("table", null, [
-                      _cache[9] || (_cache[9] = createBaseVNode("thead", null, [
-                        createBaseVNode("tr", null, [
-                          createBaseVNode("th", null, "Редкость"),
-                          createBaseVNode("th", null, "Атака"),
-                          createBaseVNode("th", null, "Защита"),
-                          createBaseVNode("th", null, "Способность")
-                        ])
-                      ], -1)),
-                      createBaseVNode("tbody", null, [
-                        (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chipPrices), (r, i) => {
-                          return openBlock(), createElementBlock("tr", {
-                            key: r[0]
-                          }, [
-                            createBaseVNode("th", {
-                              scope: "row",
-                              style: normalizeStyle({ color: unref(chipRarities)[i][1] })
-                            }, toDisplayString(r[0]), 5),
-                            createBaseVNode("td", null, toDisplayString(r[1]), 1),
-                            createBaseVNode("td", null, toDisplayString(r[2]), 1),
-                            createBaseVNode("td", null, toDisplayString(r[3]), 1)
-                          ]);
-                        }), 128))
-                      ])
-                    ])
-                  ]),
-                  _cache[10] || (_cache[10] = createBaseVNode("p", null, "Улучшить чип стоит столько же, сколько собрать новый этой редкости.", -1))
-                ], 64)) : createCommentVNode("", true),
-                l.c.table === "blades" ? (openBlock(), createElementBlock("div", _hoisted_12, [
-                  (openBlock(true), createElementBlock(Fragment, null, renderList(unref(blades), (b) => {
-                    return openBlock(), createElementBlock("a", {
-                      key: b.id,
-                      href: `item/${b.id}/`
+                ]),
+                (openBlock(), createElementBlock(Fragment, null, renderList(groups, (g) => {
+                  return createBaseVNode("tbody", { key: g }, [
+                    (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chips).filter((x) => x.group === g), (c) => {
+                      return openBlock(), createElementBlock("tr", {
+                        key: c.name
+                      }, [
+                        createBaseVNode("th", _hoisted_32, [
+                          createTextVNode(toDisplayString(c.name), 1),
+                          createBaseVNode("span", _hoisted_33, toDisplayString(g.toLowerCase()), 1)
+                        ]),
+                        (openBlock(), createElementBlock(Fragment, null, renderList(5, (i) => {
+                          return createBaseVNode("td", { key: i }, toDisplayString(c.gives[i - 1 - c.from] || ""), 1);
+                        }), 64))
+                      ]);
+                    }), 128))
+                  ]);
+                }), 64))
+              ])
+            ]),
+            _cache[20] || (_cache[20] = createBaseVNode("h3", { class: "chips-cost" }, "Цена чипа", -1)),
+            createBaseVNode("div", _hoisted_34, [
+              createBaseVNode("table", _hoisted_35, [
+                _cache[17] || (_cache[17] = createBaseVNode("thead", null, [
+                  createBaseVNode("tr", null, [
+                    createBaseVNode("th", null, "Редкость"),
+                    createBaseVNode("th", null, "Атака"),
+                    createBaseVNode("th", null, "Защита"),
+                    createBaseVNode("th", null, "Способность")
+                  ])
+                ], -1)),
+                createBaseVNode("tbody", null, [
+                  (openBlock(true), createElementBlock(Fragment, null, renderList(unref(chipPrices), (r) => {
+                    return openBlock(), createElementBlock("tr", {
+                      key: r[0]
                     }, [
-                      createBaseVNode("img", {
-                        class: "pixel",
-                        src: unref(item)(b.id).icon,
-                        alt: "",
-                        width: "64",
-                        height: "64"
-                      }, null, 8, _hoisted_14),
-                      createBaseVNode("b", null, toDisplayString(unref(item)(b.id).name), 1),
-                      createBaseVNode("span", null, "с " + toDisplayString(b.form) + "-й формы", 1)
-                    ], 8, _hoisted_13);
+                      createBaseVNode("th", _hoisted_36, toDisplayString(r[0]), 1),
+                      (openBlock(true), createElementBlock(Fragment, null, renderList(r.slice(1), (x) => {
+                        return openBlock(), createElementBlock("td", { key: x }, toDisplayString(x), 1);
+                      }), 128))
+                    ]);
                   }), 128))
-                ])) : createCommentVNode("", true),
-                l.c.id === "звёзды" ? (openBlock(), createBlock(_sfc_main$5, {
-                  key: 5,
-                  id: "terminal"
-                })) : createCommentVNode("", true)
+                ])
+              ])
+            ])
+          ])
+        ], 64)) : createCommentVNode("", true),
+        b.value.families.length ? (openBlock(), createElementBlock("section", _hoisted_37, [
+          _cache[21] || (_cache[21] = createBaseVNode("h2", null, "Во что растут клинки", -1)),
+          createBaseVNode("div", _hoisted_38, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(b.value.families, (f) => {
+              return openBlock(), createElementBlock("div", {
+                key: f.title,
+                class: "kins-one"
+              }, [
+                createBaseVNode("div", null, [
+                  createBaseVNode("h3", null, toDisplayString(f.title), 1),
+                  createBaseVNode("p", _hoisted_39, toDisplayString(f.note), 1)
+                ]),
+                createBaseVNode("ol", null, [
+                  (openBlock(true), createElementBlock(Fragment, null, renderList(f.ids, (w) => {
+                    return openBlock(), createElementBlock("li", { key: w }, [
+                      createBaseVNode("a", {
+                        href: `item/${w}/`
+                      }, [
+                        createBaseVNode("img", {
+                          class: "pixel",
+                          src: unref(item)(w).icon,
+                          alt: "",
+                          width: "96",
+                          height: "96",
+                          loading: "lazy"
+                        }, null, 8, _hoisted_41),
+                        createBaseVNode("b", null, toDisplayString(unref(item)(w).name), 1)
+                      ], 8, _hoisted_40)
+                    ]);
+                  }), 128))
+                ])
               ]);
             }), 128))
-          ], 512),
-          createBaseVNode("form", {
-            class: "term-line",
-            onSubmit: _cache[3] || (_cache[3] = withModifiers(($event) => run(typed.value), ["prevent"]))
-          }, [
-            _cache[11] || (_cache[11] = createBaseVNode("label", { for: "cmd" }, ">", -1)),
-            withDirectives(createBaseVNode("input", {
-              id: "cmd",
-              "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => typed.value = $event),
-              type: "text",
-              autocomplete: "off",
-              autocapitalize: "off",
-              spellcheck: "false",
-              "aria-label": "Команда",
-              placeholder: "введите команду",
-              onKeydown: [
-                _cache[1] || (_cache[1] = withKeys(withModifiers(($event) => recall(-1), ["prevent"]), ["up"])),
-                _cache[2] || (_cache[2] = withKeys(withModifiers(($event) => recall(1), ["prevent"]), ["down"]))
-              ]
-            }, null, 544), [
-              [vModelText, typed.value]
+          ])
+        ])) : createCommentVNode("", true),
+        b.value.gear.length ? (openBlock(), createElementBlock("section", _hoisted_42, [
+          _cache[22] || (_cache[22] = createBaseVNode("h2", null, "Снаряжение", -1)),
+          createVNode(_sfc_main$1, {
+            ids: b.value.gear,
+            size: 96
+          }, null, 8, ["ids"])
+        ])) : createCommentVNode("", true),
+        createBaseVNode("section", _hoisted_43, [
+          createBaseVNode("div", null, [
+            _cache[23] || (_cache[23] = createBaseVNode("h2", null, "Советы", -1)),
+            createBaseVNode("ul", _hoisted_44, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(b.value.tips, (t) => {
+                return openBlock(), createElementBlock("li", { key: t }, [
+                  createVNode(_sfc_main$2, { t }, null, 8, ["t"])
+                ]);
+              }), 128))
             ])
-          ], 32),
-          createBaseVNode("div", _hoisted_15, [
-            (openBlock(true), createElementBlock(Fragment, null, renderList(unref(shown), (c) => {
-              return openBlock(), createElementBlock("button", {
-                key: c.id,
-                type: "button",
-                onClick: ($event) => run(c.label)
-              }, toDisplayString(c.label), 9, _hoisted_16);
-            }), 128))
+          ]),
+          createBaseVNode("div", null, [
+            _cache[24] || (_cache[24] = createBaseVNode("h2", null, "Созвучие с союзником", -1)),
+            createBaseVNode("ul", _hoisted_45, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(others.value, (o) => {
+                return openBlock(), createElementBlock("li", {
+                  key: o.id
+                }, [
+                  createBaseVNode("img", {
+                    src: `banners/${o.id}-mark.webp`,
+                    alt: "",
+                    width: "36",
+                    height: "36"
+                  }, null, 8, _hoisted_46),
+                  createBaseVNode("p", null, [
+                    createBaseVNode("b", null, toDisplayString(o.any ? "С любой другой кровью" : unref(bloods)[o.id].name) + ": " + toDisplayString(o.name.replace(/^./, (c) => c.toLowerCase())) + ".", 1),
+                    createTextVNode(" " + toDisplayString(o.gives), 1)
+                  ])
+                ]);
+              }), 128))
+            ]),
+            _cache[25] || (_cache[25] = createBaseVNode("p", null, [
+              createBaseVNode("a", { href: "blood/#accord" }, "Как оно работает")
+            ], -1))
           ])
         ])
-      ]);
-    };
-  }
-};
-const _hoisted_1$1 = { class: "dark" };
-const _hoisted_2$1 = { class: "voice dark-voice" };
-const _hoisted_3$1 = { class: "soft" };
-const _hoisted_4$1 = { class: "dark-ask" };
-const _hoisted_5 = ["aria-pressed", "onClick"];
-const _hoisted_6 = {
-  class: "dark-answer voice",
-  role: "status"
-};
-const _hoisted_7 = { key: 0 };
-const _hoisted_8 = {
-  class: "dark-blade",
-  href: "item/all_black/"
-};
-const _hoisted_9 = ["src"];
-const W = 72, H = 40;
-const _sfc_main$1 = {
-  __name: "Watcher",
-  props: { id: String, blood: Object },
-  setup(__props) {
-    const asked = reactive(/* @__PURE__ */ new Set([0]));
-    const now = ref(0);
-    const all = computed(() => asked.size === questions.length);
-    function ask(i) {
-      now.value = i;
-      asked.add(i);
-    }
-    const canvas = ref(null);
-    let raf, look = [0, 0], at = [0, 0], lid = 1, blink = 0, idle = 0;
-    const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function draw() {
-      var _a;
-      const ctx = (_a = canvas.value) == null ? void 0 : _a.getContext("2d");
-      if (!ctx) return;
-      const img = ctx.createImageData(W, H);
-      const put = (x, y, c) => {
-        const k = (y * W + x) * 4;
-        img.data.set([...c, 255], k);
-      };
-      for (let x = 0; x < W; x++) for (let y = 0; y < H; y++) {
-        const u = (x + 0.5 - W / 2) / (W / 2 - 1), half = (H / 2 - 2) * Math.pow(Math.max(0, 1 - u * u), 0.8) * lid;
-        const v = y + 0.5 - H / 2;
-        if (Math.abs(v) > half + 1.2) continue;
-        if (Math.abs(v) > half - 0.9) {
-          put(x, y, [201, 155, 255]);
-          continue;
-        }
-        const dx = x + 0.5 - W / 2 - at[0], dy = v - at[1], r = Math.hypot(dx, dy);
-        if (Math.abs(dx) < 2.1 * (1 - Math.abs(dy) / 10) && Math.abs(dy) < 10) put(x, y, [8, 2, 18]);
-        else if (r < 13) put(x, y, r > 11.6 ? [92, 38, 160] : (Math.round(Math.atan2(dy, dx) * 9) + Math.round(r / 3)) % 3 ? [139, 74, 224] : [176, 112, 255]);
-        else put(x, y, r < 15 ? [44, 20, 74] : [28, 12, 50]);
-      }
-      ctx.putImageData(img, 0, 0);
-    }
-    function tick(t) {
-      if (t - idle > 4e3) look = [Math.sin(t / 2600) * 9, Math.sin(t / 1900) * 2];
-      at = at.map((a, i) => a + (look[i] - a) * 0.12);
-      if (t > blink + 5200) blink = t;
-      const b = (t - blink) / 260;
-      lid = b < 1 ? Math.abs(1 - b * 2) : 1;
-      draw();
-      raf = requestAnimationFrame(tick);
-    }
-    function follow(e) {
-      var _a;
-      const r = (_a = canvas.value) == null ? void 0 : _a.getBoundingClientRect();
-      if (!r) return;
-      const dx = e.clientX - r.left - r.width / 2, dy = e.clientY - r.top - r.height / 2, d = Math.hypot(dx, dy) || 1, far = Math.min(1, d / 420);
-      look = [dx / d * 17 * far, dy / d * 5 * far];
-      idle = performance.now();
-    }
-    onMounted(() => {
-      draw();
-      if (!still()) {
-        addEventListener("pointermove", follow);
-        raf = requestAnimationFrame(tick);
-      }
-    });
-    onBeforeUnmount(() => {
-      cancelAnimationFrame(raf);
-      removeEventListener("pointermove", follow);
-    });
-    return (_ctx, _cache) => {
-      return openBlock(), createElementBlock("article", _hoisted_1$1, [
-        createBaseVNode("canvas", {
-          ref_key: "canvas",
-          ref: canvas,
-          class: "pixel eye",
-          width: W,
-          height: H,
-          role: "img",
-          "aria-label": "Глаз Наблюдателя"
-        }, null, 512),
-        createBaseVNode("h1", null, toDisplayString(__props.blood.full), 1),
-        createBaseVNode("div", _hoisted_2$1, [
-          (openBlock(true), createElementBlock(Fragment, null, renderList(__props.blood.voice, (v) => {
-            return openBlock(), createElementBlock("p", { key: v }, toDisplayString(v), 1);
-          }), 128))
-        ]),
-        createBaseVNode("p", _hoisted_3$1, toDisplayString(__props.blood.short) + " Спрашивайте. Отвечает Наблюдатель.", 1),
-        createBaseVNode("div", _hoisted_4$1, [
-          (openBlock(true), createElementBlock(Fragment, null, renderList(unref(questions), (q, i) => {
-            return openBlock(), createElementBlock("button", {
-              key: q.q,
-              type: "button",
-              class: "pick",
-              "aria-pressed": now.value === i,
-              onClick: ($event) => ask(i)
-            }, toDisplayString(q.q), 9, _hoisted_5);
-          }), 128))
-        ]),
-        createBaseVNode("div", _hoisted_6, [
-          (openBlock(true), createElementBlock(Fragment, null, renderList(unref(questions)[now.value].a, (a) => {
-            return openBlock(), createBlock(_sfc_main$4, {
-              key: a,
-              as: "p",
-              t: a
-            }, null, 8, ["t"]);
-          }), 128)),
-          all.value ? (openBlock(), createElementBlock("p", _hoisted_7, [
-            createVNode(_sfc_main$5, { id: "eye" })
-          ])) : createCommentVNode("", true)
-        ]),
-        createBaseVNode("a", _hoisted_8, [
-          createBaseVNode("img", {
-            class: "pixel",
-            src: unref(item)("all_black").icon,
-            alt: "",
-            width: "128",
-            height: "128"
-          }, null, 8, _hoisted_9),
-          _cache[0] || (_cache[0] = createBaseVNode("span", null, [
-            createBaseVNode("b", null, "Все-Чёрный"),
-            createTextVNode("Единственный клинок бездны")
-          ], -1))
-        ])
-      ]);
-    };
-  }
-};
-const _hoisted_1 = { class: "page" };
-const _hoisted_2 = {
-  class: "kin",
-  "aria-label": "Другая кровь"
-};
-const _hoisted_3 = ["href", "aria-current"];
-const _hoisted_4 = ["src"];
-const _sfc_main = {
-  __name: "Blood",
-  props: { id: String, hash: String },
-  setup(__props) {
-    const props = __props;
-    const blood = computed(() => bloods[props.id]);
-    const guide = computed(() => ({ book: _sfc_main$3, terminal: _sfc_main$2, eye: _sfc_main$1 })[blood.value.guide]);
-    return (_ctx, _cache) => {
-      return openBlock(), createElementBlock("div", _hoisted_1, [
-        createBaseVNode("nav", _hoisted_2, [
-          (openBlock(true), createElementBlock(Fragment, null, renderList(unref(ORDER), (b) => {
-            return openBlock(), createElementBlock("a", {
-              key: b,
-              href: `blood/${b}/`,
-              "aria-current": b === __props.id ? "page" : null
-            }, [
-              createBaseVNode("img", {
-                class: "pixel",
-                src: `images/crests/${b}.png`,
-                alt: "",
-                width: "40",
-                height: "40"
-              }, null, 8, _hoisted_4),
-              createBaseVNode("span", null, toDisplayString(unref(bloods)[b].name), 1)
-            ], 8, _hoisted_3);
-          }), 128))
-        ]),
-        (openBlock(), createBlock(resolveDynamicComponent(guide.value), {
-          id: __props.id,
-          blood: blood.value,
-          hash: __props.hash
-        }, null, 8, ["id", "blood", "hash"]))
       ]);
     };
   }

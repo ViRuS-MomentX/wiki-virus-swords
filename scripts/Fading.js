@@ -1,34 +1,39 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./T.js";
-import { f as fading } from "./index.js";
-import { c as createElementBlock, B as createVNode, C as withCtx, b as createBaseVNode, u as unref, F as Fragment, e as renderList, i as createTextVNode, t as toDisplayString, a as openBlock } from "./vue.js";
+import { f as fading, g as garden } from "./events2.js";
+import { c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, u as unref, F as Fragment, e as renderList, t as toDisplayString, a as openBlock } from "./vue.js";
+import "./index.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "part" };
 const _hoisted_3 = { class: "part" };
 const _hoisted_4 = { class: "suns" };
 const _hoisted_5 = {
-  viewBox: "0 0 40 40",
-  width: "92",
-  height: "92",
-  "shape-rendering": "crispEdges",
+  viewBox: "3 3 34 34",
   "aria-hidden": "true"
 };
-const _hoisted_6 = ["id"];
-const _hoisted_7 = ["fill", "stroke"];
-const _hoisted_8 = ["x", "y", "width", "height", "clip-path"];
-const _hoisted_9 = { class: "soft" };
-const _hoisted_10 = { class: "part" };
-const _hoisted_11 = { class: "tips-plain" };
-const _hoisted_12 = { class: "part" };
+const _hoisted_6 = ["d", "fill"];
+const _hoisted_7 = { class: "mute" };
+const _hoisted_8 = { class: "part half" };
+const _hoisted_9 = { class: "steps garden-steps" };
+const _hoisted_10 = { class: "notes" };
+const _hoisted_11 = { class: "part" };
+const SUN = "#ffd763", FIRE = "#ff8a3c";
 const _sfc_main = {
   __name: "Fading",
   setup(__props) {
+    const SUNS = [
+      [["M4 4H26V16H36V36H4z", SUN]],
+      [["M4 4H16V30H36V36H4z", SUN]],
+      [["M4 4H11V36H4z", SUN]],
+      [["M3 3H37V37H3zM5 5V35H35V5z", FIRE], ["M5 5H35V35H5zM5.6 5.6V34.4H34.4V5.6z", SUN]],
+      [["M3.5 3.5H36.5V36.5H3.5zM4.3 4.3V35.7H35.7V4.3z", FIRE]]
+    ];
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
         createVNode(_sfc_main$1, {
           title: "Угасание",
-          up: ["world/", "Мир"],
+          up: ["events/", "События"],
           pic: "garden",
           alt: "Сад погасших звёзд: великан лежит на острове в Краю"
         }, {
@@ -38,9 +43,10 @@ const _sfc_main = {
           _: 1
         }),
         createBaseVNode("section", _hoisted_2, [
+          _cache[1] || (_cache[1] = createBaseVNode("h2", null, "Отчего оно начинается", -1)),
           createVNode(_sfc_main$2, {
             as: "p",
-            class: "fade-start",
+            class: "lead",
             t: unref(fading).start
           }, null, 8, ["t"])
         ]),
@@ -52,59 +58,44 @@ const _sfc_main = {
                 key: s.days
               }, [
                 (openBlock(), createElementBlock("svg", _hoisted_5, [
-                  createBaseVNode("defs", null, [
-                    createBaseVNode("clipPath", {
-                      id: `sun${i}`
-                    }, [..._cache[1] || (_cache[1] = [
-                      createBaseVNode("rect", {
-                        x: "4",
-                        y: "4",
-                        width: "32",
-                        height: "32"
-                      }, null, -1)
-                    ])], 8, _hoisted_6)
-                  ]),
-                  createBaseVNode("rect", {
-                    x: "4",
-                    y: "4",
-                    width: "32",
-                    height: "32",
-                    fill: i > 3 ? "#0a0e28" : "#ffd763",
-                    stroke: i > 2 ? "#ff8a3c" : "none",
-                    "stroke-width": "2"
-                  }, null, 8, _hoisted_7),
-                  createBaseVNode("rect", {
-                    x: [26, 16, 11, 5.5, 4][i],
-                    y: [-4, -2, 2, 5.5, 4][i],
-                    width: [20, 30, 32, 29, 32][i],
-                    height: [20, 32, 40, 29, 32][i],
-                    fill: "#0a0e28",
-                    "clip-path": `url(#sun${i})`
-                  }, null, 8, _hoisted_8)
+                  (openBlock(true), createElementBlock(Fragment, null, renderList(SUNS[i], ([d, c]) => {
+                    return openBlock(), createElementBlock("path", {
+                      key: d,
+                      d,
+                      fill: c,
+                      "fill-rule": "evenodd"
+                    }, null, 8, _hoisted_6);
+                  }), 128))
                 ])),
-                createBaseVNode("div", null, [
-                  createBaseVNode("p", _hoisted_9, "Сутки " + toDisplayString(s.days), 1),
-                  createBaseVNode("h3", null, toDisplayString(s.name), 1),
-                  createBaseVNode("p", null, toDisplayString(s.see), 1)
-                ])
+                createBaseVNode("p", _hoisted_7, "Сутки " + toDisplayString(s.days), 1),
+                createBaseVNode("h3", null, toDisplayString(s.name), 1),
+                createBaseVNode("p", null, toDisplayString(s.see), 1)
               ]);
             }), 128))
           ])
         ]),
-        createBaseVNode("section", _hoisted_10, [
-          _cache[3] || (_cache[3] = createBaseVNode("h2", null, "Как это закончить", -1)),
-          _cache[4] || (_cache[4] = createBaseVNode("p", null, [
-            createTextVNode("Дорога ведёт в "),
-            createBaseVNode("a", { href: "world/garden/" }, "Сад погасших звёзд"),
-            createTextVNode(".")
-          ], -1)),
-          createBaseVNode("ul", _hoisted_11, [
-            (openBlock(true), createElementBlock(Fragment, null, renderList(unref(fading).end, (e) => {
-              return openBlock(), createElementBlock("li", { key: e }, toDisplayString(e), 1);
-            }), 128))
+        createBaseVNode("section", _hoisted_8, [
+          createBaseVNode("div", null, [
+            _cache[3] || (_cache[3] = createBaseVNode("h2", null, "Сад погасших звёзд", -1)),
+            createBaseVNode("p", null, toDisplayString(unref(garden).find), 1),
+            createBaseVNode("ol", _hoisted_9, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(unref(garden).steps, (s) => {
+                return openBlock(), createElementBlock("li", { key: s }, [
+                  createBaseVNode("p", null, toDisplayString(s), 1)
+                ]);
+              }), 128))
+            ])
+          ]),
+          createBaseVNode("div", null, [
+            _cache[4] || (_cache[4] = createBaseVNode("h2", null, "Как это закончить", -1)),
+            createBaseVNode("ul", _hoisted_10, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList([...unref(fading).end, ...unref(garden).notes], (e) => {
+                return openBlock(), createElementBlock("li", { key: e }, toDisplayString(e), 1);
+              }), 128))
+            ])
           ])
         ]),
-        createBaseVNode("section", _hoisted_12, [
+        createBaseVNode("section", _hoisted_11, [
           _cache[5] || (_cache[5] = createBaseVNode("h2", null, "А если снова?", -1)),
           createBaseVNode("p", null, toDisplayString(unref(fading).second), 1)
         ])

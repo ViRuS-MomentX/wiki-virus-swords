@@ -1,184 +1,245 @@
-import { _ as _sfc_main$1 } from "./PageHead.js";
-import { _ as _sfc_main$2 } from "./Banners.js";
-import { o as quiz, b as bloods, O as ORDER, s as accordOf } from "./index.js";
-import { c as createElementBlock, B as createVNode, C as withCtx, b as createBaseVNode, F as Fragment, t as toDisplayString, u as unref, e as renderList, i as createTextVNode, p as computed, k as ref, a as openBlock, j as createCommentVNode } from "./vue.js";
-import "./codex.js";
+import { O as ORDER, b as bloods, q as accordRules, r as accordOf } from "./index.js";
+import { k as ref, a as openBlock, c as createElementBlock, b as createBaseVNode, F as Fragment, e as renderList, u as unref, H as normalizeStyle, t as toDisplayString, h as createTextVNode, p as computed, B as createVNode, D as withCtx } from "./vue.js";
+import { _ as _sfc_main$2 } from "./PageHead.js";
+import { _ as _sfc_main$3 } from "./T.js";
+import { c as codex } from "./codex.js";
+const _hoisted_1$1 = ["data-tint"];
+const _hoisted_2$1 = {
+  class: "accord-ring",
+  role: "group",
+  "aria-label": "Ваша кровь"
+};
+const _hoisted_3$1 = {
+  viewBox: "0 0 400 400",
+  "aria-hidden": "true"
+};
+const _hoisted_4$1 = ["id", "x1", "y1", "x2", "y2"];
+const _hoisted_5$1 = ["stop-color"];
+const _hoisted_6$1 = ["stop-color"];
+const _hoisted_7$1 = ["x1", "y1", "x2", "y2", "stroke"];
+const _hoisted_8$1 = ["data-tint", "aria-pressed", "onClick"];
+const _hoisted_9$1 = ["src"];
+const _hoisted_10$1 = {
+  class: "accord-gifts",
+  "aria-live": "polite"
+};
+const _hoisted_11$1 = { class: "rows" };
+const _hoisted_12$1 = { class: "accord-with" };
+const _hoisted_13$1 = ["src"];
+const _hoisted_14$1 = { class: "name" };
+const _hoisted_15$1 = { class: "notes accord-rules" };
+const _sfc_main$1 = {
+  __name: "Accords",
+  props: { blood: { type: String, default: "" } },
+  setup(__props) {
+    const props = __props;
+    const me = ref(props.blood || "ember");
+    const spot = (i) => {
+      const a = -Math.PI / 2 + i * Math.PI / 3;
+      return [200 + Math.cos(a) * 148, 200 + Math.sin(a) * 148];
+    };
+    const spots = Object.fromEntries(ORDER.map((id, i) => [id, spot(i)]));
+    const pairs = computed(() => ORDER.filter((id) => id !== me.value).map((id) => ({ id, ...accordOf(me.value, id) })));
+    const COLOUR = { ember: "#ff8038", sky: "#86c9ff", steel: "#93e060", night: "#a3a8ff", techno: "#45e0cb", abyss: "#bb86ff" };
+    return (_ctx, _cache) => {
+      return openBlock(), createElementBlock(Fragment, null, [
+        createBaseVNode("div", {
+          class: "accord",
+          "data-tint": me.value
+        }, [
+          createBaseVNode("div", _hoisted_2$1, [
+            (openBlock(), createElementBlock("svg", _hoisted_3$1, [
+              createBaseVNode("defs", null, [
+                (openBlock(true), createElementBlock(Fragment, null, renderList(pairs.value, (p) => {
+                  return openBlock(), createElementBlock("linearGradient", {
+                    id: `to-${p.id}`,
+                    key: p.id,
+                    gradientUnits: "userSpaceOnUse",
+                    x1: unref(spots)[me.value][0],
+                    y1: unref(spots)[me.value][1],
+                    x2: unref(spots)[p.id][0],
+                    y2: unref(spots)[p.id][1]
+                  }, [
+                    createBaseVNode("stop", {
+                      "stop-color": COLOUR[me.value]
+                    }, null, 8, _hoisted_5$1),
+                    createBaseVNode("stop", {
+                      offset: "1",
+                      "stop-color": COLOUR[p.id]
+                    }, null, 8, _hoisted_6$1)
+                  ], 8, _hoisted_4$1);
+                }), 128))
+              ]),
+              (openBlock(true), createElementBlock(Fragment, null, renderList(pairs.value, (p) => {
+                return openBlock(), createElementBlock("line", {
+                  key: p.id,
+                  x1: unref(spots)[me.value][0],
+                  y1: unref(spots)[me.value][1],
+                  x2: unref(spots)[p.id][0],
+                  y2: unref(spots)[p.id][1] + 0.01,
+                  stroke: `url(#to-${p.id})`,
+                  "stroke-width": "3",
+                  "stroke-linecap": "round"
+                }, null, 8, _hoisted_7$1);
+              }), 128))
+            ])),
+            (openBlock(true), createElementBlock(Fragment, null, renderList(unref(ORDER), (id) => {
+              return openBlock(), createElementBlock("button", {
+                key: id,
+                type: "button",
+                "data-tint": id,
+                "aria-pressed": me.value === id,
+                style: normalizeStyle({ left: unref(spots)[id][0] / 4 + "%", top: unref(spots)[id][1] / 4 + "%" }),
+                onClick: ($event) => me.value = id
+              }, [
+                createBaseVNode("img", {
+                  src: `banners/${id}-mark.webp`,
+                  alt: "",
+                  width: "52",
+                  height: "52"
+                }, null, 8, _hoisted_9$1),
+                createBaseVNode("span", null, toDisplayString(unref(bloods)[id].name), 1)
+              ], 12, _hoisted_8$1);
+            }), 128))
+          ]),
+          createBaseVNode("div", _hoisted_10$1, [
+            createBaseVNode("ul", _hoisted_11$1, [
+              (openBlock(true), createElementBlock(Fragment, null, renderList(pairs.value, (p) => {
+                return openBlock(), createElementBlock("li", {
+                  key: p.id
+                }, [
+                  createBaseVNode("span", _hoisted_12$1, [
+                    createBaseVNode("img", {
+                      src: `banners/${p.id}-mark.webp`,
+                      alt: "",
+                      width: "34",
+                      height: "34"
+                    }, null, 8, _hoisted_13$1),
+                    createTextVNode(toDisplayString(unref(bloods)[p.id].name), 1)
+                  ]),
+                  createBaseVNode("div", null, [
+                    createBaseVNode("b", _hoisted_14$1, toDisplayString(p.name), 1),
+                    createBaseVNode("p", null, toDisplayString(p.gives), 1)
+                  ])
+                ]);
+              }), 128))
+            ])
+          ])
+        ], 8, _hoisted_1$1),
+        createBaseVNode("ul", _hoisted_15$1, [
+          (openBlock(true), createElementBlock(Fragment, null, renderList(unref(accordRules), (r) => {
+            return openBlock(), createElementBlock("li", { key: r }, toDisplayString(r), 1);
+          }), 128))
+        ])
+      ], 64);
+    };
+  }
+};
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "part" };
-const _hoisted_3 = { class: "part choose" };
-const _hoisted_4 = {
-  id: "quiz",
-  class: "quiz cloth",
+const _hoisted_3 = { class: "kin" };
+const _hoisted_4 = ["data-tint"];
+const _hoisted_5 = ["href"];
+const _hoisted_6 = ["src"];
+const _hoisted_7 = { class: "name" };
+const _hoisted_8 = { class: "mute" };
+const _hoisted_9 = { class: "mute" };
+const _hoisted_10 = { class: "part" };
+const _hoisted_11 = { class: "kin" };
+const _hoisted_12 = ["data-tint"];
+const _hoisted_13 = ["href"];
+const _hoisted_14 = ["src"];
+const _hoisted_15 = { class: "name" };
+const _hoisted_16 = { class: "mute" };
+const _hoisted_17 = { class: "mute" };
+const _hoisted_18 = {
+  id: "accord",
+  class: "part",
   tabindex: "-1"
 };
-const _hoisted_5 = { class: "soft" };
-const _hoisted_6 = { class: "quiz-a" };
-const _hoisted_7 = ["onClick"];
-const _hoisted_8 = {
-  key: 1,
-  class: "quiz-end",
-  role: "status"
-};
-const _hoisted_9 = ["src"];
-const _hoisted_10 = ["href"];
-const _hoisted_11 = { class: "best" };
-const _hoisted_12 = ["href"];
-const _hoisted_13 = { class: "part" };
-const _hoisted_14 = { class: "accord" };
-const _hoisted_15 = ["aria-pressed", "aria-label", "onClick"];
-const _hoisted_16 = ["src"];
-const _hoisted_17 = {
-  class: "accord-is cloth",
-  role: "status"
-};
+const _hoisted_19 = { class: "part" };
 const _sfc_main = {
   __name: "Bloods",
   setup(__props) {
-    const picked = ref([]);
-    const step = computed(() => picked.value.length);
-    const result = computed(() => {
-      if (step.value < quiz.length) return null;
-      const points = {};
-      for (const id of picked.value) points[id] = (points[id] || 0) + 1;
-      return [...picked.value].reverse().sort((a, b) => points[b] - points[a])[0];
-    });
-    const one = ref("ember"), two = ref("sky");
-    const accord = computed(() => accordOf(one.value, two.value));
-    const rows = [
-      ["Урон вблизи", "ember"],
-      ["Полёт", "sky", "night"],
-      ["Живучесть", "steel"],
-      ["Помощь отряду", "sky"],
-      ["Своя машина и чипы", "techno"],
-      ["Один удар вместо тысячи слов", "abyss"]
-    ];
+    const start = ORDER.filter((id) => bloods[id].start), later = ORDER.filter((id) => !bloods[id].start);
+    const forms = (id) => codex.blood.find((b) => b.id === id).formless ? "без форм" : id === "ember" ? "4 формы" : "5 форм";
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "Кровь" }, {
-          default: withCtx(() => [..._cache[1] || (_cache[1] = [
-            createBaseVNode("p", null, "Кровь — это ваш класс. От неё зависит, что вы умеете, какой храм ваш дом и какие клинки вас слушаются. Выберите знамя, и про эту кровь расскажет её путеводитель.", -1)
+        createVNode(_sfc_main$2, { title: "Кровь" }, {
+          default: withCtx(() => [..._cache[0] || (_cache[0] = [
+            createBaseVNode("p", null, "Кровь — это ваш класс. От неё зависят дары, храм и клинки, которые вас слушаются. Растёт она формами: каждая даёт новый дар и новое оружие.", -1)
           ])]),
           _: 1
         }),
         createBaseVNode("section", _hoisted_2, [
-          _cache[2] || (_cache[2] = createBaseVNode("h2", { class: "hide" }, "Шесть кровей", -1)),
-          createVNode(_sfc_main$2)
-        ]),
-        createBaseVNode("div", _hoisted_3, [
-          createBaseVNode("section", _hoisted_4, [
-            _cache[4] || (_cache[4] = createBaseVNode("h2", null, "Какая кровь моя?", -1)),
-            !result.value ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
-              createBaseVNode("p", _hoisted_5, "Вопрос " + toDisplayString(step.value + 1) + " из " + toDisplayString(unref(quiz).length), 1),
-              createBaseVNode("h3", null, toDisplayString(unref(quiz)[step.value].q), 1),
-              createBaseVNode("div", _hoisted_6, [
-                (openBlock(true), createElementBlock(Fragment, null, renderList(unref(quiz)[step.value].a, ([text, id]) => {
-                  return openBlock(), createElementBlock("button", {
-                    key: text,
-                    type: "button",
-                    class: "pick",
-                    onClick: ($event) => picked.value.push(id)
-                  }, toDisplayString(text), 9, _hoisted_7);
-                }), 128))
-              ])
-            ], 64)) : (openBlock(), createElementBlock("div", _hoisted_8, [
-              createBaseVNode("img", {
-                class: "pixel",
-                src: `images/crests/${result.value}.png`,
-                alt: "",
-                width: "128",
-                height: "128"
-              }, null, 8, _hoisted_9),
-              createBaseVNode("div", null, [
-                createBaseVNode("h3", null, toDisplayString(unref(bloods)[result.value].full), 1),
-                createBaseVNode("p", null, toDisplayString(unref(bloods)[result.value].short) + " " + toDisplayString(unref(bloods)[result.value].fits), 1),
-                createBaseVNode("p", null, [
-                  createBaseVNode("a", {
-                    class: "tag",
-                    href: `blood/${result.value}/`
-                  }, "Узнать про неё всё", 8, _hoisted_10),
-                  _cache[3] || (_cache[3] = createTextVNode()),
-                  createBaseVNode("button", {
-                    type: "button",
-                    class: "tag quiet",
-                    onClick: _cache[0] || (_cache[0] = ($event) => picked.value = [])
-                  }, "Заново")
-                ])
-              ])
-            ]))
-          ]),
-          createBaseVNode("section", null, [
-            _cache[5] || (_cache[5] = createBaseVNode("h2", null, "За что её берут", -1)),
-            createBaseVNode("ul", _hoisted_11, [
-              (openBlock(), createElementBlock(Fragment, null, renderList(rows, ([what, ...who]) => {
-                return createBaseVNode("li", { key: what }, [
-                  createBaseVNode("span", null, toDisplayString(what), 1),
-                  createBaseVNode("b", null, [
-                    (openBlock(true), createElementBlock(Fragment, null, renderList(who, (id, i) => {
-                      return openBlock(), createElementBlock(Fragment, { key: id }, [
-                        i ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
-                          createTextVNode(" и ")
-                        ], 64)) : createCommentVNode("", true),
-                        createBaseVNode("a", {
-                          href: `blood/${id}/`
-                        }, toDisplayString(unref(bloods)[id].name), 9, _hoisted_12)
-                      ], 64);
-                    }), 128))
-                  ])
-                ]);
-              }), 64))
-            ])
+          _cache[1] || (_cache[1] = createBaseVNode("h2", null, "Выбирают при первом входе", -1)),
+          createBaseVNode("ul", _hoisted_3, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(unref(start), (id) => {
+              return openBlock(), createElementBlock("li", {
+                key: id,
+                "data-tint": id
+              }, [
+                createBaseVNode("a", {
+                  href: `blood/${id}/`
+                }, [
+                  createBaseVNode("img", {
+                    src: `banners/${id}.webp`,
+                    alt: "",
+                    width: "640",
+                    height: "1007"
+                  }, null, 8, _hoisted_6),
+                  createBaseVNode("b", _hoisted_7, toDisplayString(unref(bloods)[id].full), 1),
+                  createBaseVNode("p", null, toDisplayString(unref(bloods)[id].short), 1),
+                  createBaseVNode("p", _hoisted_8, toDisplayString(unref(bloods)[id].fits), 1),
+                  createBaseVNode("p", _hoisted_9, toDisplayString(unref(bloods)[id].homeName) + ", " + toDisplayString(forms(id)), 1)
+                ], 8, _hoisted_5)
+              ], 8, _hoisted_4);
+            }), 128))
           ])
         ]),
-        createBaseVNode("section", _hoisted_13, [
-          _cache[8] || (_cache[8] = createBaseVNode("h2", null, "Созвучие", -1)),
-          _cache[9] || (_cache[9] = createBaseVNode("p", null, "Два союзника разной крови простояли рядом 10 секунд — и получили общий дар. Он держится, пока вы не дальше 14 блоков друг от друга.", -1)),
-          createBaseVNode("div", _hoisted_14, [
-            (openBlock(true), createElementBlock(Fragment, null, renderList([one.value, two.value], (m, i) => {
-              return openBlock(), createElementBlock("fieldset", { key: i }, [
-                createBaseVNode("legend", null, toDisplayString(i ? "Кровь друга" : "Ваша кровь"), 1),
-                (openBlock(true), createElementBlock(Fragment, null, renderList(unref(ORDER), (id) => {
-                  return openBlock(), createElementBlock("button", {
-                    key: id,
-                    type: "button",
-                    class: "crest-pick",
-                    "aria-pressed": m === id,
-                    "aria-label": unref(bloods)[id].name,
-                    onClick: ($event) => i ? two.value = id : one.value = id
-                  }, [
-                    createBaseVNode("img", {
-                      class: "pixel",
-                      src: `images/crests/${id}.png`,
-                      alt: "",
-                      width: "56",
-                      height: "56"
-                    }, null, 8, _hoisted_16),
-                    createBaseVNode("span", null, toDisplayString(unref(bloods)[id].name), 1)
-                  ], 8, _hoisted_15);
-                }), 128))
-              ]);
-            }), 128)),
-            createBaseVNode("div", _hoisted_17, [
-              accord.value ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
-                createBaseVNode("h3", null, toDisplayString(accord.value.name), 1),
-                createBaseVNode("p", null, toDisplayString(accord.value.gives), 1)
-              ], 64)) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
-                _cache[6] || (_cache[6] = createBaseVNode("h3", null, "Ничего", -1)),
-                _cache[7] || (_cache[7] = createBaseVNode("p", null, "Одинаковая кровь не звучит. Найдите друга с другой.", -1))
-              ], 64))
-            ])
+        createBaseVNode("section", _hoisted_10, [
+          _cache[2] || (_cache[2] = createBaseVNode("h2", null, "Получают позже", -1)),
+          createBaseVNode("ul", _hoisted_11, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(unref(later), (id) => {
+              return openBlock(), createElementBlock("li", {
+                key: id,
+                "data-tint": id
+              }, [
+                createBaseVNode("a", {
+                  href: `blood/${id}/`
+                }, [
+                  createBaseVNode("img", {
+                    src: `banners/${id}.webp`,
+                    alt: "",
+                    width: "640",
+                    height: "1007",
+                    loading: "lazy"
+                  }, null, 8, _hoisted_14),
+                  createBaseVNode("b", _hoisted_15, toDisplayString(unref(bloods)[id].full), 1),
+                  createBaseVNode("p", null, toDisplayString(unref(bloods)[id].short), 1),
+                  createBaseVNode("p", _hoisted_16, toDisplayString(unref(bloods)[id].fits), 1),
+                  createBaseVNode("p", _hoisted_17, toDisplayString(unref(bloods)[id].homeName ? unref(bloods)[id].homeName + ", " : "") + toDisplayString(forms(id)), 1)
+                ], 8, _hoisted_13)
+              ], 8, _hoisted_12);
+            }), 128))
           ])
         ]),
-        _cache[10] || (_cache[10] = createBaseVNode("section", { class: "part" }, [
-          createBaseVNode("h2", null, "Можно ли сменить кровь?"),
-          createBaseVNode("p", null, "Да. Правый клик по алтарю чужого храма, кнопка крови, 20 его осколков. Новая кровь начинается с первой формы, а клинки прежней перестанут вас слушаться."),
-          createBaseVNode("p", null, [
-            createTextVNode("Две крови насовсем: "),
-            createBaseVNode("a", { href: "blood/techno/" }, "техно"),
-            createTextVNode(" и "),
-            createBaseVNode("a", { href: "blood/abyss/" }, "бездна"),
-            createTextVNode(". Из них дороги назад нет.")
-          ])
-        ], -1))
+        createBaseVNode("section", _hoisted_18, [
+          _cache[3] || (_cache[3] = createBaseVNode("h2", null, "Созвучие", -1)),
+          _cache[4] || (_cache[4] = createBaseVNode("p", { class: "lead mute under" }, "Два союзника разной крови встали рядом — и оба получили общий дар. Нажмите на свою кровь.", -1)),
+          createVNode(_sfc_main$1)
+        ]),
+        createBaseVNode("section", _hoisted_19, [
+          _cache[5] || (_cache[5] = createBaseVNode("h2", null, "Можно ли сменить кровь", -1)),
+          createVNode(_sfc_main$3, {
+            as: "p",
+            t: "Да. Пепельную, небесную и Терра кровь меняют у алтаря чужого храма за 20 его осколков. Формы прежней крови при этом пропадут."
+          }),
+          createVNode(_sfc_main$3, {
+            as: "p",
+            t: "Технокровь и бездна — дороги в один конец. Назад вернуться нельзя."
+          })
+        ])
       ]);
     };
   }

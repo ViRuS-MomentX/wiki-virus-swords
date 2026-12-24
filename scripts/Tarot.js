@@ -1,8 +1,8 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./Slot.js";
-import { u as item, D as altarOf } from "./index.js";
-import { c as tarot } from "./forge2.js";
-import { c as createElementBlock, B as createVNode, C as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, t as toDisplayString, i as createTextVNode, j as createCommentVNode, p as computed, k as ref, a as openBlock } from "./vue.js";
+import { j as item, F as altarOf } from "./index.js";
+import { c as tarot } from "./growth2.js";
+import { c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, t as toDisplayString, h as createTextVNode, i as createCommentVNode, p as computed, k as ref, a as openBlock } from "./vue.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "part tarot" };
@@ -14,13 +14,13 @@ const _hoisted_3 = {
 const _hoisted_4 = ["aria-pressed", "onClick"];
 const _hoisted_5 = ["src"];
 const _hoisted_6 = {
-  class: "deep card-is",
+  class: "card-is",
   role: "status"
 };
-const _hoisted_7 = { class: "voice" };
+const _hoisted_7 = { class: "mute" };
 const _hoisted_8 = {
   key: 0,
-  class: "soft"
+  class: "mute"
 };
 const _hoisted_9 = { class: "price" };
 const _hoisted_10 = ["href"];
@@ -34,7 +34,7 @@ const _sfc_main = {
       return openBlock(), createElementBlock("div", _hoisted_1, [
         createVNode(_sfc_main$1, {
           title: "Карты таро",
-          up: ["forge/", "Кузница"]
+          up: ["arsenal/", "Арсенал"]
         }, {
           default: withCtx(() => [
             createBaseVNode("p", null, toDisplayString(unref(tarot).how.join(" ")), 1)
@@ -54,8 +54,8 @@ const _sfc_main = {
                   class: "pixel",
                   src: unref(item)(id).icon,
                   alt: "",
-                  width: "96",
-                  height: "96"
+                  width: "128",
+                  height: "128"
                 }, null, 8, _hoisted_5),
                 createBaseVNode("span", null, toDisplayString(unref(item)(id).name.replace(/^.*— /, "")), 1)
               ], 8, _hoisted_4);
@@ -88,10 +88,10 @@ const _sfc_main = {
                 }), 128))
               ]),
               _cache[1] || (_cache[1] = createBaseVNode("p", { class: "card-at" }, [
-                createTextVNode("Куют у алтаря "),
-                createBaseVNode("a", { href: "world/temple/" }, "Небесного"),
+                createTextVNode("Делают у алтаря "),
+                createBaseVNode("a", { href: "sanctums/temple/" }, "Небесного"),
                 createTextVNode(" или "),
-                createBaseVNode("a", { href: "world/night/" }, "Тёмного храма"),
+                createBaseVNode("a", { href: "sanctums/night/" }, "Тёмного храма"),
                 createTextVNode(".")
               ], -1))
             ], 64)) : createCommentVNode("", true),

@@ -1,11 +1,14 @@
 var _a, _b;
-import { w as watch, o as onMounted, n as nextTick, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, x as withDirectives, y as vModelText, z as withKeys, d as withModifiers, F as Fragment, e as renderList, t as toDisplayString, j as createCommentVNode, A as vShow, i as createTextVNode, k as ref, p as computed } from "./vue.js";
-import { n as nav, f as fading, O as ORDER, b as bloods, a as flat, w as weapons, c as armour, m as materials, d as brief, p as places, e as bosses, r as raid, g as bossRules, t as trials, h as cases, i as chips, q as questions, j as go } from "./index.js";
+import { w as watch, o as onMounted, n as nextTick, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, x as withDirectives, y as vModelText, z as withKeys, d as withModifiers, F as Fragment, e as renderList, t as toDisplayString, i as createCommentVNode, A as vShow, h as createTextVNode, k as ref, p as computed } from "./vue.js";
+import { n as nav, O as ORDER, b as bloods, f as flat, a as accords, w as weapons, c as armour, m as materials, d as brief, p as places, s as sims, e as bosses, g as bossRules, t as trials, h as chips, i as go } from "./index.js";
 import { a as answers } from "./answers.js";
-import { b as beacon, p as pvp, t as traits } from "./forge2.js";
+import { d as dreams } from "./dreams2.js";
+import { f as fading, r as raid } from "./events2.js";
+import { b as beacon, p as pvp, t as traits } from "./growth2.js";
 import { h as howto } from "./howto.js";
+import { d as devices, y as yard } from "./machines2.js";
+import { c as cases } from "./secrets2.js";
 import { w as words, j as join, e as evening } from "./start2.js";
-import { t as trophies } from "./trophies2.js";
 import { p as plain, m as meets } from "./words.js";
 import "./codex.js";
 const list = [];
@@ -15,18 +18,27 @@ const add = (kind, name, to, about, more = "", icon = "") => {
 };
 for (const a of answers) add("Ответ", a.q, a.to, a.a, a.words);
 for (const n of nav) add("Раздел", n.name, n.path, n.about);
-add("Раздел", "Испытания", "world/trials/", "Пять волн и новая форма крови", "форма уровень волны");
-add("Раздел", "Рейд пиглинов", "world/raid/", "Как вызвать, подготовиться и отбиться", "осада мешочки иссушитель врата капитан");
-add("Раздел", "Угасание", "world/fading/", fading.start, "солнце темнеет звезды гаснут конец света колодец столп апокалипсис");
-add("Раздел", "Алтарь", "forge/altar/", "Что куют и во что растут клинки", "эволюция ковка цена");
-add("Раздел", "Верстак", "forge/bench/", "Рецепты компасов, слитка, резаков", "крафт рецепт скрафтить");
-add("Раздел", "Карты таро", "forge/tarot/", "Одиннадцать карт неба и ночи", "колода шут");
+add("Раздел", "Испытания", "sanctums/trials/", "Пять волн и новая форма крови", "форма уровень волны");
+add("Раздел", "Заточка и мастерство", "sanctums/growth/", "Сколько стоит каждая звезда", "звезды заточить точить урон пробуждение разбудить калькулятор усилить кузница");
+add("Раздел", "Механизмы фабрики", "sanctums/machines/", "Разрушитель, крикун, порталы, медные шахтёры", "устройства машины терминал детали");
+add("Раздел", "Сны Морфея", "sanctums/dreams/", "Что взять в сон и что делать в каждой главе", "сон уснуть главы свечи ночь");
+add("Раздел", "Рейд пиглинов", "events/raid/", "Как вызвать, подготовиться и отбиться", "осада мешочки иссушитель врата капитан");
+add("Раздел", "Угасание", "events/fading/", fading.start, "солнце темнеет звезды гаснут конец света колодец столп апокалипсис сад");
+add("Раздел", "Падение чёрной звезды", "events/star/", "Как позвать звезду и найти Чёрное перо", "перо архонт кратер небо");
+add("Раздел", "Суд Трибунала", "events/tribunal/", "Что делать, если храм рушится", "суд трибунал трезубец клетка");
+add("Раздел", "Карты таро", "arsenal/tarot/", "Одиннадцать карт неба и ночи", "колода шут");
 add("Раздел", "Чипы костюма", "blood/techno/#chips", "Что даёт каждый чип и сколько стоит", "чип модули улучшения костюм цена");
-add("Раздел", "Маяк", "forge/beacon/", beacon.always, "клан база пирамида усиления " + beacon.powers.map((p) => p.name).join(" "));
-add("Раздел", "Заточка и мастерство", "forge/#sharpen", "Сколько стоит каждая звезда", "звезды заточить точить урон пробуждение разбудить калькулятор усилить");
-add("Раздел", "Бой с игроками", "forge/#pvp", pvp.join(" "), "пвп pvp игроки");
-add("Раздел", "Какая кровь моя?", "blood/#quiz", "Короткий опрос", "тест выбрать класс");
-for (const id of ORDER) add("Кровь", bloods[id].full, `blood/${id}/`, bloods[id].short + " " + bloods[id].fits, bloods[id].name + " кровь класс формы " + bloods[id].ways.map(flat).join(" "), `images/crests/${id}.png`);
+add("Раздел", "База клана и маяк", "start/base/", beacon.always, "клан база маяк пирамида усиления " + beacon.powers.map((p) => p.name).join(" "));
+add("Раздел", "Бой с игроками", "start/#pvp", pvp.join(" "), "пвп pvp игроки");
+add("Раздел", "Созвучие", "blood/#accord", "Общий дар двух союзников разной крови", "союзник друг вместе рядом");
+for (const id of ORDER) {
+  add("Кровь", bloods[id].full, `blood/${id}/`, bloods[id].short + " " + bloods[id].fits, bloods[id].name + " кровь класс формы " + bloods[id].ways.map(flat).join(" "), `banners/${id}-mark.webp`);
+  for (const p of bloods[id].path) if (p.steps.length) add("Путь крови", `${bloods[id].full}: ${p.to[0].toLowerCase()}${p.to.slice(1)}`, `blood/${id}/#path`, p.steps.join(" "), "форма путь поднять " + p.about, `banners/${id}-mark.webp`);
+}
+for (const a of accords) add("Созвучие", a.name, "blood/#accord", a.gives, a.who.map((x) => {
+  var _a2;
+  return ((_a2 = bloods[x]) == null ? void 0 : _a2.name) || "";
+}).join(" "));
 for (const i of [...weapons, ...armour, ...materials])
   add(
     { weapon: "Клинок", armour: "Доспех", material: "Вещь" }[i.kind],
@@ -36,24 +48,26 @@ for (const i of [...weapons, ...armour, ...materials])
     i.id.replace(/_/g, " ") + " " + i.abilities.map((a) => a.name).join(" ") + " " + (howto[i.id] || []).map(flat).join(" "),
     i.icon
   );
-for (const [id, p] of Object.entries(places)) add("Место", p.name, `world/${id}/`, p.short, "как найти попасть данж храм " + flat(p.find));
+for (const [id, p] of Object.entries(places)) add(p.kind === "sanctums" ? "Святилище" : "Подземелье", p.name, `${p.kind}/${id}/`, p.short, "как найти попасть данж храм " + flat(p.find));
+for (const d of devices) add("Механизм", d.title, `sanctums/machines/#${d.id}`, d.text, "фабрика устройство " + d.notes.join(" "));
+for (const y of yard) add("Механизм", y.name, "sanctums/machines/", y.text, "фабрика двор построить " + y.who + " " + (y.notes || []).join(" "));
+for (const s of sims) add("Симуляция", s.name, "blood/techno/#sims", s.d, "симуляция технокровь форма");
+for (const d of dreams) for (const c of d.chapters) add("Глава сна", c.name, "sanctums/dreams/", `${c.d} ${c.do[0]}`, `сон ${d.name} ${d.gives} ${c.do.join(" ")}`);
 for (const [id, b] of Object.entries(bosses)) {
   add("Босс", b.name, `bosses/${id}/`, b.key, "босс победить убить " + b.who + " " + b.look);
   for (const m of b.phases.flatMap((p) => p.moves)) add("Приём босса", `${m.name} (${b.name})`, `bosses/${id}/`, m.act);
 }
-for (const c of raid.captains) add("Капитан рейда", c.name, "world/raid/", `${c.see}. ${c.act}`);
+for (const c of raid.captains) add("Капитан рейда", c.name, "events/raid/", `${c.see}. ${c.act}`);
 for (const r of bossRules) add("Про боссов", r.t, "bosses/", r.d);
-for (const l of trials.levels) add("Испытание", `Испытание ${l.n} уровня`, "world/trials/", `${l.gives}. ${l.price}`);
-for (const c of cases) add("Тайна", c.name, `secrets/${c.id}/`, c.lead, "тайна секрет секретный квест загадка " + c.struck);
-for (const t of trophies) add("Трофей", t.title, "trophies/", t.condition || "Условие — тайна", "достижение ачивка");
+for (const l of trials.levels) add("Испытание", `Испытание ${l.n} уровня`, "sanctums/trials/", `${l.gives}. ${l.price}`);
+for (const c of cases) add("Тайна", c.name, `secrets/#${c.id}`, c.riddle[0], "тайна секрет секретный квест загадка");
 for (const w of words) add("Слово", w.w, "start/#words", w.d);
 for (const s of [...join, ...evening]) add("Начало", s.t, "start/", s.d);
 for (const c of chips) add("Чип", c.name, "blood/techno/#chips", c.gives.join(", "), "чип костюм " + c.group);
 for (const [who, a, ad, b, bd] of traits) {
-  add("Особенность", a, "forge/", `${who}: ${ad}`);
-  add("Особенность", b, "forge/", `${who}: ${bd}`);
+  add("Особенность", a, "sanctums/growth/", `${who}: ${ad}`);
+  add("Особенность", b, "sanctums/growth/", `${who}: ${bd}`);
 }
-for (const q of questions) add("Наблюдатель", q.q, "blood/abyss/", q.a.join(" "));
 list.length;
 const EMPTY = new Set("как где что кто чем для в на с у и из или не ли мне мой моя моё мое я а по к до от за это этот можно нужно надо есть его ее её какой какая какие взять получить сделать найти делать достать".split(" "));
 const SAME = {
@@ -62,9 +76,9 @@ const SAME = {
   хайперион: "hyperion",
   хуперион: "hyperion",
   калибр: "calibre",
-  ачивки: "трофеи",
-  ачивка: "трофей",
-  достижения: "трофеи",
+  убить: "убейте",
+  варден: "хранитель",
+  вардена: "хранителя",
   меч: "клинок",
   оружие: "клинок",
   айпи: "адрес",
@@ -119,7 +133,7 @@ function search(ask) {
     score *= (met / asked.length) ** 2;
     if (plain(e.name) === whole) score += 14;
     else if (plain(e.name).startsWith(whole)) score += 6;
-    score += { Ответ: 2.2, Раздел: 2, Кровь: 1.6, Клинок: 1, Место: 1, Босс: 1 }[e.kind] || 0;
+    score += { Ответ: 2.2, Раздел: 2, Кровь: 1.6, Клинок: 1, Святилище: 1.2, Подземелье: 1.2, "Путь крови": 0.6, Босс: 1 }[e.kind] || 0;
     out.push([score, e]);
   }
   out.sort((a, b) => b[0] - a[0]);
@@ -150,7 +164,8 @@ const _hoisted_10 = {
   key: 1,
   class: "seek-dot"
 };
-const _hoisted_11 = { class: "seek-about" };
+const _hoisted_11 = { class: "name" };
+const _hoisted_12 = { class: "seek-about" };
 const _sfc_main = {
   __name: "Search",
   emits: ["close"],
@@ -158,7 +173,7 @@ const _sfc_main = {
     const emit = __emit;
     const ask = ref(""), at = ref(0), input = ref(null), box = ref(null);
     const found = computed(() => search(ask.value));
-    const often = ["Какую кровь выбрать", "Где взять клинок", "Компас храма", "Вторая форма", "Заточка", "Рейд пиглинов"];
+    const often = ["Какую кровь выбрать", "Компас храма", "Вторая форма", "Материальный разрушитель", "Заточка", "Рейд пиглинов"];
     watch(found, () => {
       at.value = 0;
     });
@@ -278,10 +293,10 @@ const _sfc_main = {
                     height: "40"
                   }, null, 8, _hoisted_9)) : (openBlock(), createElementBlock("span", _hoisted_10)),
                   createBaseVNode("span", null, [
-                    createBaseVNode("b", null, toDisplayString(e.name), 1),
+                    createBaseVNode("b", _hoisted_11, toDisplayString(e.name), 1),
                     _cache[7] || (_cache[7] = createTextVNode()),
                     createBaseVNode("i", null, toDisplayString(e.kind), 1),
-                    createBaseVNode("span", _hoisted_11, toDisplayString(e.about), 1)
+                    createBaseVNode("span", _hoisted_12, toDisplayString(e.about), 1)
                   ])
                 ], 40, _hoisted_8)
               ], 8, _hoisted_7);

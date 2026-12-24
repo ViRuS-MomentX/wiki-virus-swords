@@ -1,5 +1,5 @@
-import { L as rich } from "./index.js";
-import { a as openBlock, g as createBlock, h as resolveDynamicComponent, p as computed } from "./vue.js";
+import { M as rich } from "./index.js";
+import { a as openBlock, f as createBlock, g as resolveDynamicComponent, p as computed } from "./vue.js";
 const _sfc_main = {
   __name: "T",
   props: { t: String, as: { type: String, default: "span" } },

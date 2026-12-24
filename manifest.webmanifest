@@ -2,12 +2,12 @@
   "name": "VirusSwords: вики сервера",
   "short_name": "VirusSwords",
   "lang": "ru",
-  "description": "Кровь, клинки, боссы, места и тайны сервера VirusSwords.",
+  "description": "Крови, клинки, святилища, боссы и тайны сервера VirusSwords.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#250705",
-  "theme_color": "#3a0e0a",
+  "background_color": "#08070a",
+  "theme_color": "#08070a",
   "icons": [
     {
       "src": "assets/icon-192.png",

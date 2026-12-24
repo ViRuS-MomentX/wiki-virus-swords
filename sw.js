@@ -1,6 +1,6 @@
 // What has been read stays readable without a network. Online it is always the newest site:
 // scripts and styles are asked for anew each time, so pieces of two versions never meet.
-const KEEP = 'wiki-2'
+const KEEP = 'wiki-3'
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(all => Promise.all(all.filter(k => k !== KEEP).map(k => caches.delete(k)))).then(() => self.clients.claim())))
