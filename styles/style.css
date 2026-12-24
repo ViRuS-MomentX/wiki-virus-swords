@@ -226,7 +226,7 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .wall-words > * > *, .wall-words h1 { pointer-events: auto;
 }
-.wall h1 { width: fit-content; margin: 0 auto; font-size: clamp(3.4rem, 14.2vw, 13.4rem); line-height: .86; letter-spacing: -.065em; text-align: center; text-shadow: 0 0 60px var(--ground), 0 0 22px var(--ground);
+.wall h1 { width: fit-content; margin: 0 auto; padding-right: .065em; font-size: clamp(3.4rem, 14.2vw, 13.4rem); line-height: .86; letter-spacing: -.065em; text-align: center; text-shadow: 0 0 60px var(--ground), 0 0 22px var(--ground);
 }
 .wall-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; margin-top: 38px;
 }
@@ -305,7 +305,9 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .wall-words { padding: 0 20px 26px;
 }
-.wall h1 { font-size: 16.4vw;
+.wall .lamps { mask: linear-gradient(#000 46%, #0003 66%, transparent 94%);
+}
+.wall h1 { font-size: 15.4vw;
 }
 .wall-line { gap: 10px; margin-top: 20px;
 }
