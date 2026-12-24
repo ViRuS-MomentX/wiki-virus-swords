@@ -10,7 +10,10 @@ const _sfc_main = {
   setup(__props) {
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "Святилища" }, {
+        createVNode(_sfc_main$1, {
+          title: "Святилища",
+          arts: ["compass"]
+        }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "У каждой крови есть дом. Там стоит алтарь: у него куют и точат клинки, проходят испытания и поднимают форму.", -1)
           ])]),
