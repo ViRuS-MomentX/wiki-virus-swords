@@ -1,4 +1,4 @@
-import { K as rich } from "./index.js";
+import { L as rich } from "./index.js";
 import { a as openBlock, g as createBlock, h as resolveDynamicComponent, p as computed } from "./vue.js";
 const _sfc_main = {
   __name: "T",

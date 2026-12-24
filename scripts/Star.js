@@ -1,5 +1,5 @@
 import { S as STARS } from "./stars.js";
-import { k as memory, L as say } from "./index.js";
+import { k as memory, M as say } from "./index.js";
 import { a as openBlock, c as createElementBlock, b as createBaseVNode, f as normalizeClass, p as computed } from "./vue.js";
 const _hoisted_1 = ["aria-label"];
 const _sfc_main = {

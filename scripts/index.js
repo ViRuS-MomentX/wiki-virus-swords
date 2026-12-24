@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Home.js","./Address.js","./vue.js","./Banners.js","./T.js","./answers.js","./stars.js","./codex.js","./Start.js","./PageHead.js","./start2.js","./Bloods.js","./Blood.js","./words.js","./Star.js","./Catalog.js","./howto.js","./Item.js","./Grid.js","./Slot.js","./Forge.js","./forge2.js","./Altar.js","./Bench.js","./Tarot.js","./Beacon.js","./World.js","./Place.js","./Trials.js","./Raid.js","./Fading.js","./Bosses.js","./Boss.js","./Secrets.js","./Seven2.js","./Case.js","./seal.js","./Trophies.js","./trophies2.js","./Patches.js","./Seven.js","./Lost.js","./Search.js"])))=>i.map(i=>d[i]);
-var _a;
+var _a, _b;
 import { r as reactive, w as watch, n as nextTick, s as shallowRef, o as onMounted, a as openBlock, c as createElementBlock, b as createBaseVNode, d as withModifiers, u as unref, t as toDisplayString, F as Fragment, e as renderList, f as normalizeClass, g as createBlock, m as mergeProps, h as resolveDynamicComponent, i as createTextVNode, j as createCommentVNode, k as ref, l as defineAsyncComponent, p as computed, q as createApp } from "./vue.js";
 import { c as codex } from "./codex.js";
 const scriptRel = /* @__PURE__ */ (function detectScriptRel() {
@@ -1080,6 +1080,7 @@ const cases = [
       "Другие оставляют её себе и выходят гулять ночью.",
       "Сон и Смерть несли его домой. Он не умер. Уснул."
     ],
+    art: { pic: "dream", alt: "Над маковым полем склонился великан из звёздной ночи с закрытыми глазами. Игрок стоит на кровати со свечой и смотрит на него" },
     ask: "Что упало с неба?",
     where: "Если не знаете, послушайте [рассказ о небесной крови](blood/sky/).",
     prize: "Награда: другая кровь. Свою прежнюю вы не вернёте."
@@ -1137,8 +1138,9 @@ const cases = [
   }
 ];
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const tie = (s) => s.replace(/(\d-)(?=[а-я])/g, "$1⁠");
 function rich(text) {
-  return esc(text).replace(/\{([a-z_0-9]+)(?:\|([^}]+))?\}/g, (_, id, word) => {
+  return tie(esc(text)).replace(/\{([a-z_0-9]+)(?:\|([^}]+))?\}/g, (_, id, word) => {
     const i = item(id);
     if (!i) throw new Error(`rich: no item ${id}`);
     return `<a class="thing" href="item/${id}/"><img src="${i.icon}" alt="" width="22" height="22" loading="lazy">${word || i.name}</a>`;
@@ -1176,7 +1178,7 @@ const pages = {
 };
 const list = [];
 const add = (path, page, field, title, about, props = {}, more = {}) => list.push({ path, page, field, title, about, props, load: pages[page], ...more });
-add("", "Home", "hall", "VirusSwords — вики сервера", "Кровь, клинки, боссы, места и тайны сервера VirusSwords. Адрес: 91.218.10.71:25565.", {}, { pic: "hall" });
+add("", "Home", "hall", "VirusSwords — вики сервера", "Кровь, клинки, боссы, места и тайны сервера VirusSwords. Адрес: 91.218.10.71:25565.", {}, { wide: true, pic: "hall" });
 add("start/", "Start", "green", "Начало", "Как зайти на сервер, что сделать в первый вечер и что значат местные слова.");
 add("blood/", "Bloods", "hall", "Кровь", "Шесть кровей: чем отличаются, какую выбрать и как получить остальные.");
 for (const id of ORDER) add(`blood/${id}/`, "Blood", `blood-${id}`, bloods[id].full, bloods[id].short + " " + bloods[id].fits, { id }, id === "techno" ? { pic: "lab" } : {});
@@ -1197,7 +1199,7 @@ add("world/fading/", "Fading", "ink", "Угасание", "Почему темн
 add("bosses/", "Bosses", "crimson", "Боссы", "Как читать знаки на полу и что делать против каждого босса.");
 for (const [id, b] of Object.entries(bosses)) add(`bosses/${id}/`, "Boss", "crimson", `${b.name}, босс`, `${b.name}: ${flat(b.key)}`, { id }, { pic: places[b.place].pic });
 add("secrets/", "Secrets", "ink", "Тайны", "Пять секретных квестов. Только загадки, без решений.", {}, { pic: "lab" });
-for (const c of cases) add(`secrets/${c.id}/`, "Case", "ink", c.name, c.lead, { id: c.id }, { pic: "lab" });
+for (const c of cases) add(`secrets/${c.id}/`, "Case", "ink", c.name, c.lead, { id: c.id }, { pic: ((_b = c.art) == null ? void 0 : _b.pic) || "lab", wide: !!c.art });
 add("trophies/", "Trophies", "gold", "Трофеи", `${codex.counts.trophies} достижений сервера и как их получить.`);
 add("patches/", "Patches", "stone", "Патчи", "Здесь будет история обновлений сервера.");
 add("seven/", "Seven", "ink", "Семь", "Эта страница ждёт.", {}, { hidden: true });
@@ -1247,7 +1249,7 @@ let waits;
 const inside = (url) => url.origin === location.origin && url.pathname.startsWith(base);
 const go = (to) => open(new URL(to, document.baseURI));
 async function open(url, push = true) {
-  var _a2, _b, _c;
+  var _a2, _b2, _c;
   const path = url.pathname.slice(base.length);
   clearTimeout(waits);
   if (push) {
@@ -1269,7 +1271,7 @@ async function open(url, push = true) {
   const at = url.hash && document.getElementById(decodeURIComponent(url.hash.slice(1)));
   if (at) at.scrollIntoView();
   else scrollTo(0, 0);
-  (_c = (_b = at || document.getElementById("main")) == null ? void 0 : _b.focus) == null ? void 0 : _c.call(_b, { preventScroll: true });
+  (_c = (_b2 = at || document.getElementById("main")) == null ? void 0 : _b2.focus) == null ? void 0 : _c.call(_b2, { preventScroll: true });
 }
 async function start() {
   base = new URL(".", document.baseURI).pathname;
@@ -1283,8 +1285,8 @@ async function start() {
   }, { passive: true });
   addEventListener("popstate", () => open(new URL(location.href), false));
   addEventListener("click", (e) => {
-    var _a2, _b;
-    const a = (_b = (_a2 = e.target).closest) == null ? void 0 : _b.call(_a2, "a[href]");
+    var _a2, _b2;
+    const a = (_b2 = (_a2 = e.target).closest) == null ? void 0 : _b2.call(_a2, "a[href]");
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute("download")) return;
     const url = new URL(a.href);
     if (!inside(url) || /\.\w+$/.test(url.pathname)) return;
@@ -1377,7 +1379,7 @@ const _sfc_main = {
           onClick: _cache[0] || (_cache[0] = withModifiers(($event) => _ctx.$refs.main.focus(), ["prevent"]))
         }, "К содержанию"),
         createBaseVNode("header", {
-          class: normalizeClass(["top", { over: unref(here).route.path === "" }])
+          class: normalizeClass(["top", { over: unref(here).route.wide }])
         }, [
           createBaseVNode("a", {
             class: "brand",
@@ -1494,8 +1496,9 @@ export {
   placeOrder as H,
   signs as I,
   bossOrder as J,
-  rich as K,
-  say as L,
+  tie as K,
+  rich as L,
+  say as M,
   ORDER as O,
   VERSION as V,
   __vitePreload as _,

@@ -152,6 +152,13 @@ thead th { font: 500 1.2rem/1.1 'Handjet', sans-serif; color: var(--soft); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+/* The wide picture a page opens with, under the pennants. --at: which part of it stays in sight when it is cut. */
+.hero { --h: clamp(340px, 66vh, 660px); --at: 42%; position: relative; height: var(--h); margin-top: -84px; overflow: hidden; background: var(--deep); }
+.hero-tall { --h: clamp(340px, min(56.25vw, 80vh), 1000px); --at: 30%; }
+.hero-pic { position: absolute; left: 50%; top: var(--at); width: max(100%, calc(var(--h) * 16 / 9)); aspect-ratio: 16 / 9; transform: translate(-50%, calc(-1 * var(--at))); }
+.hero-pic img { display: block; width: 100%; height: 100%; }
+@media (max-width: 900px) { .hero { --h: clamp(280px, 50vh, 460px); margin-top: -68px; } .hero-tall { --h: clamp(300px, 56.25vw, 520px); } }
+
 .skip { position: fixed; left: 12px; top: -80px; z-index: 60; background: var(--thread); color: var(--deep); padding: 10px 16px;
 }
 .skip:focus { top: 12px;
@@ -288,12 +295,6 @@ body { padding-bottom: 72px;
 }
 }
 
-.hero { --h: clamp(340px, 66vh, 660px); position: relative; height: var(--h); margin-top: -84px; overflow: hidden; background: #250705;
-}
-.hero-pic { position: absolute; left: 50%; top: 42%; width: max(100%, calc(var(--h) * 16 / 9)); aspect-ratio: 16 / 9; transform: translate(-50%, -42%);
-}
-.hero-pic img { display: block; width: 100%; height: 100%;
-}
 .hero-eye { position: absolute; left: 48.7%; top: 23.8%; width: 8.5%; aspect-ratio: 1; min-width: 44px; transform: translate(-50%, -50%); border-radius: 50%;
 }
 .hero-eye:hover { box-shadow: 0 0 60px 16px rgb(150 90 255 / .45);
@@ -341,8 +342,6 @@ body { padding-bottom: 72px;
 .lab-in p { margin: 0; font-size: 1.25rem;
 }
 @media (max-width: 900px) {
-.hero { --h: clamp(280px, 50vh, 460px); margin-top: -68px;
-}
 .intro { grid-template-columns: 1fr;
 }
 .address { width: 100%; text-align: center;
