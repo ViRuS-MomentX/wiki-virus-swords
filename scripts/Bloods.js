@@ -164,7 +164,10 @@ const _sfc_main = {
     const forms = (id) => codex.blood.find((b) => b.id === id).formless ? "без форм" : id === "ember" ? "4 формы" : "5 форм";
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$2, { title: "Кровь" }, {
+        createVNode(_sfc_main$2, {
+          title: "Кровь",
+          arts: ["choice"]
+        }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "Кровь — это ваш класс. От неё зависят дары, храм и клинки, которые вас слушаются. Растёт она формами: каждая даёт новый дар и новое оружие.", -1)
           ])]),

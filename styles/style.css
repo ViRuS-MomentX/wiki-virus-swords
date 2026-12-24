@@ -372,6 +372,8 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .head-wall { width: 100vw; min-width: 0; aspect-ratio: auto; height: min(84vw, 520px);
 }
+.head-wall.whole { height: auto; aspect-ratio: 16 / 9;
+}
 .head-wall .lamps { mask: linear-gradient(transparent, #000 7%, #000 84%, transparent);
 }
 .head.lit .head-words { margin-top: -4px;

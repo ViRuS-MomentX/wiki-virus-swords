@@ -1,5 +1,5 @@
-import { _ as _sfc_main$1, a as arts } from "./Lamps.js";
-import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, B as createVNode, F as Fragment, f as renderList, u as unref, i as createCommentVNode, b as createBaseVNode, e as createTextVNode, t as toDisplayString, I as renderSlot, j as normalizeClass, k as ref } from "./vue.js";
+import { a as arts, _ as _sfc_main$1 } from "./Lamps.js";
+import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, j as normalizeClass, u as unref, B as createVNode, F as Fragment, f as renderList, i as createCommentVNode, b as createBaseVNode, e as createTextVNode, t as toDisplayString, I as renderSlot, k as ref } from "./vue.js";
 const _hoisted_1 = {
   key: 0,
   class: "head-turn",
@@ -39,11 +39,12 @@ const _sfc_main = {
           key: 0,
           ref_key: "wall",
           ref: wall,
-          class: "head-wall"
+          class: normalizeClass(["head-wall", { whole: unref(arts)[__props.arts[now.value]].whole }])
         }, [
           createVNode(_sfc_main$1, {
-            art: __props.arts[now.value]
-          }, null, 8, ["art"]),
+            art: __props.arts[now.value],
+            least: unref(arts)[__props.arts[now.value]].whole ? 2.5 : 3.5
+          }, null, 8, ["art", "least"]),
           __props.arts.length > 1 ? (openBlock(), createElementBlock("div", _hoisted_1, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(__props.arts, (a, n) => {
               return openBlock(), createElementBlock("button", {
@@ -55,7 +56,7 @@ const _sfc_main = {
               }, null, 8, _hoisted_2);
             }), 128))
           ])) : createCommentVNode("", true)
-        ], 512)) : createCommentVNode("", true),
+        ], 2)) : createCommentVNode("", true),
         __props.pic ? (openBlock(), createElementBlock("img", {
           key: 1,
           class: "head-pic",
