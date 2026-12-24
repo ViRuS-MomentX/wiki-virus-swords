@@ -1,10 +1,11 @@
 import { _ as _sfc_main$2 } from "./Slot.js";
 import { B as thing, C as called, k as item, D as recipeOf, e as bosses, b as bloods, p as places } from "./index.js";
 import { c as codex } from "./codex.js";
-import { a as openBlock, c as createElementBlock, F as Fragment, e as renderList, b as createBaseVNode, t as toDisplayString, u as unref, h as createTextVNode, i as createCommentVNode, B as createVNode, p as computed, G as withCtx, f as createBlock, j as normalizeClass } from "./vue.js";
+import { a as openBlock, c as createElementBlock, F as Fragment, f as renderList, b as createBaseVNode, t as toDisplayString, u as unref, e as createTextVNode, i as createCommentVNode, B as createVNode, p as computed, G as withCtx, g as createBlock, j as normalizeClass } from "./vue.js";
 import { _ as _sfc_main$5 } from "./Grid.js";
 import { _ as _sfc_main$3 } from "./PageHead.js";
 import { _ as _sfc_main$4 } from "./T.js";
+import "./Lamps.js";
 const _hoisted_1$1 = { class: "deals" };
 const _hoisted_2$1 = ["href"];
 const _hoisted_3$1 = ["src"];

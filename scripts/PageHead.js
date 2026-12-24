@@ -1,25 +1,70 @@
-import { a as openBlock, c as createElementBlock, i as createCommentVNode, b as createBaseVNode, h as createTextVNode, t as toDisplayString, I as renderSlot, j as normalizeClass } from "./vue.js";
-const _hoisted_1 = ["src", "srcset", "sizes", "alt"];
-const _hoisted_2 = { class: "head-words" };
-const _hoisted_3 = ["href"];
-const _hoisted_4 = { class: "head-lead lead" };
+import { _ as _sfc_main$1, a as arts } from "./Lamps.js";
+import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, B as createVNode, F as Fragment, f as renderList, u as unref, i as createCommentVNode, b as createBaseVNode, e as createTextVNode, t as toDisplayString, I as renderSlot, j as normalizeClass, k as ref } from "./vue.js";
+const _hoisted_1 = {
+  key: 0,
+  class: "head-turn",
+  role: "group",
+  "aria-label": "Какой арт показать"
+};
+const _hoisted_2 = ["aria-pressed", "aria-label", "onClick"];
+const _hoisted_3 = ["src", "srcset", "sizes", "alt"];
+const _hoisted_4 = { class: "head-words" };
+const _hoisted_5 = ["href"];
+const _hoisted_6 = { class: "head-lead lead" };
 const _sfc_main = {
   __name: "PageHead",
-  props: { title: String, up: Array, pic: String, inside: Boolean, alt: { type: String, default: "" } },
+  props: { title: String, up: Array, pic: String, inside: Boolean, alt: { type: String, default: "" }, arts: Array },
   setup(__props) {
+    const props = __props;
+    const now = ref(0), wall = ref(null);
+    let timer;
+    const pick = (n) => {
+      clearInterval(timer);
+      now.value = n;
+    };
+    onMounted(() => {
+      var _a;
+      if (!(((_a = props.arts) == null ? void 0 : _a.length) > 1) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      timer = setInterval(() => {
+        if (!document.hidden && wall.value.getBoundingClientRect().bottom > 120) now.value = (now.value + 1) % props.arts.length;
+      }, 9e3);
+    });
+    onBeforeUnmount(() => clearInterval(timer));
     return (_ctx, _cache) => {
+      var _a;
       return openBlock(), createElementBlock("div", {
-        class: normalizeClass(["head", { pictured: __props.pic, inside: __props.inside }])
+        class: normalizeClass(["head", { pictured: __props.pic, inside: __props.inside, lit: __props.arts, turns: ((_a = __props.arts) == null ? void 0 : _a.length) > 1 }])
       }, [
-        __props.pic ? (openBlock(), createElementBlock("img", {
+        __props.arts ? (openBlock(), createElementBlock("div", {
           key: 0,
+          ref_key: "wall",
+          ref: wall,
+          class: "head-wall"
+        }, [
+          createVNode(_sfc_main$1, {
+            art: __props.arts[now.value]
+          }, null, 8, ["art"]),
+          __props.arts.length > 1 ? (openBlock(), createElementBlock("div", _hoisted_1, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(__props.arts, (a, n) => {
+              return openBlock(), createElementBlock("button", {
+                key: a,
+                type: "button",
+                "aria-pressed": n === now.value,
+                "aria-label": unref(arts)[a].name,
+                onClick: ($event) => pick(n)
+              }, null, 8, _hoisted_2);
+            }), 128))
+          ])) : createCommentVNode("", true)
+        ], 512)) : createCommentVNode("", true),
+        __props.pic ? (openBlock(), createElementBlock("img", {
+          key: 1,
           class: "head-pic",
           src: `pictures/${__props.pic}.webp`,
           srcset: `pictures/${__props.pic}-s.webp ${__props.inside ? 720 : 800}w, pictures/${__props.pic}.webp 1600w`,
           sizes: __props.inside ? "100vw" : "(max-width: 1000px) 100vw, 860px",
           alt: __props.alt
-        }, null, 8, _hoisted_1)) : createCommentVNode("", true),
-        createBaseVNode("div", _hoisted_2, [
+        }, null, 8, _hoisted_3)) : createCommentVNode("", true),
+        createBaseVNode("div", _hoisted_4, [
           __props.up ? (openBlock(), createElementBlock("a", {
             key: 0,
             class: "head-up",
@@ -39,9 +84,9 @@ const _sfc_main = {
               createBaseVNode("path", { d: "M10 3 5 8l5 5" })
             ], -1)),
             createTextVNode(toDisplayString(__props.up[1]), 1)
-          ], 8, _hoisted_3)) : createCommentVNode("", true),
+          ], 8, _hoisted_5)) : createCommentVNode("", true),
           createBaseVNode("h1", null, toDisplayString(__props.title), 1),
-          createBaseVNode("div", _hoisted_4, [
+          createBaseVNode("div", _hoisted_6, [
             renderSlot(_ctx.$slots, "default")
           ])
         ])

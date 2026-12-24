@@ -1,6 +1,6 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Home.js","./vue.js","./Lamps.js","./T.js","./answers.js","./codex.js","./Base.js","./PageHead.js","./growth2.js","./Bloods.js","./Blood.js","./Blades.js","./Sanctums.js","./Sites.js","./Site.js","./Slot.js","./Grid.js","./Trials.js","./Growth.js","./Machines.js","./machines2.js","./Dreams.js","./dreams2.js","./Dungeons.js","./Bosses.js","./Boss.js","./Events.js","./Raid.js","./events2.js","./Fading.js","./Star.js","./Judgement.js","./Arsenal.js","./howto.js","./words.js","./Item.js","./secrets2.js","./Tarot.js","./Secrets.js","./Patches.js","./Lost.js","./Search.js"])))=>i.map(i=>d[i]);
 var _a;
-import { r as reactive, n as nextTick, s as shallowRef, w as watch, o as onMounted, a as openBlock, c as createElementBlock, b as createBaseVNode, d as withModifiers, u as unref, t as toDisplayString, F as Fragment, e as renderList, f as createBlock, m as mergeProps, g as resolveDynamicComponent, h as createTextVNode, i as createCommentVNode, j as normalizeClass, k as ref, l as defineAsyncComponent, p as computed, q as createApp } from "./vue.js";
+import { r as reactive, n as nextTick, s as shallowRef, w as watch, o as onMounted, a as openBlock, c as createElementBlock, b as createBaseVNode, d as withModifiers, u as unref, e as createTextVNode, t as toDisplayString, F as Fragment, f as renderList, g as createBlock, m as mergeProps, h as resolveDynamicComponent, i as createCommentVNode, j as normalizeClass, k as ref, l as defineAsyncComponent, p as computed, q as createApp } from "./vue.js";
 import { c as codex } from "./codex.js";
 const scriptRel = /* @__PURE__ */ (function detectScriptRel() {
   const relList = typeof document !== "undefined" && document.createElement("link").relList;
@@ -136,7 +136,6 @@ const bloods = {
     home: "forge",
     homeName: "Незеритовая кузня",
     short: "Огонь не ранит, лава — дорога, удары поджигают.",
-    fits: "Тем, кто идёт в бой первым и любит Незер.",
     ways: [
       "Выберите её при первом входе на сервер.",
       "Победите в [испытании I уровня](sanctums/trials/) в [Незеритовой кузне](sanctums/forge/). Оно бесплатное.",
@@ -177,8 +176,7 @@ const bloods = {
       "В лаву можно нырнуть: зажмите Shift. Враги за вами не пойдут.",
       "Второй форме нужен всего один бесплатный бой. Сделайте его в первый же вечер.",
       "Со второй формы в Незере вы бьёте на 10% сильнее. Дерётесь с игроком — заманите его туда."
-    ],
-    title: { name: "Сатана", how: "Незер Прайм и весь Расплавленный доспех при 4-й форме." }
+    ]
   },
   sky: {
     name: "Небесная",
@@ -187,7 +185,6 @@ const bloods = {
     home: "temple",
     homeName: "Небесный храм",
     short: "Двойной прыжок, а потом настоящий полёт.",
-    fits: "Тем, кто хочет летать, лечить своих и бить с воздуха.",
     ways: [
       "Выберите её при первом входе на сервер.",
       "Победите в [испытании I уровня](sanctums/trials/) в [Небесном храме](sanctums/temple/). Оно бесплатное.",
@@ -229,8 +226,7 @@ const bloods = {
       "Полёт: прыгните, в воздухе прыгните ещё раз и держите пробел.",
       "Заряд полёта возвращается сам, как только вы перестали его тратить.",
       "[Карты таро](arsenal/tarot/) куёт алтарь вашего храма. Союзники скажут вам спасибо."
-    ],
-    title: { name: "Хранитель Неба", how: "Победа над Архонтом Зенита в полную силу." }
+    ]
   },
   steel: {
     name: "Терра",
@@ -239,7 +235,6 @@ const bloods = {
     home: "jungle",
     homeName: "Храм джунглей",
     short: "Вас не сдвинуть, не отравить и трудно убить.",
-    fits: "Тем, кто держит удар и любит долгие походы.",
     ways: [
       "Выберите её при первом входе на сервер.",
       "Победите в [испытании I уровня](sanctums/trials/) в [Храме джунглей](sanctums/jungle/). Оно бесплатное.",
@@ -281,8 +276,7 @@ const bloods = {
       "Осколки чужих храмов для ключей дают их стража, испытания и поручения голоса.",
       "Ключи делаете только вы. Отряду без Терра крови в Забытый мир не попасть.",
       "Прыгните в толпу и ударьте в прыжке: с третьей формы врагов стянет к цели."
-    ],
-    title: { name: "Целестиал", how: "Клинок Целестиал и весь Целестиальный доспех при 5-й форме." }
+    ]
   },
   night: {
     name: "Ночная",
@@ -291,7 +285,6 @@ const bloods = {
     home: "night",
     homeName: "Тёмный храм",
     short: "Смерть вам только снится, а враги засыпают.",
-    fits: "Небесным, которые ищут другую дорогу.",
     ways: [
       "???",
       "Приходит вместе с первой.",
@@ -327,8 +320,7 @@ const bloods = {
       "Небесный полёт остаётся с вами, а к нему добавляется ночное зрение.",
       "Доспех паладина на вас сам темнеет в Сумеречный.",
       "Удар по спящему сильнее на 75%. Сначала усыпите, потом бейте."
-    ],
-    title: { name: "Морфей", how: "Истинный Экскалибур и весь Доспех Короля ночи при 5-й форме." }
+    ]
   },
   techno: {
     name: "Техно",
@@ -337,7 +329,6 @@ const bloods = {
     home: "factory",
     homeName: "Древняя фабрика",
     short: "Сила не в крови, а в костюме и чипах.",
-    fits: "Тем, кто любит собирать, настраивать и строить машины.",
     ways: [
       "Примите вирус у терминала [Древней фабрики](sanctums/factory/): 20 {ancient_part|древних деталей}. Обратно кровь не сменить.",
       "Победите в рейде фабрики II уровня и отдайте терминалу 24 детали.",
@@ -377,8 +368,7 @@ const bloods = {
       "Провал рейда забирает половину добытых в нём деталей. Начинайте с того уровня, который точно пройдёте.",
       "Чипы можно менять сколько угодно: собирайте костюм под бой.",
       "Не всё на фабрике только для вас: [устройства для любой крови](sanctums/machines/) пригодятся и друзьям."
-    ],
-    title: { name: "Бог из Машины", how: "Приходит с пятой формой." }
+    ]
   },
   abyss: {
     name: "Бездна",
@@ -386,7 +376,6 @@ const bloods = {
     start: false,
     home: null,
     short: "Ни форм, ни испытаний. Одна тень и один клинок.",
-    fits: "Тем, кто дошёл до конца своей крови и готов её отдать.",
     ways: ["Выкуйте {all_black} из короны своей крови и {black_substance|Чёрной души}."],
     path: [
       { to: "Стать бездной", about: "Назад дороги нет: формы, дары и корона прежней крови пропадут насовсем.", steps: [
@@ -404,8 +393,7 @@ const bloods = {
       "Жители не станут с вами торговать. Закупитесь до ковки.",
       "Железные големы, волки, пчёлы и эндермены нападают первыми. Обходите деревни.",
       "Из тени ударить нельзя. Она нужна, чтобы подойти или уйти."
-    ],
-    title: { name: "Король в Чёрном", how: "Все-Чёрный в руке. Больше ничего не нужно." }
+    ]
   }
 };
 const accords = [
@@ -1031,29 +1019,29 @@ const flat = (text) => text.replace(/\{([a-z_0-9]+)(?:\|([^}]+))?\}/g, (_, id, w
 }).replace(/\*\*|`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 const pages = {
   Home: () => __vitePreload(() => import("./Home.js"), true ? __vite__mapDeps([0,1,2,3,4,5]) : void 0, import.meta.url),
-  Base: () => __vitePreload(() => import("./Base.js"), true ? __vite__mapDeps([6,7,1,3,8,5]) : void 0, import.meta.url),
-  Bloods: () => __vitePreload(() => import("./Bloods.js"), true ? __vite__mapDeps([9,1,7,3,5]) : void 0, import.meta.url),
-  Blood: () => __vitePreload(() => import("./Blood.js"), true ? __vite__mapDeps([10,11,1,2,3,5]) : void 0, import.meta.url),
-  Sanctums: () => __vitePreload(() => import("./Sanctums.js"), true ? __vite__mapDeps([12,7,1,13,5]) : void 0, import.meta.url),
-  Site: () => __vitePreload(() => import("./Site.js"), true ? __vite__mapDeps([14,15,1,5,16,7,3]) : void 0, import.meta.url),
-  Trials: () => __vitePreload(() => import("./Trials.js"), true ? __vite__mapDeps([17,7,1,3,5]) : void 0, import.meta.url),
-  Growth: () => __vitePreload(() => import("./Growth.js"), true ? __vite__mapDeps([18,1,7,15,8,3,5]) : void 0, import.meta.url),
-  Machines: () => __vitePreload(() => import("./Machines.js"), true ? __vite__mapDeps([19,16,1,7,15,3,20,5]) : void 0, import.meta.url),
+  Base: () => __vitePreload(() => import("./Base.js"), true ? __vite__mapDeps([6,7,2,1,3,8,5]) : void 0, import.meta.url),
+  Bloods: () => __vitePreload(() => import("./Bloods.js"), true ? __vite__mapDeps([9,1,7,2,3,5]) : void 0, import.meta.url),
+  Blood: () => __vitePreload(() => import("./Blood.js"), true ? __vite__mapDeps([10,11,1,3,5]) : void 0, import.meta.url),
+  Sanctums: () => __vitePreload(() => import("./Sanctums.js"), true ? __vite__mapDeps([12,7,2,1,13,5]) : void 0, import.meta.url),
+  Site: () => __vitePreload(() => import("./Site.js"), true ? __vite__mapDeps([14,15,1,5,16,7,2,3]) : void 0, import.meta.url),
+  Trials: () => __vitePreload(() => import("./Trials.js"), true ? __vite__mapDeps([17,7,2,1,3,5]) : void 0, import.meta.url),
+  Growth: () => __vitePreload(() => import("./Growth.js"), true ? __vite__mapDeps([18,1,7,2,15,8,3,5]) : void 0, import.meta.url),
+  Machines: () => __vitePreload(() => import("./Machines.js"), true ? __vite__mapDeps([19,16,1,7,2,15,3,20,5]) : void 0, import.meta.url),
   Dreams: () => __vitePreload(() => import("./Dreams.js"), true ? __vite__mapDeps([21,2,1,3,22,5]) : void 0, import.meta.url),
-  Dungeons: () => __vitePreload(() => import("./Dungeons.js"), true ? __vite__mapDeps([23,7,1,13,5]) : void 0, import.meta.url),
-  Bosses: () => __vitePreload(() => import("./Bosses.js"), true ? __vite__mapDeps([24,7,1,5]) : void 0, import.meta.url),
-  Boss: () => __vitePreload(() => import("./Boss.js"), true ? __vite__mapDeps([25,7,1,3,5]) : void 0, import.meta.url),
-  Events: () => __vitePreload(() => import("./Events.js"), true ? __vite__mapDeps([26,7,1,5]) : void 0, import.meta.url),
-  Raid: () => __vitePreload(() => import("./Raid.js"), true ? __vite__mapDeps([27,7,1,3,28,5]) : void 0, import.meta.url),
-  Fading: () => __vitePreload(() => import("./Fading.js"), true ? __vite__mapDeps([29,7,1,3,28,5]) : void 0, import.meta.url),
-  Star: () => __vitePreload(() => import("./Star.js"), true ? __vite__mapDeps([30,7,1,3,28,5]) : void 0, import.meta.url),
-  Judgement: () => __vitePreload(() => import("./Judgement.js"), true ? __vite__mapDeps([31,7,1,28]) : void 0, import.meta.url),
-  Arsenal: () => __vitePreload(() => import("./Arsenal.js"), true ? __vite__mapDeps([32,1,7,33,34,5]) : void 0, import.meta.url),
+  Dungeons: () => __vitePreload(() => import("./Dungeons.js"), true ? __vite__mapDeps([23,7,2,1,13,5]) : void 0, import.meta.url),
+  Bosses: () => __vitePreload(() => import("./Bosses.js"), true ? __vite__mapDeps([24,7,2,1,5]) : void 0, import.meta.url),
+  Boss: () => __vitePreload(() => import("./Boss.js"), true ? __vite__mapDeps([25,7,2,1,3,5]) : void 0, import.meta.url),
+  Events: () => __vitePreload(() => import("./Events.js"), true ? __vite__mapDeps([26,7,2,1,5]) : void 0, import.meta.url),
+  Raid: () => __vitePreload(() => import("./Raid.js"), true ? __vite__mapDeps([27,7,2,1,3,28,5]) : void 0, import.meta.url),
+  Fading: () => __vitePreload(() => import("./Fading.js"), true ? __vite__mapDeps([29,7,2,1,3,28,5]) : void 0, import.meta.url),
+  Star: () => __vitePreload(() => import("./Star.js"), true ? __vite__mapDeps([30,7,2,1,3,28,5]) : void 0, import.meta.url),
+  Judgement: () => __vitePreload(() => import("./Judgement.js"), true ? __vite__mapDeps([31,7,2,1,28]) : void 0, import.meta.url),
+  Arsenal: () => __vitePreload(() => import("./Arsenal.js"), true ? __vite__mapDeps([32,1,7,2,33,34,5]) : void 0, import.meta.url),
   Item: () => __vitePreload(() => import("./Item.js"), true ? __vite__mapDeps([35,33,36,11,1,16,15,5,3]) : void 0, import.meta.url),
-  Tarot: () => __vitePreload(() => import("./Tarot.js"), true ? __vite__mapDeps([37,7,1,15,8,5]) : void 0, import.meta.url),
-  Secrets: () => __vitePreload(() => import("./Secrets.js"), true ? __vite__mapDeps([38,7,1,36,5]) : void 0, import.meta.url),
-  Patches: () => __vitePreload(() => import("./Patches.js"), true ? __vite__mapDeps([39,7,1]) : void 0, import.meta.url),
-  Lost: () => __vitePreload(() => import("./Lost.js"), true ? __vite__mapDeps([40,7,1]) : void 0, import.meta.url)
+  Tarot: () => __vitePreload(() => import("./Tarot.js"), true ? __vite__mapDeps([37,7,2,1,15,8,5]) : void 0, import.meta.url),
+  Secrets: () => __vitePreload(() => import("./Secrets.js"), true ? __vite__mapDeps([38,7,2,1,36,5]) : void 0, import.meta.url),
+  Patches: () => __vitePreload(() => import("./Patches.js"), true ? __vite__mapDeps([39,7,2,1]) : void 0, import.meta.url),
+  Lost: () => __vitePreload(() => import("./Lost.js"), true ? __vite__mapDeps([40,7,2,1]) : void 0, import.meta.url)
 };
 const list = [];
 const add = (path, page, tint, title, about, props = {}, more = {}) => list.push({ path, page, tint, title, about, props, load: pages[page], ...more });
@@ -1218,22 +1206,20 @@ const _hoisted_5 = {
   ref: "main",
   tabindex: "-1"
 };
-const _hoisted_6 = { class: "foot" };
-const _hoisted_7 = { href: "./" };
-const _hoisted_8 = {
+const _hoisted_6 = {
   class: "tabs",
   "aria-label": "Разделы"
 };
-const _hoisted_9 = ["href", "aria-current"];
-const _hoisted_10 = ["aria-expanded"];
-const _hoisted_11 = {
+const _hoisted_7 = ["href", "aria-current"];
+const _hoisted_8 = ["aria-expanded"];
+const _hoisted_9 = {
   key: 0,
   class: "sheet",
   role: "dialog",
   "aria-label": "Все разделы"
 };
-const _hoisted_12 = ["href", "aria-current"];
-const _hoisted_13 = { class: "name" };
+const _hoisted_10 = ["href", "aria-current"];
+const _hoisted_11 = { class: "name" };
 const _sfc_main = {
   __name: "App",
   setup(__props) {
@@ -1275,7 +1261,10 @@ const _sfc_main = {
             class: "brand",
             href: "./",
             "aria-current": unref(here).route.path === "" ? "page" : null
-          }, toDisplayString(unref(NAME)), 9, _hoisted_2),
+          }, [
+            createTextVNode(toDisplayString(unref(NAME)), 1),
+            _cache[4] || (_cache[4] = createBaseVNode("span", null, " · Главная", -1))
+          ], 8, _hoisted_2),
           createBaseVNode("nav", _hoisted_3, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(unref(nav), (n) => {
               return openBlock(), createElementBlock("a", {
@@ -1289,7 +1278,7 @@ const _sfc_main = {
             class: "find",
             type: "button",
             onClick: _cache[1] || (_cache[1] = ($event) => searching.value = true)
-          }, [..._cache[4] || (_cache[4] = [
+          }, [..._cache[5] || (_cache[5] = [
             createBaseVNode("svg", {
               viewBox: "0 0 20 20",
               width: "20",
@@ -1317,37 +1306,30 @@ const _sfc_main = {
             hash: unref(here).hash
           }), null, 16, ["hash"]))
         ], 512),
-        createBaseVNode("footer", _hoisted_6, [
-          createBaseVNode("p", null, [
-            createBaseVNode("a", _hoisted_7, toDisplayString(unref(NAME)), 1),
-            createTextVNode(" — вики сервера " + toDisplayString(unref(ADDRESS)) + ". Числа взяты из самого плагина.", 1)
-          ]),
-          _cache[5] || (_cache[5] = createBaseVNode("p", { class: "mute" }, "Нашли ошибку или не нашли ответ? Скажите в чате сервера.", -1))
-        ]),
-        createBaseVNode("nav", _hoisted_8, [
+        createBaseVNode("nav", _hoisted_6, [
           (openBlock(), createElementBlock(Fragment, null, renderList(tabs, (t) => {
             return createBaseVNode("a", {
               key: t.path,
               href: t.path || "./",
               "aria-current": (t.path ? current(t.path) : unref(here).route.path === "") ? "page" : null
-            }, toDisplayString(t.name), 9, _hoisted_9);
+            }, toDisplayString(t.name), 9, _hoisted_7);
           }), 64)),
           createBaseVNode("button", {
             type: "button",
             "aria-expanded": more.value,
             onClick: _cache[2] || (_cache[2] = ($event) => more.value = !more.value)
-          }, "Ещё", 8, _hoisted_10)
+          }, "Ещё", 8, _hoisted_8)
         ]),
-        more.value ? (openBlock(), createElementBlock("div", _hoisted_11, [
+        more.value ? (openBlock(), createElementBlock("div", _hoisted_9, [
           (openBlock(true), createElementBlock(Fragment, null, renderList(unref(nav), (n) => {
             return openBlock(), createElementBlock("a", {
               key: n.path,
               href: n.path,
               "aria-current": current(n.path) ? "page" : null
             }, [
-              createBaseVNode("b", _hoisted_13, toDisplayString(n.name), 1),
+              createBaseVNode("b", _hoisted_11, toDisplayString(n.name), 1),
               createBaseVNode("span", null, toDisplayString(n.about), 1)
-            ], 8, _hoisted_12);
+            ], 8, _hoisted_10);
           }), 128))
         ])) : createCommentVNode("", true),
         searching.value ? (openBlock(), createBlock(unref(Search), {

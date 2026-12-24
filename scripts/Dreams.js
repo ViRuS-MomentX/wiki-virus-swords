@@ -1,7 +1,7 @@
 import { _ as _sfc_main$1 } from "./Lamps.js";
 import { _ as _sfc_main$2 } from "./T.js";
 import { e as entry, r as rules, d as dreams, f as faces, a as diary } from "./dreams2.js";
-import { c as createElementBlock, b as createBaseVNode, B as createVNode, F as Fragment, e as renderList, u as unref, a as openBlock, t as toDisplayString } from "./vue.js";
+import { c as createElementBlock, b as createBaseVNode, B as createVNode, F as Fragment, f as renderList, u as unref, a as openBlock, t as toDisplayString } from "./vue.js";
 import "./index.js";
 import "./codex.js";
 const _hoisted_1 = { class: "wall dreamer" };
@@ -23,11 +23,7 @@ const _sfc_main = {
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock(Fragment, null, [
         createBaseVNode("div", _hoisted_1, [
-          createVNode(_sfc_main$1, {
-            art: "dream",
-            y: 0.22,
-            alt: "Над маковым полем склонился великан из звёздной ночи с закрытыми глазами"
-          }),
+          createVNode(_sfc_main$1, { art: "dream" }),
           _cache[0] || (_cache[0] = createBaseVNode("div", { class: "wall-words" }, [
             createBaseVNode("h1", null, "Сны Морфея")
           ], -1))

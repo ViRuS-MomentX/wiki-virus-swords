@@ -1,6 +1,7 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { G as signs, e as bosses, H as placeOf, f as flat, I as bossOrder, g as bossRules } from "./index.js";
-import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, h as createTextVNode, a as openBlock, E as normalizeStyle, t as toDisplayString } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, f as renderList, u as unref, e as createTextVNode, a as openBlock, E as normalizeStyle, t as toDisplayString } from "./vue.js";
+import "./Lamps.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "part" };
@@ -18,7 +19,10 @@ const _sfc_main = {
   setup(__props) {
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "Боссы" }, {
+        createVNode(_sfc_main$1, {
+          title: "Боссы",
+          arts: ["throne", "dream"]
+        }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "Все боссы говорят на одном языке: цветными знаками на полу. Выучите пять цветов — и половина боя уже понятна.", -1)
           ])]),

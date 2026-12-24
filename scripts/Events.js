@@ -1,6 +1,7 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { k as item } from "./index.js";
-import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, a as openBlock, u as unref, t as toDisplayString } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, f as renderList, a as openBlock, u as unref, t as toDisplayString } from "./vue.js";
+import "./Lamps.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "sites" };

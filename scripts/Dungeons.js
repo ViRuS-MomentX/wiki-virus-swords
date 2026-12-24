@@ -2,6 +2,7 @@ import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./Sites.js";
 import { F as dungeonOrder } from "./index.js";
 import { c as createElementBlock, B as createVNode, G as withCtx, u as unref, a as openBlock, b as createBaseVNode } from "./vue.js";
+import "./Lamps.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _sfc_main = {

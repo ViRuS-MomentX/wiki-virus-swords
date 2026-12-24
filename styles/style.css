@@ -113,7 +113,7 @@ thead th { color: var(--mute); font-weight: 400; }
 }
 .skip:focus { top: 16px;
 }
-main { display: block; min-height: 70vh;
+main { display: block; min-height: 100vh; padding-bottom: 120px;
 }
 .top { position: fixed; inset: 0 0 auto; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 18px; height: 84px; padding: 0 32px; pointer-events: none;
 }
@@ -123,7 +123,11 @@ main { display: block; min-height: 70vh;
 }
 .brand { flex: 1 0 0; font: 700 1.3rem/1 'Geologica', sans-serif; letter-spacing: -.045em; color: var(--ink); text-decoration: none;
 }
-.brand:hover { color: var(--acc);
+.brand span { font-weight: 500; letter-spacing: -.03em; color: #bcb5bc;
+}
+.brand:hover, .brand:hover span { color: var(--acc);
+}
+.brand { white-space: nowrap;
 }
 .bar { display: flex; gap: 1px; padding: 4px; border-radius: 99px; background: rgb(28 25 33 / .9);
 }
@@ -140,10 +144,6 @@ main { display: block; min-height: 70vh;
 .top > .find { margin-left: auto;
 }
 .top::after { content: ''; flex: 1 0 0; order: 2; display: none;
-}
-.foot { display: flex; flex-wrap: wrap; gap: 6px 40px; justify-content: space-between; max-width: 1320px; margin: 0 auto; padding: 30px 40px 48px;
-}
-.foot p { margin: 0;
 }
 .tabs, .sheet { display: none;
 }
@@ -184,7 +184,7 @@ main { display: block; min-height: 70vh;
 }
 .sheet span { color: #b9b2b9; font-size: .92rem; line-height: 1.35;
 }
-.foot { padding: 24px 20px 34px;
+main { padding-bottom: 56px;
 }
 .toast { bottom: 92px;
 }
@@ -271,20 +271,6 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .door-swords img { flex: 1 1 0; min-width: 0; height: auto; max-width: 150px;
 }
-.sleep { position: relative; display: block; aspect-ratio: 1.9; width: 100%; max-height: 1000px; margin-top: 20px; color: var(--ink); text-decoration: none; overflow: hidden;
-}
-.sleep .lamps { position: absolute; inset: 0; mask: linear-gradient(transparent, #000 16%, #000 62%, transparent 98%);
-}
-.sleep-words { position: absolute; left: max(40px, 50vw - 620px); right: 40px; bottom: 64px; display: grid; gap: 14px; text-shadow: 0 0 34px var(--ground), 0 0 12px var(--ground); pointer-events: none;
-}
-.sleep .name { font-size: clamp(2.8rem, 7vw, 6rem); font-weight: 700; letter-spacing: -.055em; line-height: .95;
-}
-.sleep:hover .name { color: var(--acc);
-}
-.sleep .lead { max-width: 46ch;
-}
-.first { margin-top: 76px;
-}
 .faq details { border-top: 1px solid var(--line);
 }
 .faq details:last-child { border-bottom: 1px solid var(--line);
@@ -330,10 +316,6 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .door .name { font-size: 1.9rem;
 }
-.sleep { aspect-ratio: auto; height: 560px;
-}
-.sleep-words { left: 20px; right: 20px; bottom: 34px;
-}
 }
 
 .head { position: relative; padding-top: 168px;
@@ -361,7 +343,41 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .head.inside .head-lead { color: var(--ink);
 }
+/* The art stands whole between the bar and the name, its edges going out into the dark. */
+.head.lit { padding-top: 76px; text-align: center;
+}
+.head-wall { position: relative; z-index: 1; left: 50%; width: min(100vw, (100vh - 270px) * 16 / 9); min-width: min(100vw, 760px); aspect-ratio: 16 / 9; transform: translateX(-50%);
+}
+.head-wall .lamps { mask: linear-gradient(transparent, #000 7%, #000 86%, transparent), linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-composite: intersect;
+}
+.head.lit .head-words { margin-top: -14px;
+}
+.head.turns .head-words { margin-top: 18px;
+}
+.head.lit .head-lead p { margin-inline: auto;
+}
+/* Two lamps, one for each art. */
+.head-turn { position: absolute; z-index: 1; left: 50%; bottom: -30px; display: flex; transform: translateX(-50%);
+}
+.head-turn button { display: grid; place-items: center; width: 44px; height: 44px;
+}
+.head-turn button::before { content: ''; width: 13px; height: 13px; border-radius: 50%; background: #4b4553; transition: background .25s, transform .25s;
+}
+.head-turn button:hover::before { background: var(--ink);
+}
+.head-turn [aria-pressed='true']::before { background: var(--acc); transform: scale(1.25); box-shadow: 0 0 18px var(--acc);
+}
 @media (max-width: 1000px) {
+.head.lit { padding-top: 60px;
+}
+.head-wall { width: 100vw; min-width: 0; aspect-ratio: auto; height: min(84vw, 520px);
+}
+.head-wall .lamps { mask: linear-gradient(transparent, #000 7%, #000 84%, transparent);
+}
+.head.lit .head-words { margin-top: -4px;
+}
+.head.turns .head-words { margin-top: 20px;
+}
 .head { padding-top: 104px;
 }
 .head-lead { margin-top: 18px;
@@ -556,12 +572,6 @@ to { transform: none;
 }
 .road-end { margin-top: 56px; font-size: 1.14rem;
 }
-.lab { position: relative; height: min(58vw, 980px); margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
-}
-.lab .lamps { mask: linear-gradient(transparent, #000 14%, #000 80%, transparent);
-}
-.lab + .part { margin-top: 40px;
-}
 .sims-rules { margin-top: 26px;
 }
 .rows .name + p { margin-top: 4px;
@@ -614,8 +624,6 @@ to { transform: none;
 .road-leg, .kins-one { grid-template-columns: minmax(0, 1fr);
 }
 .road-leg + .road-leg { margin-top: 52px;
-}
-.lab { height: 440px;
 }
 }
 /* On a phone a family runs downwards: a side of it would break in the middle. */

@@ -1,5 +1,5 @@
 import { B as thing } from "./index.js";
-import { a as openBlock, f as createBlock, G as withCtx, b as createBaseVNode, h as createTextVNode, t as toDisplayString, c as createElementBlock, i as createCommentVNode, g as resolveDynamicComponent, p as computed } from "./vue.js";
+import { a as openBlock, g as createBlock, G as withCtx, b as createBaseVNode, e as createTextVNode, t as toDisplayString, c as createElementBlock, i as createCommentVNode, h as resolveDynamicComponent, p as computed } from "./vue.js";
 const _hoisted_1 = { class: "slot-pic" };
 const _hoisted_2 = ["src"];
 const _hoisted_3 = { class: "slot-name" };

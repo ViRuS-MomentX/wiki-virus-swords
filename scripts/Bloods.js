@@ -1,8 +1,9 @@
 import { O as ORDER, b as bloods, o as accordRules, q as accordOf } from "./index.js";
-import { k as ref, a as openBlock, c as createElementBlock, b as createBaseVNode, F as Fragment, e as renderList, u as unref, E as normalizeStyle, t as toDisplayString, h as createTextVNode, p as computed, B as createVNode, G as withCtx } from "./vue.js";
+import { k as ref, a as openBlock, c as createElementBlock, b as createBaseVNode, F as Fragment, f as renderList, u as unref, E as normalizeStyle, t as toDisplayString, e as createTextVNode, p as computed, B as createVNode, G as withCtx } from "./vue.js";
 import { _ as _sfc_main$2 } from "./PageHead.js";
 import { _ as _sfc_main$3 } from "./T.js";
 import { c as codex } from "./codex.js";
+import "./Lamps.js";
 const _hoisted_1$1 = ["data-tint"];
 const _hoisted_2$1 = {
   class: "accord-ring",
@@ -143,21 +144,19 @@ const _hoisted_5 = ["href"];
 const _hoisted_6 = ["src"];
 const _hoisted_7 = { class: "name" };
 const _hoisted_8 = { class: "mute" };
-const _hoisted_9 = { class: "mute" };
-const _hoisted_10 = { class: "part" };
-const _hoisted_11 = { class: "kin" };
-const _hoisted_12 = ["data-tint"];
-const _hoisted_13 = ["href"];
-const _hoisted_14 = ["src"];
-const _hoisted_15 = { class: "name" };
-const _hoisted_16 = { class: "mute" };
-const _hoisted_17 = { class: "mute" };
-const _hoisted_18 = {
+const _hoisted_9 = { class: "part" };
+const _hoisted_10 = { class: "kin" };
+const _hoisted_11 = ["data-tint"];
+const _hoisted_12 = ["href"];
+const _hoisted_13 = ["src"];
+const _hoisted_14 = { class: "name" };
+const _hoisted_15 = { class: "mute" };
+const _hoisted_16 = {
   id: "accord",
   class: "part",
   tabindex: "-1"
 };
-const _hoisted_19 = { class: "part" };
+const _hoisted_17 = { class: "part" };
 const _sfc_main = {
   __name: "Bloods",
   setup(__props) {
@@ -190,16 +189,15 @@ const _sfc_main = {
                   }, null, 8, _hoisted_6),
                   createBaseVNode("b", _hoisted_7, toDisplayString(unref(bloods)[id].full), 1),
                   createBaseVNode("p", null, toDisplayString(unref(bloods)[id].short), 1),
-                  createBaseVNode("p", _hoisted_8, toDisplayString(unref(bloods)[id].fits), 1),
-                  createBaseVNode("p", _hoisted_9, toDisplayString(unref(bloods)[id].homeName) + ", " + toDisplayString(forms(id)), 1)
+                  createBaseVNode("p", _hoisted_8, toDisplayString(unref(bloods)[id].homeName) + ", " + toDisplayString(forms(id)), 1)
                 ], 8, _hoisted_5)
               ], 8, _hoisted_4);
             }), 128))
           ])
         ]),
-        createBaseVNode("section", _hoisted_10, [
+        createBaseVNode("section", _hoisted_9, [
           _cache[2] || (_cache[2] = createBaseVNode("h2", null, "Получают позже", -1)),
-          createBaseVNode("ul", _hoisted_11, [
+          createBaseVNode("ul", _hoisted_10, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(unref(later), (id) => {
               return openBlock(), createElementBlock("li", {
                 key: id,
@@ -214,22 +212,21 @@ const _sfc_main = {
                     width: "640",
                     height: "1007",
                     loading: "lazy"
-                  }, null, 8, _hoisted_14),
-                  createBaseVNode("b", _hoisted_15, toDisplayString(unref(bloods)[id].full), 1),
+                  }, null, 8, _hoisted_13),
+                  createBaseVNode("b", _hoisted_14, toDisplayString(unref(bloods)[id].full), 1),
                   createBaseVNode("p", null, toDisplayString(unref(bloods)[id].short), 1),
-                  createBaseVNode("p", _hoisted_16, toDisplayString(unref(bloods)[id].fits), 1),
-                  createBaseVNode("p", _hoisted_17, toDisplayString(unref(bloods)[id].homeName ? unref(bloods)[id].homeName + ", " : "") + toDisplayString(forms(id)), 1)
-                ], 8, _hoisted_13)
-              ], 8, _hoisted_12);
+                  createBaseVNode("p", _hoisted_15, toDisplayString(unref(bloods)[id].homeName ? unref(bloods)[id].homeName + ", " : "") + toDisplayString(forms(id)), 1)
+                ], 8, _hoisted_12)
+              ], 8, _hoisted_11);
             }), 128))
           ])
         ]),
-        createBaseVNode("section", _hoisted_18, [
+        createBaseVNode("section", _hoisted_16, [
           _cache[3] || (_cache[3] = createBaseVNode("h2", null, "Созвучие", -1)),
           _cache[4] || (_cache[4] = createBaseVNode("p", { class: "lead mute under" }, "Два союзника разной крови встали рядом — и оба получили общий дар. Нажмите на свою кровь.", -1)),
           createVNode(_sfc_main$1)
         ]),
-        createBaseVNode("section", _hoisted_19, [
+        createBaseVNode("section", _hoisted_17, [
           _cache[5] || (_cache[5] = createBaseVNode("h2", null, "Можно ли сменить кровь", -1)),
           createVNode(_sfc_main$3, {
             as: "p",

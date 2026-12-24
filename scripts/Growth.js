@@ -1,10 +1,11 @@
-import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, h as createTextVNode, x as withDirectives, H as vModelSelect, t as toDisplayString, f as createBlock, i as createCommentVNode, k as ref, p as computed, a as openBlock, j as normalizeClass } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, f as renderList, u as unref, e as createTextVNode, x as withDirectives, H as vModelSelect, t as toDisplayString, g as createBlock, i as createCommentVNode, k as ref, p as computed, a as openBlock, j as normalizeClass } from "./vue.js";
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./Slot.js";
 import { s as smithies, t as traits, p as pvp, a as sharpening } from "./growth2.js";
 import { _ as _sfc_main$3 } from "./T.js";
 import { l as plural, p as places } from "./index.js";
 import { c as codex } from "./codex.js";
+import "./Lamps.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = ["data-tint"];
 const _hoisted_3 = {

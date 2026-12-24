@@ -1,7 +1,8 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { c as cases } from "./secrets2.js";
 import { k as item } from "./index.js";
-import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, a as openBlock, t as toDisplayString } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, f as renderList, u as unref, a as openBlock, t as toDisplayString } from "./vue.js";
+import "./Lamps.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "riddles" };
@@ -16,7 +17,10 @@ const _sfc_main = {
     const TINT = { contract: "ember", dream: "sky", stars: "techno", protocol: "techno" };
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "Тайны" }, {
+        createVNode(_sfc_main$1, {
+          title: "Тайны",
+          arts: ["lab"]
+        }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "Пять квестов, про которые сервер молчит. Ответов здесь нет: только загадки и то, кому они адресованы.", -1)
           ])]),

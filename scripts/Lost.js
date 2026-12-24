@@ -1,5 +1,6 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, a as openBlock } from "./vue.js";
+import "./Lamps.js";
 const _hoisted_1 = { class: "page" };
 const _sfc_main = {
   __name: "Lost",

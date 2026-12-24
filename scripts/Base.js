@@ -1,8 +1,9 @@
 import { _ as _sfc_main$2 } from "./PageHead.js";
-import { D as useModel, a as openBlock, c as createElementBlock, b as createBaseVNode, E as normalizeStyle, F as Fragment, e as renderList, t as toDisplayString, j as normalizeClass, B as createVNode, G as withCtx, u as unref, C as createStaticVNode, k as ref, p as computed, h as createTextVNode, i as createCommentVNode, f as createBlock } from "./vue.js";
+import { D as useModel, a as openBlock, c as createElementBlock, b as createBaseVNode, E as normalizeStyle, F as Fragment, f as renderList, t as toDisplayString, j as normalizeClass, B as createVNode, G as withCtx, u as unref, C as createStaticVNode, k as ref, p as computed, e as createTextVNode, i as createCommentVNode, g as createBlock } from "./vue.js";
 import { _ as _sfc_main$3 } from "./T.js";
 import { b as beacon } from "./growth2.js";
 import { l as plural } from "./index.js";
+import "./Lamps.js";
 import "./codex.js";
 const _hoisted_1$1 = { class: "pyr" };
 const _hoisted_2$1 = ["aria-pressed", "onClick"];

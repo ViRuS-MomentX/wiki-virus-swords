@@ -1,5 +1,5 @@
 var _a, _b;
-import { w as watch, o as onMounted, n as nextTick, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, x as withDirectives, y as vModelText, z as withKeys, d as withModifiers, F as Fragment, e as renderList, t as toDisplayString, i as createCommentVNode, A as vShow, h as createTextVNode, k as ref, p as computed } from "./vue.js";
+import { w as watch, o as onMounted, n as nextTick, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, x as withDirectives, y as vModelText, z as withKeys, d as withModifiers, F as Fragment, f as renderList, t as toDisplayString, i as createCommentVNode, A as vShow, e as createTextVNode, k as ref, p as computed } from "./vue.js";
 import { n as nav, O as ORDER, b as bloods, f as flat, a as accords, w as weapons, c as armour, m as materials, d as brief, p as places, s as sims, e as bosses, g as bossRules, t as trials, h as chips, i as go } from "./index.js";
 import { a as answers } from "./answers.js";
 import { d as dreams } from "./dreams2.js";
@@ -31,7 +31,7 @@ add("Раздел", "База клана и маяк", "sanctums/base/", beacon.
 add("Раздел", "Бой с игроками", "sanctums/growth/#pvp", pvp.join(" "), "пвп pvp игроки");
 add("Раздел", "Созвучие", "blood/#accord", "Общий дар двух союзников разной крови", "союзник друг вместе рядом");
 for (const id of ORDER) {
-  add("Кровь", bloods[id].full, `blood/${id}/`, bloods[id].short + " " + bloods[id].fits, bloods[id].name + " кровь класс формы " + bloods[id].ways.map(flat).join(" "), `banners/${id}-mark.webp`);
+  add("Кровь", bloods[id].full, `blood/${id}/`, bloods[id].short, bloods[id].name + " кровь класс формы " + bloods[id].ways.map(flat).join(" "), `banners/${id}-mark.webp`);
   for (const p of bloods[id].path) if (p.steps.length) add("Путь крови", `${bloods[id].full}: ${p.to[0].toLowerCase()}${p.to.slice(1)}`, `blood/${id}/#path`, p.steps.join(" "), "форма путь поднять " + p.about, `banners/${id}-mark.webp`);
 }
 for (const a of accords) add("Созвучие", a.name, "blood/#accord", a.gives, a.who.map((x) => {

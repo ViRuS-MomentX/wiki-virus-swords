@@ -1,9 +1,10 @@
-import { w as watch, c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, x as withDirectives, y as vModelText, h as createTextVNode, i as createCommentVNode, k as ref, p as computed, a as openBlock, t as toDisplayString } from "./vue.js";
+import { w as watch, c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, f as renderList, x as withDirectives, y as vModelText, e as createTextVNode, i as createCommentVNode, k as ref, p as computed, a as openBlock, t as toDisplayString } from "./vue.js";
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { m as materials, w as weapons, c as armour, O as ORDER, b as bloods, d as brief } from "./index.js";
 import { s as shelves } from "./howto.js";
 import { f as find } from "./words.js";
 import { c as codex } from "./codex.js";
+import "./Lamps.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "arms-bar" };
 const _hoisted_3 = {
