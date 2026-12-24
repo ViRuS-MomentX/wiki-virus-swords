@@ -58,7 +58,10 @@ const _sfc_main = {
     });
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "Арсенал" }, {
+        createVNode(_sfc_main$1, {
+          title: "Арсенал",
+          arts: ["blades"]
+        }, {
           default: withCtx(() => [..._cache[2] || (_cache[2] = [
             createBaseVNode("p", null, "Всё, что можно взять в руки или надеть. Нажмите на вещь: там по шагам написано, как её получить.", -1)
           ])]),

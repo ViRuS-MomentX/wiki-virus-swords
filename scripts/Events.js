@@ -21,7 +21,10 @@ const _sfc_main = {
     ];
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock("div", _hoisted_1, [
-        createVNode(_sfc_main$1, { title: "События" }, {
+        createVNode(_sfc_main$1, {
+          title: "События",
+          arts: ["rift"]
+        }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "То, что касается не одного игрока, а всех вокруг. Одни события зовут сами, другие приходят без спроса.", -1)
           ])]),
