@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/</loc></url>
-<url><loc>https://virus-momentx.github.io/wiki-virus-swords/start/</loc></url>
-<url><loc>https://virus-momentx.github.io/wiki-virus-swords/start/base/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/blood/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/blood/ember/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/blood/sky/</loc></url>
@@ -23,6 +21,7 @@
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/sanctums/growth/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/sanctums/machines/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/sanctums/dreams/</loc></url>
+<url><loc>https://virus-momentx.github.io/wiki-virus-swords/sanctums/base/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/dungeons/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/bosses/</loc></url>
 <url><loc>https://virus-momentx.github.io/wiki-virus-swords/bosses/forge/</loc></url>

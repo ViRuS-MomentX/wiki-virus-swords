@@ -1,35 +1,53 @@
-import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, k as ref } from "./vue.js";
+import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, u as unref, i as createCommentVNode, k as ref } from "./vue.js";
 const _hoisted_1 = ["aria-label"];
-const _hoisted_2 = ["src", "alt"];
+const _hoisted_2 = { key: 0 };
+const _hoisted_3 = ["src", "alt"];
 const REACH = 118;
 const _sfc_main = {
   __name: "Lamps",
-  props: { art: String, alt: String, x: { type: Number, default: 0.5 }, y: { type: Number, default: 0.5 }, least: { type: Number, default: 6 } },
+  props: { art: String, alt: String, x: { type: Number, default: 0.5 }, y: { type: Number, default: 0.5 }, across: { type: Number, default: 240 }, least: { type: Number, default: 3.5 } },
   setup(__props) {
-    const WALLS = { hall: { power: 0.62, boost: 3, from: [0.5, 0.3] }, dream: { power: 0.7, boost: 2.4, from: [0.5, 0.3] }, lab: { power: 0.66, boost: 2.8, from: [0.5, 0.45] } };
+    const WALLS = { hall: { power: 0.6, boost: 3, from: [0.5, 0.3] }, dream: { power: 0.7, boost: 2.4, from: [0.5, 0.3] }, lab: { power: 0.66, boost: 2.8, from: [0.5, 0.45] } };
     const props = __props;
     const canvas = ref(null);
-    let ctx, whole, wctx, lamps, cols, rows, wide = 0, high = 0, q = 0, k = 1, raf = 0, sizer, seen, gone = false, lit = false, started = 0;
+    const written = false;
+    let ctx, whole, wctx, pic, lamps = [], wide = 0, high = 0, q = 0, k = 1, raf = 0, sizer, seen, gone = false, lit = false, started = 0;
     const glow = { x: 0, y: 0, on: 0, want: 0, old: null };
     function place() {
       const c = canvas.value, r = c.getBoundingClientRect();
-      if (!r.width || !lamps) return;
+      if (!r.width || !pic) return;
       k = Math.min(devicePixelRatio || 1, 2);
       wide = r.width;
       high = r.height;
-      q = Math.max(r.width / cols, r.height / rows, props.least);
       c.width = whole.width = Math.round(r.width * k);
       c.height = whole.height = Math.round(r.height * k);
-      const ox = (r.width - cols * q) * props.x, oy = (r.height - rows * q) * props.y;
-      for (const l of lamps) {
-        l.x = ox + (l.c + 0.5) * q;
-        l.y = oy + (l.r + 0.5) * q;
-        l.seen = l.x > -q && l.y > -q && l.x < r.width + q && l.y < r.height + q;
-      }
+      q = Math.max(props.least, Math.round(r.width / props.across * k) / k);
+      hang(r);
       ctx.setTransform(k, 0, 0, k, 0, 0);
       wctx.setTransform(k, 0, 0, k, 0, 0);
-      for (const l of lamps) if (l.seen && l.size) dot(wctx, l, l.size * q, l.paint);
+      for (const l of lamps) dot(wctx, l, l.size * q, l.paint);
       if (lit) show();
+    }
+    function hang(box) {
+      const { power, boost, from } = WALLS[props.art], { width: aw, height: ah, data } = pic;
+      const zoom = Math.max(box.width / aw, box.height / ah), left = (aw - box.width / zoom) * props.x, top = (ah - box.height / zoom) * props.y, s = q / zoom;
+      const cols = Math.ceil(box.width / q), rows = Math.ceil(box.height / q);
+      lamps = [];
+      for (let row = 0; row < rows; row++) for (let c = 0; c < cols; c++) {
+        const x0 = Math.min(aw - 1, Math.floor(left + c * s)), x1 = Math.min(aw, Math.max(x0 + 1, Math.round(left + (c + 1) * s)));
+        const y0 = Math.min(ah - 1, Math.floor(top + row * s)), y1 = Math.min(ah, Math.max(y0 + 1, Math.round(top + (row + 1) * s)));
+        let r = 0, g = 0, b = 0;
+        for (let y2 = y0; y2 < y1; y2++) for (let x2 = x0, i = (y2 * aw + x2) * 4; x2 < x1; x2++, i += 4) {
+          r += data[i];
+          g += data[i + 1];
+          b += data[i + 2];
+        }
+        const n = (x1 - x0) * (y1 - y0), light = ((0.3 * r + 0.59 * g + 0.11 * b) / n / 255) ** power;
+        if (light < 0.045) continue;
+        const up = Math.min(255 / Math.max(r / n, g / n, b / n, 1), boost), rgb = [r, g, b].map((v) => Math.round(v / n * up));
+        const x = (c + 0.5) * q, y = (row + 0.5) * q;
+        lamps.push({ x, y, rgb, paint: `rgb(${rgb.join(" ")})`, size: Math.min(0.5, 0.51 * Math.sqrt(light)), wait: Math.hypot(x / box.width - from[0], (y / box.height - from[1]) * 0.7) * 1500 + Math.random() * 130 });
+      }
     }
     function dot(g, l, radius, paint) {
       g.fillStyle = paint;
@@ -48,7 +66,7 @@ const _sfc_main = {
       const t = now - started;
       let left = false;
       for (const l of lamps) {
-        if (!l.seen || !l.size || l.done) continue;
+        if (l.done) continue;
         const own = (t - l.wait) / 260;
         if (own <= 0) {
           left = true;
@@ -99,7 +117,7 @@ const _sfc_main = {
       if (lit) raf || (raf = requestAnimationFrame(warm));
     };
     onMounted(async () => {
-      const wall = WALLS[props.art], img = new Image();
+      const img = new Image();
       img.src = `lamps/${props.art}.webp`;
       try {
         await img.decode();
@@ -107,16 +125,9 @@ const _sfc_main = {
         return;
       }
       if (gone) return;
-      cols = img.width;
-      rows = img.height;
-      const small = Object.assign(document.createElement("canvas"), { width: cols, height: rows }), s = small.getContext("2d", { willReadFrequently: true });
+      const small = Object.assign(document.createElement("canvas"), { width: img.width, height: img.height }), s = small.getContext("2d", { willReadFrequently: true });
       s.drawImage(img, 0, 0);
-      const data = s.getImageData(0, 0, cols, rows).data;
-      lamps = Array.from({ length: cols * rows }, (_, i) => {
-        const [r, g, b] = data.subarray(i * 4, i * 4 + 3), light = ((0.3 * r + 0.59 * g + 0.11 * b) / 255) ** wall.power, up = Math.min(255 / Math.max(r, g, b, 1), wall.boost);
-        const rgb = [r, g, b].map((v) => Math.round(v * up)), c = i % cols, row = Math.floor(i / cols);
-        return { c, r: row, rgb, paint: `rgb(${rgb.join(" ")})`, size: light < 0.045 ? 0 : Math.min(0.48, 0.47 * Math.sqrt(light)), wait: Math.hypot(c - cols * wall.from[0], (row - rows * wall.from[1]) * 1.3) * 11 + Math.random() * 130 };
-      });
+      pic = s.getImageData(0, 0, img.width, img.height);
       whole = document.createElement("canvas");
       wctx = whole.getContext("2d");
       ctx = canvas.value.getContext("2d");
@@ -160,12 +171,12 @@ const _sfc_main = {
           role: "img",
           "aria-label": __props.alt
         }, null, 8, _hoisted_1),
-        createBaseVNode("noscript", null, [
+        unref(written) ? (openBlock(), createElementBlock("noscript", _hoisted_2, [
           createBaseVNode("img", {
             src: `lamps/${__props.art}-still.webp`,
             alt: __props.alt
-          }, null, 8, _hoisted_2)
-        ])
+          }, null, 8, _hoisted_3)
+        ])) : createCommentVNode("", true)
       ], 32);
     };
   }

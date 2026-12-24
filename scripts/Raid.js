@@ -1,7 +1,7 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./T.js";
 import { r as raid } from "./events2.js";
-import { c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, a as openBlock, t as toDisplayString, h as createTextVNode } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, a as openBlock, t as toDisplayString, h as createTextVNode } from "./vue.js";
 import "./index.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };

@@ -192,6 +192,13 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 }
 
+.lamps { position: relative; width: 100%; height: 100%;
+}
+.lamps canvas { position: absolute; inset: 0; width: 100%; height: 100%;
+}
+.lamps noscript img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+
 .address { gap: 14px;
 }
 .address b { font: 700 1.24rem/1 'Geologica', sans-serif; letter-spacing: -.02em;
@@ -211,16 +218,10 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 }
 
-.lamps { position: relative; width: 100%; height: 100%;
+.wall { position: relative; height: min(1040px, 100vh); min-height: 700px; overflow: hidden;
 }
-.lamps canvas { position: absolute; inset: 0; width: 100%; height: 100%;
-}
-.lamps noscript img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-}
-
-.wall { position: relative; height: min(960px, 100vh); min-height: 700px; overflow: hidden;
-}
-.wall .lamps { position: absolute; inset: 0; mask: linear-gradient(#000 62%, transparent 96%);
+/* The whole art is in sight: only the lowest of it goes out under the name. */
+.wall .lamps { position: absolute; inset: 0 0 auto; height: auto; max-height: 86%; aspect-ratio: 2; mask: linear-gradient(#000 70%, transparent 99%);
 }
 .wall-words { position: absolute; inset: auto 0 0; padding: 0 40px 46px; pointer-events: none;
 }
@@ -270,7 +271,7 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .door-swords img { flex: 1 1 0; min-width: 0; height: auto; max-width: 150px;
 }
-.sleep { position: relative; display: block; height: 860px; margin-top: 20px; color: var(--ink); text-decoration: none; overflow: hidden;
+.sleep { position: relative; display: block; aspect-ratio: 1.9; width: 100%; max-height: 1000px; margin-top: 20px; color: var(--ink); text-decoration: none; overflow: hidden;
 }
 .sleep .lamps { position: absolute; inset: 0; mask: linear-gradient(transparent, #000 16%, #000 62%, transparent 98%);
 }
@@ -305,7 +306,7 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .wall-words { padding: 0 20px 26px;
 }
-.wall .lamps { mask: linear-gradient(#000 46%, #0003 66%, transparent 94%);
+.wall .lamps { height: 62%; max-height: none; aspect-ratio: auto; mask: linear-gradient(#000 78%, transparent 99%);
 }
 .wall h1 { font-size: 15.4vw;
 }
@@ -329,7 +330,7 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .door .name { font-size: 1.9rem;
 }
-.sleep { height: 600px;
+.sleep { aspect-ratio: auto; height: 560px;
 }
 .sleep-words { left: 20px; right: 20px; bottom: 34px;
 }
@@ -375,27 +376,6 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 .head.inside .head-words { margin-top: -84px;
 }
-}
-
-.start-at { margin-top: 32px;
-}
-.todo { margin: 26px 0 30px;
-}
-.todo li { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 22px; padding: 24px 0; border-top: 1px solid var(--line);
-}
-.todo li:last-child { border-bottom: 1px solid var(--line);
-}
-.todo input { appearance: none; width: 38px; height: 38px; margin: 0; border-radius: 13px; background: var(--well); cursor: pointer;
-}
-.todo input:hover { background: #35313c;
-}
-.todo input:checked { background: var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23190300' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 8.5 3 3 6-7'/%3E%3C/svg%3E") 50% / 26px no-repeat;
-}
-.todo h3 { font-size: 1.3rem; margin-bottom: 4px;
-}
-.todo label { cursor: pointer;
-}
-.todo .done h3 { color: var(--mute); text-decoration: line-through; text-decoration-thickness: 2px;
 }
 
 .pyr { display: grid; justify-items: center; gap: 5px;
@@ -576,7 +556,7 @@ to { transform: none;
 }
 .road-end { margin-top: 56px; font-size: 1.14rem;
 }
-.lab { position: relative; height: 720px; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+.lab { position: relative; height: min(58vw, 980px); margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
 }
 .lab .lamps { mask: linear-gradient(transparent, #000 14%, #000 80%, transparent);
 }
@@ -889,6 +869,12 @@ a.slot:hover .slot-name { color: var(--acc);
 }
 
 .dreamer h1 { font-size: clamp(3.2rem, 11.4vw, 10.6rem);
+}
+@media (max-width: 1000px) {
+.dreamer { height: 560px; min-height: 0;
+}
+.dreamer .lamps { height: 84%;
+}
 }
 .dream-lead { max-width: 40em; margin: 20px auto 0; text-align: center;
 }

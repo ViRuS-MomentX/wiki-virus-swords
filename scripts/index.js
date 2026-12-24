@@ -1,6 +1,6 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Home.js","./Address.js","./vue.js","./Lamps.js","./T.js","./answers.js","./codex.js","./Start.js","./PageHead.js","./growth2.js","./start2.js","./Base.js","./Bloods.js","./Blood.js","./Blades.js","./Sanctums.js","./Sites.js","./Site.js","./Slot.js","./Grid.js","./Trials.js","./Growth.js","./Machines.js","./machines2.js","./Dreams.js","./dreams2.js","./Dungeons.js","./Bosses.js","./Boss.js","./Events.js","./Raid.js","./events2.js","./Fading.js","./Star.js","./Judgement.js","./Arsenal.js","./howto.js","./words.js","./Item.js","./secrets2.js","./Tarot.js","./Secrets.js","./Patches.js","./Lost.js","./Search.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Home.js","./vue.js","./Lamps.js","./T.js","./answers.js","./codex.js","./Base.js","./PageHead.js","./growth2.js","./Bloods.js","./Blood.js","./Blades.js","./Sanctums.js","./Sites.js","./Site.js","./Slot.js","./Grid.js","./Trials.js","./Growth.js","./Machines.js","./machines2.js","./Dreams.js","./dreams2.js","./Dungeons.js","./Bosses.js","./Boss.js","./Events.js","./Raid.js","./events2.js","./Fading.js","./Star.js","./Judgement.js","./Arsenal.js","./howto.js","./words.js","./Item.js","./secrets2.js","./Tarot.js","./Secrets.js","./Patches.js","./Lost.js","./Search.js"])))=>i.map(i=>d[i]);
 var _a;
-import { r as reactive, w as watch, n as nextTick, s as shallowRef, o as onMounted, a as openBlock, c as createElementBlock, b as createBaseVNode, d as withModifiers, u as unref, t as toDisplayString, F as Fragment, e as renderList, f as createBlock, m as mergeProps, g as resolveDynamicComponent, h as createTextVNode, i as createCommentVNode, j as normalizeClass, k as ref, l as defineAsyncComponent, p as computed, q as createApp } from "./vue.js";
+import { r as reactive, n as nextTick, s as shallowRef, w as watch, o as onMounted, a as openBlock, c as createElementBlock, b as createBaseVNode, d as withModifiers, u as unref, t as toDisplayString, F as Fragment, e as renderList, f as createBlock, m as mergeProps, g as resolveDynamicComponent, h as createTextVNode, i as createCommentVNode, j as normalizeClass, k as ref, l as defineAsyncComponent, p as computed, q as createApp } from "./vue.js";
 import { c as codex } from "./codex.js";
 const scriptRel = /* @__PURE__ */ (function detectScriptRel() {
   const relList = typeof document !== "undefined" && document.createElement("link").relList;
@@ -115,22 +115,6 @@ const plural = (n, one, few, many) => {
   const t = n % 100, u = n % 10;
   return t >= 11 && t <= 14 ? many : u === 1 ? one : u >= 2 && u <= 4 ? few : many;
 };
-const KEY = "virusswords";
-const EMPTY = { steps: {}, blood: "" };
-const memory = reactive(structuredClone(EMPTY));
-function remember() {
-  try {
-    const old = JSON.parse(localStorage.getItem(KEY) || "{}");
-    for (const k in EMPTY) if (k in old) memory[k] = old[k];
-  } catch {
-  }
-  watch(memory, (m2) => {
-    try {
-      localStorage.setItem(KEY, JSON.stringify(m2));
-    } catch {
-    }
-  }, { deep: true });
-}
 const toast = reactive({ text: "" });
 async function copy(text) {
   try {
@@ -1046,37 +1030,34 @@ const flat = (text) => text.replace(/\{([a-z_0-9]+)(?:\|([^}]+))?\}/g, (_, id, w
   return word || ((_a2 = item(id)) == null ? void 0 : _a2.name) || id;
 }).replace(/\*\*|`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 const pages = {
-  Home: () => __vitePreload(() => import("./Home.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6]) : void 0, import.meta.url),
-  Start: () => __vitePreload(() => import("./Start.js"), true ? __vite__mapDeps([7,2,8,1,4,9,10,6]) : void 0, import.meta.url),
-  Base: () => __vitePreload(() => import("./Base.js"), true ? __vite__mapDeps([11,8,2,4,9,6]) : void 0, import.meta.url),
-  Bloods: () => __vitePreload(() => import("./Bloods.js"), true ? __vite__mapDeps([12,2,8,4,6]) : void 0, import.meta.url),
-  Blood: () => __vitePreload(() => import("./Blood.js"), true ? __vite__mapDeps([13,14,2,3,4,6]) : void 0, import.meta.url),
-  Sanctums: () => __vitePreload(() => import("./Sanctums.js"), true ? __vite__mapDeps([15,8,2,16,6]) : void 0, import.meta.url),
-  Site: () => __vitePreload(() => import("./Site.js"), true ? __vite__mapDeps([17,18,2,6,19,8,4]) : void 0, import.meta.url),
-  Trials: () => __vitePreload(() => import("./Trials.js"), true ? __vite__mapDeps([20,8,2,4,6]) : void 0, import.meta.url),
-  Growth: () => __vitePreload(() => import("./Growth.js"), true ? __vite__mapDeps([21,2,8,18,9,6]) : void 0, import.meta.url),
-  Machines: () => __vitePreload(() => import("./Machines.js"), true ? __vite__mapDeps([22,19,2,8,18,4,23,6]) : void 0, import.meta.url),
-  Dreams: () => __vitePreload(() => import("./Dreams.js"), true ? __vite__mapDeps([24,3,2,4,25,6]) : void 0, import.meta.url),
-  Dungeons: () => __vitePreload(() => import("./Dungeons.js"), true ? __vite__mapDeps([26,8,2,16,6]) : void 0, import.meta.url),
-  Bosses: () => __vitePreload(() => import("./Bosses.js"), true ? __vite__mapDeps([27,8,2,6]) : void 0, import.meta.url),
-  Boss: () => __vitePreload(() => import("./Boss.js"), true ? __vite__mapDeps([28,8,2,4,6]) : void 0, import.meta.url),
-  Events: () => __vitePreload(() => import("./Events.js"), true ? __vite__mapDeps([29,8,2,6]) : void 0, import.meta.url),
-  Raid: () => __vitePreload(() => import("./Raid.js"), true ? __vite__mapDeps([30,8,2,4,31,6]) : void 0, import.meta.url),
-  Fading: () => __vitePreload(() => import("./Fading.js"), true ? __vite__mapDeps([32,8,2,4,31,6]) : void 0, import.meta.url),
-  Star: () => __vitePreload(() => import("./Star.js"), true ? __vite__mapDeps([33,8,2,4,31,6]) : void 0, import.meta.url),
-  Judgement: () => __vitePreload(() => import("./Judgement.js"), true ? __vite__mapDeps([34,8,2,31]) : void 0, import.meta.url),
-  Arsenal: () => __vitePreload(() => import("./Arsenal.js"), true ? __vite__mapDeps([35,2,8,36,37,6]) : void 0, import.meta.url),
-  Item: () => __vitePreload(() => import("./Item.js"), true ? __vite__mapDeps([38,36,39,14,2,19,18,6,4]) : void 0, import.meta.url),
-  Tarot: () => __vitePreload(() => import("./Tarot.js"), true ? __vite__mapDeps([40,8,2,18,9,6]) : void 0, import.meta.url),
-  Secrets: () => __vitePreload(() => import("./Secrets.js"), true ? __vite__mapDeps([41,8,2,39,6]) : void 0, import.meta.url),
-  Patches: () => __vitePreload(() => import("./Patches.js"), true ? __vite__mapDeps([42,8,2]) : void 0, import.meta.url),
-  Lost: () => __vitePreload(() => import("./Lost.js"), true ? __vite__mapDeps([43,8,2]) : void 0, import.meta.url)
+  Home: () => __vitePreload(() => import("./Home.js"), true ? __vite__mapDeps([0,1,2,3,4,5]) : void 0, import.meta.url),
+  Base: () => __vitePreload(() => import("./Base.js"), true ? __vite__mapDeps([6,7,1,3,8,5]) : void 0, import.meta.url),
+  Bloods: () => __vitePreload(() => import("./Bloods.js"), true ? __vite__mapDeps([9,1,7,3,5]) : void 0, import.meta.url),
+  Blood: () => __vitePreload(() => import("./Blood.js"), true ? __vite__mapDeps([10,11,1,2,3,5]) : void 0, import.meta.url),
+  Sanctums: () => __vitePreload(() => import("./Sanctums.js"), true ? __vite__mapDeps([12,7,1,13,5]) : void 0, import.meta.url),
+  Site: () => __vitePreload(() => import("./Site.js"), true ? __vite__mapDeps([14,15,1,5,16,7,3]) : void 0, import.meta.url),
+  Trials: () => __vitePreload(() => import("./Trials.js"), true ? __vite__mapDeps([17,7,1,3,5]) : void 0, import.meta.url),
+  Growth: () => __vitePreload(() => import("./Growth.js"), true ? __vite__mapDeps([18,1,7,15,8,3,5]) : void 0, import.meta.url),
+  Machines: () => __vitePreload(() => import("./Machines.js"), true ? __vite__mapDeps([19,16,1,7,15,3,20,5]) : void 0, import.meta.url),
+  Dreams: () => __vitePreload(() => import("./Dreams.js"), true ? __vite__mapDeps([21,2,1,3,22,5]) : void 0, import.meta.url),
+  Dungeons: () => __vitePreload(() => import("./Dungeons.js"), true ? __vite__mapDeps([23,7,1,13,5]) : void 0, import.meta.url),
+  Bosses: () => __vitePreload(() => import("./Bosses.js"), true ? __vite__mapDeps([24,7,1,5]) : void 0, import.meta.url),
+  Boss: () => __vitePreload(() => import("./Boss.js"), true ? __vite__mapDeps([25,7,1,3,5]) : void 0, import.meta.url),
+  Events: () => __vitePreload(() => import("./Events.js"), true ? __vite__mapDeps([26,7,1,5]) : void 0, import.meta.url),
+  Raid: () => __vitePreload(() => import("./Raid.js"), true ? __vite__mapDeps([27,7,1,3,28,5]) : void 0, import.meta.url),
+  Fading: () => __vitePreload(() => import("./Fading.js"), true ? __vite__mapDeps([29,7,1,3,28,5]) : void 0, import.meta.url),
+  Star: () => __vitePreload(() => import("./Star.js"), true ? __vite__mapDeps([30,7,1,3,28,5]) : void 0, import.meta.url),
+  Judgement: () => __vitePreload(() => import("./Judgement.js"), true ? __vite__mapDeps([31,7,1,28]) : void 0, import.meta.url),
+  Arsenal: () => __vitePreload(() => import("./Arsenal.js"), true ? __vite__mapDeps([32,1,7,33,34,5]) : void 0, import.meta.url),
+  Item: () => __vitePreload(() => import("./Item.js"), true ? __vite__mapDeps([35,33,36,11,1,16,15,5,3]) : void 0, import.meta.url),
+  Tarot: () => __vitePreload(() => import("./Tarot.js"), true ? __vite__mapDeps([37,7,1,15,8,5]) : void 0, import.meta.url),
+  Secrets: () => __vitePreload(() => import("./Secrets.js"), true ? __vite__mapDeps([38,7,1,36,5]) : void 0, import.meta.url),
+  Patches: () => __vitePreload(() => import("./Patches.js"), true ? __vite__mapDeps([39,7,1]) : void 0, import.meta.url),
+  Lost: () => __vitePreload(() => import("./Lost.js"), true ? __vite__mapDeps([40,7,1]) : void 0, import.meta.url)
 };
 const list = [];
 const add = (path, page, tint, title, about, props = {}, more = {}) => list.push({ path, page, tint, title, about, props, load: pages[page], ...more });
 add("", "Home", "", "VirusSwords — вики сервера", "Крови, клинки, святилища, боссы и тайны сервера VirusSwords. Адрес: 91.218.10.71:25565.", {}, { pic: "lamps/hall-still.webp" });
-add("start/", "Start", "", "Начало", "Как зайти на сервер, что сделать в первый вечер и что значат местные слова.");
-add("start/base/", "Base", "", "База клана", "Маяк на базе клана: радиус, усиления и турель.");
 add("blood/", "Bloods", "", "Кровь", "Шесть кровей: чем отличаются, как растут и что даёт созвучие с союзником.", {}, { pic: "banners/ember.webp" });
 for (const id of ORDER) add(`blood/${id}/`, "Blood", id, bloods[id].full, `${bloods[id].short} Формы, дары, клинки и весь путь крови.`, { id }, { pic: `banners/${id}.webp` });
 add("sanctums/", "Sanctums", "", "Святилища", "Четыре храма и Древняя фабрика: как найти, что делать внутри и что там куют.", {}, { pic: "pictures/temple.webp" });
@@ -1085,6 +1066,7 @@ add("sanctums/trials/", "Trials", "", "Испытания", "Пять волн, 
 add("sanctums/growth/", "Growth", "", "Заточка и мастерство", "Как клинок становится сильнее: мастерство, заточка, пробуждение. Калькулятор заточки.");
 add("sanctums/machines/", "Machines", "techno", "Механизмы фабрики", "Материальный разрушитель, улучшенный крикун, порталы и медные шахтёры: что даёт фабрика любой крови.", {}, { pic: "pictures/factory.webp" });
 add("sanctums/dreams/", "Dreams", "night", "Сны Морфея", "Что взять с собой в сон и что делать в каждой главе.", {}, { pic: "lamps/dream-still.webp" });
+add("sanctums/base/", "Base", "", "База клана", "Маяк на базе клана: радиус, усиления и турель.");
 add("dungeons/", "Dungeons", "", "Подземелья", "Терра-подземелье, Проклятый замок и Забытый мир: как попасть и что делать.", {}, { pic: "pictures/castle.webp" });
 add("bosses/", "Bosses", "", "Боссы", "Как читать знаки на полу и что делать против каждого босса.");
 for (const [id, b] of Object.entries(bosses)) add(`bosses/${id}/`, "Boss", "", b.name, `${b.name}: ${flat(b.key)}`, { id }, { pic: placeOf(b.place).pic ? `pictures/${placeOf(b.place).pic}.webp` : "lamps/dream-still.webp" });
@@ -1110,7 +1092,9 @@ const WAS = {
   "forge/altar": "sanctums/",
   "forge/bench": "sanctums/",
   "forge/tarot": "arsenal/tarot/",
-  "forge/beacon": "start/base/",
+  "forge/beacon": "sanctums/base/",
+  start: "",
+  "start/base": "sanctums/base/",
   world: "sanctums/",
   "world/trials": "sanctums/trials/",
   "world/raid": "events/raid/",
@@ -1122,7 +1106,7 @@ const ANCHORS = {
   weapons: "arsenal/",
   materials: "arsenal/",
   rarity: "arsenal/",
-  start: "start/",
+  start: "",
   craft: "sanctums/",
   crafting: "sanctums/",
   growth: "sanctums/growth/",
@@ -1190,7 +1174,7 @@ async function open(url, push = true) {
 async function start() {
   base = new URL(".", document.baseURI).pathname;
   const old = moved(location.pathname.slice(base.length), location.hash);
-  if (old) history.replaceState({}, "", new URL(old, document.baseURI));
+  if (old !== null) history.replaceState({}, "", new URL(old, document.baseURI));
   await show(location.pathname.slice(base.length), location.hash);
   history.scrollRestoration = "manual";
   addEventListener("scroll", () => {
@@ -1213,9 +1197,8 @@ async function start() {
   });
 }
 const nav = [
-  { path: "start/", name: "Начало", about: "Как зайти, первый вечер, база, словарь" },
   { path: "blood/", name: "Кровь", about: "Шесть кровей: формы, дары, клинки, путь" },
-  { path: "sanctums/", name: "Святилища", about: "Храмы, испытания, заточка, механизмы, сны" },
+  { path: "sanctums/", name: "Святилища", about: "Храмы, испытания, заточка, механизмы, база" },
   { path: "dungeons/", name: "Подземелья", about: "Терра-подземелье, замок, Забытый мир" },
   { path: "bosses/", name: "Боссы", about: "Знаки на полу и что с ними делать" },
   { path: "events/", name: "События", about: "Рейд, Угасание, чёрная звезда, суд" },
@@ -1254,7 +1237,7 @@ const _hoisted_13 = { class: "name" };
 const _sfc_main = {
   __name: "App",
   setup(__props) {
-    const Search = defineAsyncComponent(() => __vitePreload(() => import("./Search.js"), true ? __vite__mapDeps([44,2,5,25,31,9,36,23,39,10,37,6]) : void 0, import.meta.url));
+    const Search = defineAsyncComponent(() => __vitePreload(() => import("./Search.js"), true ? __vite__mapDeps([41,1,4,22,28,8,33,20,36,34,5]) : void 0, import.meta.url));
     const searching = ref(false), more = ref(false);
     const section = computed(() => here.value.route.path.split("/")[0] + "/");
     const current = (path) => path === (section.value === "item/" ? "arsenal/" : section.value);
@@ -1337,9 +1320,9 @@ const _sfc_main = {
         createBaseVNode("footer", _hoisted_6, [
           createBaseVNode("p", null, [
             createBaseVNode("a", _hoisted_7, toDisplayString(unref(NAME)), 1),
-            _cache[5] || (_cache[5] = createTextVNode(" — вики сервера. Числа взяты из самого плагина.", -1))
+            createTextVNode(" — вики сервера " + toDisplayString(unref(ADDRESS)) + ". Числа взяты из самого плагина.", 1)
           ]),
-          _cache[6] || (_cache[6] = createBaseVNode("p", { class: "mute" }, "Нашли ошибку или не нашли ответ? Скажите в чате сервера.", -1))
+          _cache[5] || (_cache[5] = createBaseVNode("p", { class: "mute" }, "Нашли ошибку или не нашли ответ? Скажите в чате сервера.", -1))
         ]),
         createBaseVNode("nav", _hoisted_8, [
           (openBlock(), createElementBlock(Fragment, null, renderList(tabs, (t) => {
@@ -1383,7 +1366,6 @@ const _sfc_main = {
 start().then(() => {
   var _a2;
   createApp(_sfc_main).mount("#app");
-  remember();
   const at = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if ((_a2 = history.state) == null ? void 0 : _a2.y) scrollTo(0, history.state.y);
   else if (at) at.scrollIntoView();
@@ -1392,18 +1374,17 @@ start().then(() => {
 });
 export {
   ADDRESS as A,
-  sanctumOrder as B,
-  thing as C,
-  called as D,
-  recipeOf as E,
-  altarOf as F,
-  dungeonOrder as G,
-  signs as H,
-  placeOf as I,
-  bossOrder as J,
-  growsInto as K,
-  spentOn as L,
-  rich as M,
+  thing as B,
+  called as C,
+  recipeOf as D,
+  altarOf as E,
+  dungeonOrder as F,
+  signs as G,
+  placeOf as H,
+  bossOrder as I,
+  growsInto as J,
+  spentOn as K,
+  rich as L,
   ORDER as O,
   __vitePreload as _,
   accords as a,
@@ -1415,21 +1396,21 @@ export {
   bossRules as g,
   chips as h,
   go as i,
-  item as j,
-  memory as k,
-  copy as l,
+  copy as j,
+  item as k,
+  plural as l,
   materials as m,
   nav as n,
-  plural as o,
+  accordRules as o,
   places as p,
-  accordRules as q,
-  accordOf as r,
+  accordOf as q,
+  simRules as r,
   sims as s,
   trials as t,
-  simRules as u,
-  chipRarities as v,
+  chipRarities as u,
+  chipPrices as v,
   weapons as w,
-  chipPrices as x,
-  bladesOf as y,
-  freeBlades as z
+  bladesOf as x,
+  freeBlades as y,
+  sanctumOrder as z
 };

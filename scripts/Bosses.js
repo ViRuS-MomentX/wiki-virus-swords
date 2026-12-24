@@ -1,6 +1,6 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
-import { H as signs, e as bosses, I as placeOf, f as flat, J as bossOrder, g as bossRules } from "./index.js";
-import { c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, h as createTextVNode, a as openBlock, H as normalizeStyle, t as toDisplayString } from "./vue.js";
+import { G as signs, e as bosses, H as placeOf, f as flat, I as bossOrder, g as bossRules } from "./index.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, h as createTextVNode, a as openBlock, E as normalizeStyle, t as toDisplayString } from "./vue.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "part" };

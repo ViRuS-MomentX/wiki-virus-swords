@@ -1,12 +1,12 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./model3d.js","./three.js"])))=>i.map(i=>d[i]);
-import { _ as __vitePreload, b as bloods, D as called, d as brief, o as plural, p as places, j as item, F as altarOf, E as recipeOf, K as growsInto, L as spentOn } from "./index.js";
+import { _ as __vitePreload, b as bloods, C as called, d as brief, l as plural, p as places, k as item, E as altarOf, D as recipeOf, J as growsInto, K as spentOn } from "./index.js";
 import { o as opens, a as alsoFound, u as uses, h as howto, r as riddles } from "./howto.js";
 import { c as cases } from "./secrets2.js";
 import { _ as _sfc_main$4 } from "./Blades.js";
 import { _ as _sfc_main$2 } from "./Grid.js";
 import { _ as _sfc_main$5 } from "./Slot.js";
 import { c as codex } from "./codex.js";
-import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, i as createCommentVNode, j as normalizeClass, k as ref, w as watch, f as createBlock, h as createTextVNode, t as toDisplayString, H as normalizeStyle, F as Fragment, e as renderList, B as createVNode, u as unref, p as computed } from "./vue.js";
+import { o as onMounted, v as onBeforeUnmount, a as openBlock, c as createElementBlock, b as createBaseVNode, i as createCommentVNode, j as normalizeClass, k as ref, w as watch, f as createBlock, h as createTextVNode, t as toDisplayString, E as normalizeStyle, F as Fragment, e as renderList, B as createVNode, u as unref, p as computed } from "./vue.js";
 import { _ as _sfc_main$3 } from "./T.js";
 const _hoisted_1$1 = ["tabindex", "role", "aria-label"];
 const _hoisted_2$1 = ["src"];

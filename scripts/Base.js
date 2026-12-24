@@ -1,8 +1,8 @@
 import { _ as _sfc_main$2 } from "./PageHead.js";
-import { G as useModel, a as openBlock, c as createElementBlock, b as createBaseVNode, H as normalizeStyle, F as Fragment, e as renderList, t as toDisplayString, j as normalizeClass, B as createVNode, D as withCtx, u as unref, C as createStaticVNode, k as ref, p as computed, h as createTextVNode, i as createCommentVNode, f as createBlock } from "./vue.js";
+import { D as useModel, a as openBlock, c as createElementBlock, b as createBaseVNode, E as normalizeStyle, F as Fragment, e as renderList, t as toDisplayString, j as normalizeClass, B as createVNode, G as withCtx, u as unref, C as createStaticVNode, k as ref, p as computed, h as createTextVNode, i as createCommentVNode, f as createBlock } from "./vue.js";
 import { _ as _sfc_main$3 } from "./T.js";
 import { b as beacon } from "./growth2.js";
-import { o as plural } from "./index.js";
+import { l as plural } from "./index.js";
 import "./codex.js";
 const _hoisted_1$1 = { class: "pyr" };
 const _hoisted_2$1 = ["aria-pressed", "onClick"];
@@ -49,7 +49,7 @@ const _sfc_main = {
       return openBlock(), createElementBlock("div", _hoisted_1, [
         createVNode(_sfc_main$2, {
           title: "База клана",
-          up: ["start/", "Начало"]
+          up: ["sanctums/", "Святилища"]
         }, {
           default: withCtx(() => [..._cache[1] || (_cache[1] = [
             createBaseVNode("p", null, "Маяк на базе помогает своим и мешает чужим. Чем выше пирамида, тем дальше он достаёт. Нажимайте на слои.", -1)

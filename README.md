@@ -11,9 +11,8 @@
 
 | Раздел | О чём |
 |---|---|
-| [Начало](https://virus-momentx.github.io/wiki-virus-swords/start/) | как зайти, что сделать в первый вечер, местные слова |
 | [Кровь](https://virus-momentx.github.io/wiki-virus-swords/blood/) | шесть кровей: формы, как их получить, клинки каждой формы и весь путь |
-| [Святилища](https://virus-momentx.github.io/wiki-virus-swords/sanctums/) | четыре храма и фабрика, испытания, заточка, механизмы, сны Морфея |
+| [Святилища](https://virus-momentx.github.io/wiki-virus-swords/sanctums/) | четыре храма и фабрика, испытания, заточка, механизмы, сны Морфея, база клана |
 | [Подземелья](https://virus-momentx.github.io/wiki-virus-swords/dungeons/) | Терра-подземелье, Проклятый замок, Забытый мир |
 | [Боссы](https://virus-momentx.github.io/wiki-virus-swords/bosses/) | что вы видите и что делать |
 | [События](https://virus-momentx.github.io/wiki-virus-swords/events/) | рейд пиглинов, чёрная звезда, Угасание, суд Трибунала |

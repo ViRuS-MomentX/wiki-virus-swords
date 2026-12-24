@@ -1,5 +1,5 @@
-import { C as thing } from "./index.js";
-import { a as openBlock, c as createElementBlock, F as Fragment, e as renderList, f as createBlock, D as withCtx, u as unref, i as createCommentVNode, g as resolveDynamicComponent, b as createBaseVNode, t as toDisplayString, h as createTextVNode } from "./vue.js";
+import { B as thing } from "./index.js";
+import { a as openBlock, c as createElementBlock, F as Fragment, e as renderList, f as createBlock, G as withCtx, u as unref, i as createCommentVNode, g as resolveDynamicComponent, b as createBaseVNode, t as toDisplayString, h as createTextVNode } from "./vue.js";
 const _hoisted_1 = { class: "bench" };
 const _hoisted_2 = {
   key: 0,

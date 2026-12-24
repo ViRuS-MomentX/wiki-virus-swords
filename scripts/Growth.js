@@ -1,8 +1,9 @@
-import { c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, h as createTextVNode, x as withDirectives, I as vModelSelect, t as toDisplayString, f as createBlock, i as createCommentVNode, k as ref, p as computed, a as openBlock, j as normalizeClass } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, h as createTextVNode, x as withDirectives, H as vModelSelect, t as toDisplayString, f as createBlock, i as createCommentVNode, k as ref, p as computed, a as openBlock, j as normalizeClass } from "./vue.js";
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./Slot.js";
-import { s as smithies, t as traits, a as sharpening } from "./growth2.js";
-import { o as plural, p as places } from "./index.js";
+import { s as smithies, t as traits, p as pvp, a as sharpening } from "./growth2.js";
+import { _ as _sfc_main$3 } from "./T.js";
+import { l as plural, p as places } from "./index.js";
 import { c as codex } from "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = ["data-tint"];
@@ -30,6 +31,12 @@ const _hoisted_12 = { scope: "row" };
 const _hoisted_13 = { class: "part" };
 const _hoisted_14 = { class: "fold" };
 const _hoisted_15 = { scope: "row" };
+const _hoisted_16 = {
+  id: "pvp",
+  class: "part",
+  tabindex: "-1"
+};
+const _hoisted_17 = { class: "notes" };
 const _sfc_main = {
   __name: "Growth",
   setup(__props) {
@@ -204,6 +211,16 @@ const _sfc_main = {
                 ]);
               }), 128))
             ])
+          ])
+        ]),
+        createBaseVNode("section", _hoisted_16, [
+          _cache[15] || (_cache[15] = createBaseVNode("h2", null, "В бою с игроками", -1)),
+          createBaseVNode("ul", _hoisted_17, [
+            (openBlock(true), createElementBlock(Fragment, null, renderList(unref(pvp), (p) => {
+              return openBlock(), createElementBlock("li", { key: p }, [
+                createVNode(_sfc_main$3, { t: p }, null, 8, ["t"])
+              ]);
+            }), 128))
           ])
         ])
       ]);

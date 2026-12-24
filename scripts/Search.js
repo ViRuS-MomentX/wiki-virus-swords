@@ -8,7 +8,6 @@ import { b as beacon, p as pvp, t as traits } from "./growth2.js";
 import { h as howto } from "./howto.js";
 import { d as devices, y as yard } from "./machines2.js";
 import { c as cases } from "./secrets2.js";
-import { w as words, j as join, e as evening } from "./start2.js";
 import { p as plain, m as meets } from "./words.js";
 import "./codex.js";
 const list = [];
@@ -28,8 +27,8 @@ add("Раздел", "Падение чёрной звезды", "events/star/", 
 add("Раздел", "Суд Трибунала", "events/tribunal/", "Что делать, если храм рушится", "суд трибунал трезубец клетка");
 add("Раздел", "Карты таро", "arsenal/tarot/", "Одиннадцать карт неба и ночи", "колода шут");
 add("Раздел", "Чипы костюма", "blood/techno/#chips", "Что даёт каждый чип и сколько стоит", "чип модули улучшения костюм цена");
-add("Раздел", "База клана и маяк", "start/base/", beacon.always, "клан база маяк пирамида усиления " + beacon.powers.map((p) => p.name).join(" "));
-add("Раздел", "Бой с игроками", "start/#pvp", pvp.join(" "), "пвп pvp игроки");
+add("Раздел", "База клана и маяк", "sanctums/base/", beacon.always, "клан база маяк пирамида усиления " + beacon.powers.map((p) => p.name).join(" "));
+add("Раздел", "Бой с игроками", "sanctums/growth/#pvp", pvp.join(" "), "пвп pvp игроки");
 add("Раздел", "Созвучие", "blood/#accord", "Общий дар двух союзников разной крови", "союзник друг вместе рядом");
 for (const id of ORDER) {
   add("Кровь", bloods[id].full, `blood/${id}/`, bloods[id].short + " " + bloods[id].fits, bloods[id].name + " кровь класс формы " + bloods[id].ways.map(flat).join(" "), `banners/${id}-mark.webp`);
@@ -61,8 +60,6 @@ for (const c of raid.captains) add("Капитан рейда", c.name, "events/
 for (const r of bossRules) add("Про боссов", r.t, "bosses/", r.d);
 for (const l of trials.levels) add("Испытание", `Испытание ${l.n} уровня`, "sanctums/trials/", `${l.gives}. ${l.price}`);
 for (const c of cases) add("Тайна", c.name, `secrets/#${c.id}`, c.riddle[0], "тайна секрет секретный квест загадка");
-for (const w of words) add("Слово", w.w, "start/#words", w.d);
-for (const s of [...join, ...evening]) add("Начало", s.t, "start/", s.d);
 for (const c of chips) add("Чип", c.name, "blood/techno/#chips", c.gives.join(", "), "чип костюм " + c.group);
 for (const [who, a, ad, b, bd] of traits) {
   add("Особенность", a, "sanctums/growth/", `${who}: ${ad}`);
@@ -108,9 +105,9 @@ const SAME = {
 };
 function search(ask) {
   var _a2;
-  const words2 = plain(ask).split(" ").filter(Boolean);
-  const real = words2.filter((w) => !EMPTY.has(w));
-  const asked = real.length ? real : words2;
+  const words = plain(ask).split(" ").filter(Boolean);
+  const real = words.filter((w) => !EMPTY.has(w));
+  const asked = real.length ? real : words;
   if (!asked.length) return [];
   const whole = plain(ask);
   const out = [];

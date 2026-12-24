@@ -1,4 +1,4 @@
-import { a as openBlock, c as createElementBlock, i as createCommentVNode, b as createBaseVNode, h as createTextVNode, t as toDisplayString, J as renderSlot, j as normalizeClass } from "./vue.js";
+import { a as openBlock, c as createElementBlock, i as createCommentVNode, b as createBaseVNode, h as createTextVNode, t as toDisplayString, I as renderSlot, j as normalizeClass } from "./vue.js";
 const _hoisted_1 = ["src", "srcset", "sizes", "alt"];
 const _hoisted_2 = { class: "head-words" };
 const _hoisted_3 = ["href"];

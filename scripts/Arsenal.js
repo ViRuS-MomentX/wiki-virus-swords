@@ -1,4 +1,4 @@
-import { w as watch, c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, F as Fragment, e as renderList, x as withDirectives, y as vModelText, h as createTextVNode, i as createCommentVNode, k as ref, p as computed, a as openBlock, t as toDisplayString } from "./vue.js";
+import { w as watch, c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, x as withDirectives, y as vModelText, h as createTextVNode, i as createCommentVNode, k as ref, p as computed, a as openBlock, t as toDisplayString } from "./vue.js";
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { m as materials, w as weapons, c as armour, O as ORDER, b as bloods, d as brief } from "./index.js";
 import { s as shelves } from "./howto.js";

@@ -1,10 +1,33 @@
-import { _ as _sfc_main$2 } from "./Address.js";
-import { _ as _sfc_main$1 } from "./Lamps.js";
+import { A as ADDRESS, j as copy, b as bloods, O as ORDER, k as item } from "./index.js";
+import { a as openBlock, c as createElementBlock, b as createBaseVNode, t as toDisplayString, u as unref, k as ref, B as createVNode, F as Fragment, e as renderList, C as createStaticVNode, i as createCommentVNode } from "./vue.js";
+import { _ as _sfc_main$2 } from "./Lamps.js";
 import { _ as _sfc_main$3 } from "./T.js";
 import { a as answers } from "./answers.js";
-import { b as bloods, O as ORDER, j as item } from "./index.js";
-import { c as createElementBlock, b as createBaseVNode, B as createVNode, F as Fragment, e as renderList, u as unref, C as createStaticVNode, a as openBlock, t as toDisplayString } from "./vue.js";
 import "./codex.js";
+const _hoisted_1$1 = { "aria-live": "polite" };
+const _sfc_main$1 = {
+  __name: "Address",
+  setup(__props) {
+    const done = ref(false);
+    async function take() {
+      await copy(ADDRESS);
+      done.value = true;
+      setTimeout(() => {
+        done.value = false;
+      }, 2500);
+    }
+    return (_ctx, _cache) => {
+      return openBlock(), createElementBlock("button", {
+        type: "button",
+        class: "address btn lit",
+        onClick: take
+      }, [
+        createBaseVNode("b", null, toDisplayString(unref(ADDRESS)), 1),
+        createBaseVNode("span", _hoisted_1$1, toDisplayString(done.value ? "Скопировано" : "Скопировать"), 1)
+      ]);
+    };
+  }
+};
 const _hoisted_1 = { class: "wall" };
 const _hoisted_2 = { class: "wall-words" };
 const _hoisted_3 = { class: "wall-line" };
@@ -33,16 +56,20 @@ const _hoisted_16 = {
 const _hoisted_17 = { class: "page" };
 const _hoisted_18 = { class: "part first" };
 const _hoisted_19 = { class: "faq" };
-const _hoisted_20 = ["href"];
+const _hoisted_20 = ["id", "open"];
+const _hoisted_21 = { key: 0 };
+const _hoisted_22 = ["href"];
 const _sfc_main = {
   __name: "Home",
+  props: { hash: String },
   setup(__props) {
     const swords = ["lucifer", "true_excalibur", "hyperion_plus", "celestial", "x_calibre"];
     return (_ctx, _cache) => {
       return openBlock(), createElementBlock(Fragment, null, [
         createBaseVNode("section", _hoisted_1, [
-          createVNode(_sfc_main$1, {
+          createVNode(_sfc_main$2, {
             art: "hall",
+            x: 0.42,
             y: 0.2,
             alt: "Тронный зал Проклятого замка: король пиглинов на троне, перед ним игроки"
           }),
@@ -50,11 +77,11 @@ const _sfc_main = {
             _cache[2] || (_cache[2] = createBaseVNode("h1", null, "VirusSwords", -1)),
             createBaseVNode("div", _hoisted_3, [
               _cache[0] || (_cache[0] = createBaseVNode("p", { class: "lead" }, "Кровь решает, кто вы. Остальное решают клинок и то, как быстро вы читаете знаки на полу.", -1)),
-              createVNode(_sfc_main$2),
+              createVNode(_sfc_main$1),
               _cache[1] || (_cache[1] = createBaseVNode("a", {
                 class: "btn",
-                href: "start/"
-              }, "С чего начать", -1))
+                href: "blood/"
+              }, "Выбрать кровь", -1))
             ])
           ])
         ]),
@@ -105,10 +132,10 @@ const _sfc_main = {
               _cache[5] || (_cache[5] = createBaseVNode("span", null, "Все клинки, доспехи и вещи: что умеют и где взять.", -1))
             ])
           ]),
-          _cache[7] || (_cache[7] = createStaticVNode('<section class="part"><ul class="rows"><li><a class="name" href="start/">Начало</a><span>Как зайти, что сделать в первый вечер, как устроить базу клана.</span></li><li><a class="name" href="bosses/">Боссы</a><span>Пять цветных знаков на полу и двенадцать боссов, которые ими говорят.</span></li><li><a class="name" href="secrets/">Тайны</a><span>Пять секретных квестов. Только загадки, без ответов.</span></li><li><a class="name" href="patches/">Патчи</a><span>История обновлений.</span></li></ul></section>', 1))
+          _cache[7] || (_cache[7] = createStaticVNode('<section class="part"><ul class="rows"><li><a class="name" href="bosses/">Боссы</a><span>Пять цветных знаков на полу и двенадцать боссов, которые ими говорят.</span></li><li><a class="name" href="secrets/">Тайны</a><span>Пять секретных квестов. Только загадки, без ответов.</span></li><li><a class="name" href="patches/">Патчи</a><span>История обновлений.</span></li></ul></section>', 1))
         ]),
         createBaseVNode("a", _hoisted_16, [
-          createVNode(_sfc_main$1, {
+          createVNode(_sfc_main$2, {
             art: "dream",
             y: 0.25,
             alt: "Над маковым полем склонился великан из звёздной ночи с закрытыми глазами"
@@ -124,7 +151,10 @@ const _sfc_main = {
             createBaseVNode("div", _hoisted_19, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(unref(answers), (a) => {
                 return openBlock(), createElementBlock("details", {
-                  key: a.q
+                  id: a.id,
+                  key: a.q,
+                  open: !!a.id && __props.hash === `#${a.id}`,
+                  tabindex: "-1"
                 }, [
                   createBaseVNode("summary", null, toDisplayString(a.q), 1),
                   createBaseVNode("div", null, [
@@ -132,13 +162,13 @@ const _sfc_main = {
                       as: "p",
                       t: a.a
                     }, null, 8, ["t"]),
-                    createBaseVNode("p", null, [
+                    a.more ? (openBlock(), createElementBlock("p", _hoisted_21, [
                       createBaseVNode("a", {
                         href: a.to
-                      }, toDisplayString(a.more), 9, _hoisted_20)
-                    ])
+                      }, toDisplayString(a.more), 9, _hoisted_22)
+                    ])) : createCommentVNode("", true)
                   ])
-                ]);
+                ], 8, _hoisted_20);
               }), 128))
             ])
           ])

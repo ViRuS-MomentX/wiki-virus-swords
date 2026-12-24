@@ -1,8 +1,8 @@
 import { _ as _sfc_main$1 } from "./PageHead.js";
 import { _ as _sfc_main$2 } from "./Slot.js";
-import { j as item, F as altarOf } from "./index.js";
+import { k as item, E as altarOf } from "./index.js";
 import { c as tarot } from "./growth2.js";
-import { c as createElementBlock, B as createVNode, D as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, t as toDisplayString, h as createTextVNode, i as createCommentVNode, p as computed, k as ref, a as openBlock } from "./vue.js";
+import { c as createElementBlock, B as createVNode, G as withCtx, b as createBaseVNode, F as Fragment, e as renderList, u as unref, t as toDisplayString, h as createTextVNode, i as createCommentVNode, p as computed, k as ref, a as openBlock } from "./vue.js";
 import "./codex.js";
 const _hoisted_1 = { class: "page" };
 const _hoisted_2 = { class: "part tarot" };
