@@ -21,7 +21,7 @@ const _sfc_main = {
       return openBlock(), createElementBlock("div", _hoisted_1, [
         createVNode(_sfc_main$1, {
           title: "Боссы",
-          arts: ["throne", "dream"]
+          arts: ["throne"]
         }, {
           default: withCtx(() => [..._cache[0] || (_cache[0] = [
             createBaseVNode("p", null, "Все боссы говорят на одном языке: цветными знаками на полу. Выучите пять цветов — и половина боя уже понятна.", -1)
