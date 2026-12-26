@@ -65,6 +65,7 @@ const _sfc_main = {
           createBaseVNode("div", _hoisted_3, [
             createBaseVNode("h2", null, toDisplayString(unref(beacon).radius[layers.value - 1]) + " " + toDisplayString(unref(plural)(unref(beacon).radius[layers.value - 1], "блок", "блока", "блоков")) + " вокруг", 1),
             createBaseVNode("p", null, toDisplayString(unref(beacon).always), 1),
+            createBaseVNode("p", null, toDisplayString(unref(beacon).afloat), 1),
             createBaseVNode("p", null, "И ещё " + toDisplayString(slots.value) + " " + toDisplayString(unref(plural)(slots.value, "усиление", "усиления", "усилений")) + " на выбор:", 1),
             createBaseVNode("ul", _hoisted_4, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(unref(beacon).powers, (p) => {
