@@ -97,8 +97,11 @@ const _sfc_main = {
           ])
         ]),
         createBaseVNode("section", _hoisted_11, [
-          _cache[5] || (_cache[5] = createBaseVNode("h2", null, "А если снова?", -1)),
-          createBaseVNode("p", null, toDisplayString(unref(fading).second), 1)
+          _cache[5] || (_cache[5] = createBaseVNode("h2", null, "Что будет потом", -1)),
+          createVNode(_sfc_main$2, {
+            as: "p",
+            t: unref(fading).after
+          }, null, 8, ["t"])
         ])
       ]);
     };
