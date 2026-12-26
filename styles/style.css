@@ -993,7 +993,11 @@ a.slot:hover .slot-name { color: var(--acc);
 }
 .suns h3 { margin: 4px 0 10px; font-size: 1.22rem;
 }
-.garden-steps { margin-top: 26px;
+.garden-steps, .fading-needs { margin: 26px 0;
+}
+.fading-needs h3 { margin: 0 0 6px;
+}
+.fading-needs p { margin: 0;
 }
 @media (max-width: 1000px) {
 .suns { grid-template-columns: minmax(0, 1fr); gap: 28px;
