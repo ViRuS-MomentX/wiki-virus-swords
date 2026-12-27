@@ -88,7 +88,7 @@ const alsoFound = {
   improved_shrieker: own("Технокрови"),
   portal_anchor: own("Технокрови"),
   ...Object.fromEntries(["mini_harbinger", "bio_board", "energy_turret", "material_destroyer"].map((id) => [id, "Технокрови: ещё сундуки Истинного голема и Целестиала в [Забытом мире](dungeons/forgotten/)."])),
-  ...Object.fromEntries(["assembly_dome", "wanderer_cube"].map((id) => [id, "Технокрови: ещё сундуки Целестиала в [Забытом мире](dungeons/forgotten/)."])),
+  ...Object.fromEntries(["assembly_dome"].map((id) => [id, "Технокрови: ещё сундуки Целестиала в [Забытом мире](dungeons/forgotten/)."])),
   wind_horn: "Или победите [Небесного Трибунала](bosses/tribunal/): шанс 50%, а без смертей — всегда."
 };
 const opens = {
