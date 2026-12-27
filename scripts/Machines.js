@@ -118,7 +118,7 @@ const _sfc_main = {
         ]),
         createBaseVNode("section", _hoisted_11, [
           _cache[2] || (_cache[2] = createBaseVNode("h2", null, "Что строят всем сервером", -1)),
-          _cache[3] || (_cache[3] = createBaseVNode("p", null, "Во дворе фабрики стоят три недостроенные машины. Детали на них несут все вместе.", -1)),
+          _cache[3] || (_cache[3] = createBaseVNode("p", null, "На фабрике стоят три недостроенные машины: две во дворе, одна внутри. Детали на них несут все вместе.", -1)),
           createBaseVNode("ul", _hoisted_12, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(unref(yardRules), (r) => {
               return openBlock(), createElementBlock("li", { key: r }, [
