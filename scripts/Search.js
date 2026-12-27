@@ -26,6 +26,7 @@ add("Раздел", "Угасание", "events/fading/", fading.start, "сол�
 add("Раздел", "Падение чёрной звезды", "events/star/", "Как позвать звезду и найти Чёрное перо", "перо архонт кратер небо");
 add("Раздел", "Суд Трибунала", "events/tribunal/", "Что делать, если храм рушится", "суд трибунал трезубец клетка");
 add("Раздел", "Карты таро", "arsenal/tarot/", "Одиннадцать карт неба и ночи", "колода шут");
+add("Раздел", "Забытые реликвии", "arsenal/keepsakes/", "Двенадцать мелочей из Забытого мира. Надеть можно одну, для любой крови", "реликвия надеть носить слот искры улучшить ступень талисман амулет аксессуар");
 add("Раздел", "Чипы костюма", "blood/techno/#chips", "Что даёт каждый чип и сколько стоит", "чип модули улучшения костюм цена");
 add("Раздел", "База клана и маяк", "sanctums/base/", beacon.always, "клан база маяк пирамида усиления " + beacon.powers.map((p) => p.name).join(" "));
 add("Раздел", "Бой с игроками", "sanctums/growth/#pvp", pvp.join(" "), "пвп pvp игроки");
@@ -61,9 +62,10 @@ for (const r of bossRules) add("Про боссов", r.t, "bosses/", r.d);
 for (const l of trials.levels) add("Испытание", `Испытание ${l.n} уровня`, "sanctums/trials/", `${l.gives}. ${l.price}`);
 for (const c of cases) add("Тайна", c.name, `secrets/#${c.id}`, c.riddle[0], "тайна секрет секретный квест загадка");
 for (const c of chips) add("Чип", c.name, "blood/techno/#chips", c.gives.join(", "), "чип костюм " + c.group);
-for (const [who, a, ad, b, bd] of traits) {
-  add("Особенность", a, "sanctums/growth/", `${who}: ${ad}`);
-  add("Особенность", b, "sanctums/growth/", `${who}: ${bd}`);
+for (const [who, a, ad, b, bd, c, cd] of traits) {
+  add("Особенность", a, "sanctums/growth/#traits", `${who}: ${ad}`);
+  add("Особенность", b, "sanctums/growth/#traits", `${who}: ${bd}`);
+  add("Особенность", c, "sanctums/growth/#traits", `${who}: ${cd}`, "забытая особенность");
 }
 list.length;
 const EMPTY = new Set("как где что кто чем для в на с у и из или не ли мне мой моя моё мое я а по к до от за это этот можно нужно надо есть его ее её какой какая какие взять получить сделать найти делать достать".split(" "));

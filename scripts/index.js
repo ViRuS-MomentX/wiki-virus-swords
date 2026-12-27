@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Home.js","./vue.js","./Lamps.js","./T.js","./answers.js","./codex.js","./Base.js","./PageHead.js","./growth2.js","./Bloods.js","./Blood.js","./Blades.js","./Sanctums.js","./Sites.js","./Site.js","./Slot.js","./Grid.js","./Trials.js","./Growth.js","./Machines.js","./machines2.js","./Dreams.js","./dreams2.js","./Dungeons.js","./Bosses.js","./Boss.js","./Events.js","./Raid.js","./events2.js","./Fading.js","./Star.js","./Judgement.js","./Arsenal.js","./howto.js","./words.js","./Item.js","./secrets2.js","./Tarot.js","./Secrets.js","./Patches.js","./Lost.js","./Search.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Home.js","./vue.js","./Lamps.js","./T.js","./answers.js","./codex.js","./Base.js","./PageHead.js","./growth2.js","./Bloods.js","./Blood.js","./Blades.js","./Sanctums.js","./Sites.js","./Site.js","./Slot.js","./Grid.js","./Trials.js","./Growth.js","./Machines.js","./machines2.js","./Dreams.js","./dreams2.js","./Dungeons.js","./Bosses.js","./Boss.js","./Events.js","./Raid.js","./events2.js","./Fading.js","./Star.js","./Judgement.js","./Arsenal.js","./howto.js","./words.js","./Item.js","./secrets2.js","./Tarot.js","./Keepsakes.js","./Secrets.js","./Patches.js","./Lost.js","./Search.js"])))=>i.map(i=>d[i]);
 var _a;
 import { r as reactive, n as nextTick, s as shallowRef, w as watch, o as onMounted, a as openBlock, c as createElementBlock, b as createBaseVNode, d as withModifiers, u as unref, e as createTextVNode, t as toDisplayString, F as Fragment, f as renderList, g as createBlock, m as mergeProps, h as resolveDynamicComponent, i as createCommentVNode, j as normalizeClass, k as ref, l as defineAsyncComponent, p as computed, q as createApp } from "./vue.js";
 import { c as codex } from "./codex.js";
@@ -732,7 +732,7 @@ const bosses = {
     hp: "420",
     look: "болотник в два с половиной роста, с косой",
     when: "За третьим островом первого яруса [Забытого мира](dungeons/forgotten/).",
-    gives: "Осколки вашей крови и сундуки.",
+    gives: "Осколки вашей крови и сундуки. За первую победу — {warm_stone}.",
     key: "После каждого взмаха косы он открыт. Встречайте взмах у него за спиной.",
     phases: [
       { name: "Сначала", moves: [
@@ -774,7 +774,7 @@ const bosses = {
     hp: "1100",
     look: "крылатый великан в белом зале на дне мира",
     when: "За третьим островом третьего яруса [Забытого мира](dungeons/forgotten/).",
-    gives: "Осколки вашей крови и лучшие сундуки. Терра крови, которая донесла до него свет, — 5-я форма.",
+    gives: "Осколки вашей крови и лучшие сундуки. За первую победу — {forgotten_name}. Терра крови, которая донесла до него свет, — 5-я форма.",
     key: "Следите, света вы или тени: с чужой половины вы бьёте вдвое слабее.",
     phases: [
       { name: "Сначала", moves: [
@@ -822,6 +822,30 @@ const bossRules = [
   { t: "Не прячьтесь далеко", d: "Кто 8 секунд держится дальше 14 блоков, к тому босс придёт сам." },
   { t: "Редкая награда", d: "Шанс 15%. Если в бою никто не погиб — вдвое больше. Не выпала — в следующий раз на 10% выше, а пятая подряд наверняка." },
   { t: "Погибли?", d: "В чате написано, чем вас убили и что с этим делать. Прочитайте: там всегда есть ответ." }
+];
+const wearing = [
+  "Возьмите реликвию в руку и нажмите ПКМ. Она на вас: места в инвентаре не занимает и при смерти не теряется.",
+  "Носить можно одну. Наденете другую — прежняя вернётся в руку.",
+  "Меняйте их вне боя: восемь секунд никого не бейте, и чтобы вас не били."
+];
+const bettering = [
+  "Shift + ПКМ с реликвией в руке откроет окно со всеми двенадцатью. Там видно, что вы уже нашли и где искать остальное.",
+  "Нажмите ПКМ по лишней реликвии в инвентаре. Она исчезнет, а в надетой останется искра. Такая же реликвия оставит две.",
+  "Две искры — вторая ступень. Шесть — третья."
+];
+const tiers = ["Со всех ярусов", "Со второго яруса", "Только с третьего яруса"];
+const chests = [
+  ["Деревянный", "6%", ""],
+  ["Золотой", "10%", ""],
+  ["Алмазный", "15%", "2%"],
+  ["Изумрудный", "25%", "4%"],
+  ["Обсидиановый", "40%", "8%"],
+  ["Коренной", "60%", "15%"]
+];
+const elsewhere = [
+  "За первую победу над [Садовником](bosses/gardener/) вы сразу получите {warm_stone}.",
+  "За первую победу над [Целестиалом](bosses/celestial/) — {forgotten_name}. Имя лежит только в сундуках второго и третьего ярусов.",
+  "В [тайнике крови](dungeons/forgotten/#caches) реликвию может найти каждый в отряде: шанс 12%."
 ];
 const places = {
   forge: {
@@ -905,7 +929,7 @@ const places = {
     good: ["Внутри игроки не ранят друг друга.", "Разрушитель, крикун, якорь порталов и медные шахтёры работают для любой крови."],
     bad: ["Провал рейда забирает половину деталей, добытых в этом рейде."],
     bosses: ["perceptron"],
-    more: [{ t: "Рейды за деталями", about: "Начинают у терминала. Волны стражи в реакторном зале, в конце — Перцептрон. Каждый уровень открывает следующий.", head: ["Уровень", "Цена", "Волны", "Каждому в конце"], rows: [
+    more: [{ t: "Рейды за деталями", about: "Начинают у терминала. Волны стражи в реакторном зале, в конце — Перцептрон. Каждый уровень открывает следующий.", unit: "уровень", head: ["Уровень", "Цена", "Волны", "Каждому в конце"], rows: [
       ["I", "бесплатно, раз в 10 минут", "4", "8–12 деталей"],
       ["II", "8 деталей", "5", "16–24 детали"],
       ["III", "16 деталей", "6", "28–36 деталей и {bio_board}"]
@@ -988,6 +1012,7 @@ const places = {
     good: [
       "Осколки с мобов и стражей — вашей крови, какой бы она ни была. Кто добил моба, тот и получил.",
       "Технокрови осколков не дают. Зато в сундуках для неё лежат машины фабрики и детали.",
+      "Только здесь находят [забытые реликвии](arsenal/keepsakes/): мелочи со своими свойствами, для любой крови.",
       "Погибли — станете призраком. Союзник поднимет вас за 3 секунды у вашей души, или встанете сами через 30.",
       "Свои вещи не теряются. Сорвались с края — вернётесь на остров, только здоровья станет меньше.",
       "Кто уже победил [Истинного голема](bosses/true_golem/), может идти сразу на третий ярус: держите Shift на площадке."
@@ -1009,7 +1034,7 @@ const places = {
         ["Командир-зомби ✯", "Ставит знамя: свои рядом бьют сильнее. Срубите его тремя ударами"],
         ["Потерянный искатель", "Капитан. Вблизи широкий взмах, издали прыжок в круг"]
       ] },
-      { t: "Тайники крови", about: "Раз за ярус сбоку от острова висит островок с тайником. Откроет его одна кровь, а награду получит весь отряд.", rows: [
+      { t: "Тайники крови", id: "caches", about: "Раз за ярус сбоку от острова висит островок с тайником. Откроет его одна кровь, а награду получит весь отряд. С шансом 12% каждому достанется и [забытая реликвия](arsenal/keepsakes/).", rows: [
         ["Пепельная", "Пройдите по лаве, как по земле"],
         ["Небесная", "Поток ветра поднимет только вас"],
         ["Ночная", "Мост в темноте видите вы одни"],
@@ -1017,14 +1042,14 @@ const places = {
         ["Технокровь", "Подберите код к двери"],
         ["Бездна", "Пройдите мимо каменной стражи в Тени"]
       ] },
-      { t: "Сундуки стража", about: "Чем глубже ярус и чем чище он пройден, тем лучше сундуки. Содержимое видно до оплаты, а технокровь платит деталями, вчетверо меньше.", rows: [
+      { t: "Сундуки стража", about: "Чем глубже ярус и чем чище он пройден, тем лучше сундуки. Содержимое видно до оплаты, а технокровь платит деталями, вчетверо меньше. В любом может лежать [забытая реликвия](arsenal/keepsakes/), а со второго яруса — и {forgotten_name}.", head: ["Сундук", "Цена", "Реликвия", "Забытое имя"], rows: [
         ["Деревянный", "Бесплатно"],
         ["Золотой", "16 осколков своей крови"],
         ["Алмазный", "32 осколка"],
         ["Изумрудный", "48 осколков, со второго яруса"],
         ["Обсидиановый", "64 осколка, на третьем"],
         ["Коренной", "96 осколков, на третьем и за почти чистый проход"]
-      ] }
+      ].map((row, i) => [...row, chests[i][1], chests[i][2] || "нет"]) }
     ],
     bosses: ["gardener", "true_golem", "celestial"]
   }
@@ -1082,12 +1107,13 @@ const pages = {
   Fading: () => __vitePreload(() => import("./Fading.js"), true ? __vite__mapDeps([29,7,2,1,3,28,5]) : void 0, import.meta.url),
   Star: () => __vitePreload(() => import("./Star.js"), true ? __vite__mapDeps([30,7,2,1,3,28,5]) : void 0, import.meta.url),
   Judgement: () => __vitePreload(() => import("./Judgement.js"), true ? __vite__mapDeps([31,7,2,1,28]) : void 0, import.meta.url),
-  Arsenal: () => __vitePreload(() => import("./Arsenal.js"), true ? __vite__mapDeps([32,1,7,2,33,34,5]) : void 0, import.meta.url),
-  Item: () => __vitePreload(() => import("./Item.js"), true ? __vite__mapDeps([35,33,36,11,1,16,15,5,3]) : void 0, import.meta.url),
+  Arsenal: () => __vitePreload(() => import("./Arsenal.js"), true ? __vite__mapDeps([32,1,7,2,33,5,34]) : void 0, import.meta.url),
+  Item: () => __vitePreload(() => import("./Item.js"), true ? __vite__mapDeps([35,33,5,36,11,1,16,15,3]) : void 0, import.meta.url),
   Tarot: () => __vitePreload(() => import("./Tarot.js"), true ? __vite__mapDeps([37,7,2,1,15,8,5]) : void 0, import.meta.url),
-  Secrets: () => __vitePreload(() => import("./Secrets.js"), true ? __vite__mapDeps([38,7,2,1,36,5]) : void 0, import.meta.url),
-  Patches: () => __vitePreload(() => import("./Patches.js"), true ? __vite__mapDeps([39,7,2,1]) : void 0, import.meta.url),
-  Lost: () => __vitePreload(() => import("./Lost.js"), true ? __vite__mapDeps([40,7,2,1]) : void 0, import.meta.url)
+  Keepsakes: () => __vitePreload(() => import("./Keepsakes.js"), true ? __vite__mapDeps([38,7,2,1,3,5]) : void 0, import.meta.url),
+  Secrets: () => __vitePreload(() => import("./Secrets.js"), true ? __vite__mapDeps([39,7,2,1,36,5]) : void 0, import.meta.url),
+  Patches: () => __vitePreload(() => import("./Patches.js"), true ? __vite__mapDeps([40,7,2,1]) : void 0, import.meta.url),
+  Lost: () => __vitePreload(() => import("./Lost.js"), true ? __vite__mapDeps([41,7,2,1]) : void 0, import.meta.url)
 };
 const list = [];
 const add = (path, page, tint, title, about, props = {}, more = {}) => list.push({ path, page, tint, title, about, props, load: pages[page], ...more });
@@ -1111,6 +1137,7 @@ add("events/fading/", "Fading", "", "Угасание", "Почему темне
 add("events/tribunal/", "Judgement", "sky", "Суд Трибунала", "Что делать, если храм рушится, а небо зовёт на суд.", {}, { pic: "pictures/court.webp" });
 add("arsenal/", "Arsenal", "", "Арсенал", "Все клинки, доспехи и вещи сервера: что умеют и где взять.");
 add("arsenal/tarot/", "Tarot", "sky", "Карты таро", "Одиннадцать карт: что делает каждая и сколько стоит.");
+add("arsenal/keepsakes/", "Keepsakes", "steel", "Забытые реликвии", "Двенадцать вещей с небольшими свойствами, для любой крови: что делает каждая, где искать и как улучшить.");
 const LORE = { weapon: "клинок", armour: "доспех", material: "предмет" };
 for (const i of [...weapons, ...armour, ...materials])
   add(`item/${i.id}/`, "Item", i.blood || "", Object.values(bosses).some((b) => b.name === i.name) ? `${i.name}, ${LORE[i.kind]}` : i.name, ((_a = brief[i.id]) == null ? void 0 : _a[1]) || `${i.name}: ${LORE[i.kind]} сервера VirusSwords. Как получить и для чего.`, { id: i.id }, { icon: i.icon });
@@ -1236,7 +1263,7 @@ const nav = [
   { path: "dungeons/", name: "Подземелья", about: "Терра-подземелье, замок, Забытый мир" },
   { path: "bosses/", name: "Боссы", about: "Знаки на полу и что с ними делать" },
   { path: "events/", name: "События", about: "Рейд, Угасание, чёрная звезда, суд" },
-  { path: "arsenal/", name: "Арсенал", about: "Клинки, доспехи, вещи, карты" },
+  { path: "arsenal/", name: "Арсенал", about: "Клинки, доспехи, вещи, реликвии, карты" },
   { path: "secrets/", name: "Тайны", about: "Пять загадок без ответов" },
   { path: "patches/", name: "Патчи", about: "История обновлений" }
 ];
@@ -1269,7 +1296,7 @@ const _hoisted_11 = { class: "name" };
 const _sfc_main = {
   __name: "App",
   setup(__props) {
-    const Search = defineAsyncComponent(() => __vitePreload(() => import("./Search.js"), true ? __vite__mapDeps([41,1,4,22,28,8,33,20,36,34,5]) : void 0, import.meta.url));
+    const Search = defineAsyncComponent(() => __vitePreload(() => import("./Search.js"), true ? __vite__mapDeps([42,1,4,22,28,8,33,5,20,36,34]) : void 0, import.meta.url));
     const searching = ref(false), more = ref(false);
     const section = computed(() => here.value.route.path.split("/")[0] + "/");
     const current = (path) => path === (section.value === "item/" ? "arsenal/" : section.value);
@@ -1412,8 +1439,13 @@ export {
   bossOrder as I,
   growsInto as J,
   spentOn as K,
-  rich as L,
+  wearing as L,
+  bettering as M,
+  tiers as N,
   ORDER as O,
+  elsewhere as P,
+  chests as Q,
+  rich as R,
   __vitePreload as _,
   accords as a,
   bloods as b,

@@ -30,6 +30,7 @@ const _hoisted_13 = {
   class: "mute"
 };
 const _hoisted_14 = { key: 0 };
+const _hoisted_15 = ["href"];
 const tab = ref("blades"), ask = ref("");
 const _sfc_main = {
   __name: "Arsenal",
@@ -41,6 +42,7 @@ const _sfc_main = {
       const id = (h || "").slice(1);
       if (TABS.some((t) => t[0] === id)) tab.value = id;
     }, { immediate: true });
+    const PAGES = { "Карты таро": ["arsenal/tarot/", "Разложить всю колоду"], "Забытые реликвии": ["arsenal/keepsakes/", "Сравнить их и узнать, как улучшить"] };
     const order = codex.items.map((i) => i.id);
     const all = (i) => {
       var _a;
@@ -136,9 +138,11 @@ const _sfc_main = {
                 ]);
               }), 128))
             ]),
-            r.name === "Карты таро" ? (openBlock(), createElementBlock("p", _hoisted_14, [..._cache[5] || (_cache[5] = [
-              createBaseVNode("a", { href: "arsenal/tarot/" }, "Разложить всю колоду", -1)
-            ])])) : createCommentVNode("", true)
+            PAGES[r.name] ? (openBlock(), createElementBlock("p", _hoisted_14, [
+              createBaseVNode("a", {
+                href: PAGES[r.name][0]
+              }, toDisplayString(PAGES[r.name][1]), 9, _hoisted_15)
+            ])) : createCommentVNode("", true)
           ], 8, _hoisted_7);
         }), 128))
       ]);

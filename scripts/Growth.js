@@ -29,15 +29,20 @@ const _hoisted_9 = {
 const _hoisted_10 = ["href"];
 const _hoisted_11 = { class: "part half" };
 const _hoisted_12 = { scope: "row" };
-const _hoisted_13 = { class: "part" };
+const _hoisted_13 = {
+  id: "traits",
+  class: "part",
+  tabindex: "-1"
+};
 const _hoisted_14 = { class: "fold" };
 const _hoisted_15 = { scope: "row" };
-const _hoisted_16 = {
+const _hoisted_16 = { "data-l": "Забытая" };
+const _hoisted_17 = {
   id: "pvp",
   class: "part",
   tabindex: "-1"
 };
-const _hoisted_17 = { class: "notes" };
+const _hoisted_18 = { class: "notes" };
 const _sfc_main = {
   __name: "Growth",
   setup(__props) {
@@ -177,28 +182,33 @@ const _sfc_main = {
           ]),
           _cache[11] || (_cache[11] = createBaseVNode("div", null, [
             createBaseVNode("h2", null, "Пробуждение"),
-            createBaseVNode("p", null, "Один раз за жизнь клинка. Нужны третья звезда и 50 мастерства. Клинок получит:"),
+            createBaseVNode("p", null, "Один раз за жизнь клинка. Нужны третья звезда, 50 мастерства, 32 осколка и реликвия босса. Клинок получит:"),
             createBaseVNode("ul", { class: "notes" }, [
-              createBaseVNode("li", null, "способность на 15% быстрее;"),
-              createBaseVNode("li", null, "ещё немного урона;"),
-              createBaseVNode("li", null, "одну особенность на выбор, их список ниже.")
+              createBaseVNode("li", null, "способность, которая отдыхает на четверть меньше;"),
+              createBaseVNode("li", null, "ещё 5% урона;"),
+              createBaseVNode("li", null, "одну особенность, их список ниже.")
             ]),
             createBaseVNode("p", { class: "calc-after" }, "Делается у того же алтаря, что и заточка.")
           ], -1))
         ]),
         createBaseVNode("section", _hoisted_13, [
           _cache[13] || (_cache[13] = createBaseVNode("h2", null, "Особенности клинков", -1)),
-          _cache[14] || (_cache[14] = createBaseVNode("p", null, "Первая есть у клинка всегда. Вторую можно взять, когда он пробудится.", -1)),
+          _cache[14] || (_cache[14] = createBaseVNode("p", null, "Пробуждение даёт клинку первую или вторую, какая выпадет. Не та? Нажмите у того же алтаря «Особенность клинка»: за 24 осколка она сменится.", -1)),
+          createVNode(_sfc_main$3, {
+            as: "p",
+            t: "Третья — забытая. Её возвращает {forgotten_name} из [Забытого мира](dungeons/forgotten/): возьмите клинок в руку и нажмите ПКМ по той же кнопке. Смените забытую на обычную — имя вернётся к вам."
+          }),
           createBaseVNode("table", _hoisted_14, [
             _cache[12] || (_cache[12] = createBaseVNode("thead", null, [
               createBaseVNode("tr", null, [
                 createBaseVNode("th", null, "Клинки"),
                 createBaseVNode("th", null, "Первая"),
-                createBaseVNode("th", null, "Вторая")
+                createBaseVNode("th", null, "Вторая"),
+                createBaseVNode("th", null, "Забытая")
               ])
             ], -1)),
             createBaseVNode("tbody", null, [
-              (openBlock(true), createElementBlock(Fragment, null, renderList(unref(traits), ([who, a, ad, b, bd]) => {
+              (openBlock(true), createElementBlock(Fragment, null, renderList(unref(traits), ([who, a, ad, b, bd, c, cd]) => {
                 return openBlock(), createElementBlock("tr", { key: who }, [
                   createBaseVNode("th", _hoisted_15, toDisplayString(who), 1),
                   createBaseVNode("td", null, [
@@ -208,15 +218,19 @@ const _sfc_main = {
                   createBaseVNode("td", null, [
                     createBaseVNode("b", null, toDisplayString(b), 1),
                     createTextVNode(": " + toDisplayString(bd), 1)
+                  ]),
+                  createBaseVNode("td", _hoisted_16, [
+                    createBaseVNode("b", null, toDisplayString(c), 1),
+                    createTextVNode(": " + toDisplayString(cd), 1)
                   ])
                 ]);
               }), 128))
             ])
           ])
         ]),
-        createBaseVNode("section", _hoisted_16, [
+        createBaseVNode("section", _hoisted_17, [
           _cache[15] || (_cache[15] = createBaseVNode("h2", null, "В бою с игроками", -1)),
-          createBaseVNode("ul", _hoisted_17, [
+          createBaseVNode("ul", _hoisted_18, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(unref(pvp), (p) => {
               return openBlock(), createElementBlock("li", { key: p }, [
                 createVNode(_sfc_main$3, { t: p }, null, 8, ["t"])

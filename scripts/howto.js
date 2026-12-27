@@ -1,7 +1,13 @@
+import "./index.js";
+import { c as codex } from "./codex.js";
 const chest = (who) => `Или откройте сундук ${who} в [Забытом мире](dungeons/forgotten/).`;
 const FIRST = "Садовника или Истинного голема";
 const DEEP = "Истинного голема или Целестиала";
 const own = (who) => `${who}: ещё сундуки [Забытого мира](dungeons/forgotten/), на любом ярусе.`;
+const DOWN = ["и победите любого стража", "хотя бы до второго яруса", "до третьего яруса"], BEHIND = ["любого стража", DEEP, "Целестиала"];
+const CACHE = "[тайник крови](dungeons/forgotten/#caches): шанс 12%.";
+const WEAR = "Нашли — возьмите в руку и нажмите ПКМ. Как улучшить, написано на странице [Забытые реликвии](arsenal/keepsakes/).";
+const relics = Object.fromEntries(codex.keepsakes.map(({ id, tier }) => [id, [`Спуститесь в [Забытый мир](dungeons/forgotten/) ${DOWN[tier - 1]}.`, `Откройте сундук ${BEHIND[tier - 1]}. Чем он дороже, тем чаще в нём лежит реликвия. Какая — как повезёт.`, `Или найдите ${CACHE}`, WEAR]]));
 const howto = {
   doom: ["Найдите древний город: он глубоко, в биоме глубокой тьмы.", "Обыщите сундуки. Не шумите: шаги будят Хранителя.", "Бездне: ещё сундуки Истинного голема и Целестиала в [Забытом мире](dungeons/forgotten/)."],
   cutter: ["Найдите древний город и обыщите сундуки.", chest(FIRST)],
@@ -52,6 +58,9 @@ const howto = {
   forgotten_key_moss: ["Подойдите к алтарю любого святилища или к терминалу [Древней фабрики](sanctums/factory/). Кровь не важна.", "Нажмите на ключ в правом верхнем углу: 32 осколка этого святилища, на фабрике 8 {ancient_part|деталей}.", "Нажмите им ПКМ у врат [Забытого мира](dungeons/forgotten/)."],
   forgotten_key: ["Таких больше не куют. Если у вас остался старый, он откроет те же врата [Забытого мира](dungeons/forgotten/)."],
   terra_magnet: ["Его не куют. Спуститесь в [Забытый мир](dungeons/forgotten/) и откройте сундук любого стража.", "Слушается Терра крови со 2-й формы."],
+  ...relics,
+  warm_stone: ["Победите [Садовника](bosses/gardener/) в [Забытом мире](dungeons/forgotten/). За первую победу камень достанется сразу.", "Второй такой, ради искр, ищите в сундуках стражей и в [тайниках крови](dungeons/forgotten/#caches).", WEAR],
+  forgotten_name: ["Победите [Целестиала](bosses/celestial/) в [Забытом мире](dungeons/forgotten/). За первую победу имя достанется сразу.", "Ещё одно ищите в сундуках Истинного голема и Целестиала, от алмазного до коренного: шанс от 2 до 15%."],
   bio_board: ["Победите в рейде [Древней фабрики](sanctums/factory/) III уровня. По одной за победу, любой крови."],
   portal_anchor: ["Дождитесь, пока сервер достроит Портал во дворе [Древней фабрики](sanctums/factory/).", "Купите якорь у Привратника: 10 обсидиана и 16 деталей.", "Нажмите ПКМ по своему порталу в Незер."],
   black_feather: ["Нужна небесная кровь 3-й формы, которая уже сразила иссушителя.", "Ночью взлетите с самой вершины [Небесного храма](sanctums/temple/) и потратите весь полёт.", "С неба упадёт [чёрная звезда](events/star/). Перо лежит в кратере.", "Ночной крови: потеряли — алтарь [Тёмного храма](sanctums/night/) вернёт."],
@@ -89,6 +98,7 @@ const opens = {
 const uses = {
   forgotten_key_moss: "Открывает врата [Забытого мира](dungeons/forgotten/) для всего отряда.",
   forgotten_key: "Открывает врата [Забытого мира](dungeons/forgotten/) для всего отряда.",
+  forgotten_name: "Возвращает пробуждённому клинку [забытую особенность](sanctums/growth/#traits). Какая она у вашего, смотрите в таблице.",
   terra_essence: "Отдайте её алтарю [Храма джунглей](sanctums/jungle/): он откроет испытание III уровня.",
   hell_essence: "Отдайте её алтарю [Незеритовой кузни](sanctums/forge/): он откроет испытание III уровня.",
   lord_soul: "Из неё отливают {armour_molten}: одна душа на каждую часть.",
@@ -97,9 +107,10 @@ const uses = {
   purified_feather: "Днём в Небесном храме дважды нажмите ПКМ, и [Архонт Зенита](bosses/archon/) придёт снова. Раз в игровые сутки."
 };
 const shelves = [
-  ["Для клинков и эволюций", ["demon_soul", "wither_soul", "terra_ingot", "lord_soul", "sun_heart", "warden_heart", "black_substance"]],
+  ["Для клинков и эволюций", ["demon_soul", "wither_soul", "terra_ingot", "lord_soul", "sun_heart", "warden_heart", "black_substance", "forgotten_name"]],
   ["Осколки: деньги храмов", ["soul_shard", "celestial_shard", "jungle_shard", "ancient_part"]],
   ["Реликвии боссов", ["forge_heart", "seraph_feather", "jungle_heart", "harbinger_core", "royal_clock", "rewind_gear"]],
+  ["Забытые реликвии", codex.keepsakes.map((k) => k.id)],
   ["Ключи и дороги", ["terra_compass", "forgotten_key_moss", "forgotten_key", "wanderer_cube", "portal_anchor", "black_feather", "purified_feather"]],
   ["Сущности", ["hell_essence", "terra_essence"]],
   ["Снаряжение крови", ["ash_box", "smoke_mushroom", "angel_box", "sky_harp", "wind_horn", "jungle_box", "terra_magnet"]],

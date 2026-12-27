@@ -96,33 +96,37 @@ const _hoisted_6 = {
   key: 2,
   class: "notes"
 };
-const _hoisted_7 = { key: 0 };
+const _hoisted_7 = ["id"];
 const _hoisted_8 = {
   key: 1,
   class: "fold"
 };
 const _hoisted_9 = { scope: "row" };
-const _hoisted_10 = ["data-l"];
-const _hoisted_11 = {
+const _hoisted_10 = {
+  key: 0,
+  class: "site-level"
+};
+const _hoisted_11 = ["data-l"];
+const _hoisted_12 = {
   key: 2,
   class: "rows"
 };
-const _hoisted_12 = {
+const _hoisted_13 = {
   key: 0,
   class: "part"
 };
-const _hoisted_13 = { class: "rows" };
-const _hoisted_14 = ["href"];
-const _hoisted_15 = {
+const _hoisted_14 = { class: "rows" };
+const _hoisted_15 = ["href"];
+const _hoisted_16 = {
   key: 1,
   class: "part"
 };
-const _hoisted_16 = { key: 0 };
-const _hoisted_17 = {
+const _hoisted_17 = { key: 0 };
+const _hoisted_18 = {
   key: 2,
   class: "part"
 };
-const _hoisted_18 = ["href"];
+const _hoisted_19 = ["href"];
 const _sfc_main = {
   __name: "Site",
   props: { id: String },
@@ -208,11 +212,17 @@ const _sfc_main = {
         ]),
         (openBlock(true), createElementBlock(Fragment, null, renderList(p.value.more || [], (m) => {
           return openBlock(), createElementBlock("section", {
+            id: m.id,
             key: m.t,
-            class: "part"
+            class: "part",
+            tabindex: "-1"
           }, [
             createBaseVNode("h2", null, toDisplayString(m.t), 1),
-            m.about ? (openBlock(), createElementBlock("p", _hoisted_7, toDisplayString(m.about), 1)) : createCommentVNode("", true),
+            m.about ? (openBlock(), createBlock(_sfc_main$4, {
+              key: 0,
+              as: "p",
+              t: m.about
+            }, null, 8, ["t"])) : createCommentVNode("", true),
             m.head ? (openBlock(), createElementBlock("table", _hoisted_8, [
               createBaseVNode("thead", null, [
                 createBaseVNode("tr", null, [
@@ -228,7 +238,7 @@ const _sfc_main = {
                   }, [
                     createBaseVNode("th", _hoisted_9, [
                       createTextVNode(toDisplayString(r[0]), 1),
-                      _cache[3] || (_cache[3] = createBaseVNode("span", { class: "site-level" }, " уровень", -1))
+                      m.unit ? (openBlock(), createElementBlock("span", _hoisted_10, " " + toDisplayString(m.unit), 1)) : createCommentVNode("", true)
                     ]),
                     (openBlock(true), createElementBlock(Fragment, null, renderList(r.slice(1), (c, i) => {
                       return openBlock(), createElementBlock("td", {
@@ -236,12 +246,12 @@ const _sfc_main = {
                         "data-l": m.head[i + 1]
                       }, [
                         createVNode(_sfc_main$4, { t: c }, null, 8, ["t"])
-                      ], 8, _hoisted_10);
+                      ], 8, _hoisted_11);
                     }), 128))
                   ]);
                 }), 128))
               ])
-            ])) : (openBlock(), createElementBlock("dl", _hoisted_11, [
+            ])) : (openBlock(), createElementBlock("dl", _hoisted_12, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(m.rows, ([k, v]) => {
                 return openBlock(), createElementBlock("div", { key: k }, [
                   createVNode(_sfc_main$4, {
@@ -255,17 +265,17 @@ const _sfc_main = {
                 ]);
               }), 128))
             ]))
-          ]);
+          ], 8, _hoisted_7);
         }), 128)),
-        p.value.bosses.length ? (openBlock(), createElementBlock("section", _hoisted_12, [
-          _cache[4] || (_cache[4] = createBaseVNode("h2", null, "Кто здесь ждёт", -1)),
-          createBaseVNode("ul", _hoisted_13, [
+        p.value.bosses.length ? (openBlock(), createElementBlock("section", _hoisted_13, [
+          _cache[3] || (_cache[3] = createBaseVNode("h2", null, "Кто здесь ждёт", -1)),
+          createBaseVNode("ul", _hoisted_14, [
             (openBlock(true), createElementBlock(Fragment, null, renderList(p.value.bosses, (b) => {
               return openBlock(), createElementBlock("li", { key: b }, [
                 createBaseVNode("a", {
                   class: "name",
                   href: `bosses/${b}/`
-                }, toDisplayString(unref(bosses)[b].name), 9, _hoisted_14),
+                }, toDisplayString(unref(bosses)[b].name), 9, _hoisted_15),
                 createVNode(_sfc_main$4, {
                   t: unref(bosses)[b].key
                 }, null, 8, ["t"])
@@ -273,9 +283,9 @@ const _sfc_main = {
             }), 128))
           ])
         ])) : createCommentVNode("", true),
-        sanctum.value ? (openBlock(), createElementBlock("section", _hoisted_15, [
+        sanctum.value ? (openBlock(), createElementBlock("section", _hoisted_16, [
           createBaseVNode("h2", null, "Что " + toDisplayString(__props.id === "factory" ? "собирает терминал" : "куёт алтарь"), 1),
-          __props.id === "temple" || __props.id === "night" ? (openBlock(), createElementBlock("p", _hoisted_16, [..._cache[5] || (_cache[5] = [
+          __props.id === "temple" || __props.id === "night" ? (openBlock(), createElementBlock("p", _hoisted_17, [..._cache[4] || (_cache[4] = [
             createTextVNode("Ещё здесь делают ", -1),
             createBaseVNode("a", { href: "arsenal/tarot/" }, "карты таро", -1),
             createTextVNode(".", -1)
@@ -284,12 +294,12 @@ const _sfc_main = {
             at: p.value.name
           }, null, 8, ["at"])
         ])) : createCommentVNode("", true),
-        p.value.blood ? (openBlock(), createElementBlock("p", _hoisted_17, [
-          _cache[6] || (_cache[6] = createTextVNode("Чей это дом: ", -1)),
+        p.value.blood ? (openBlock(), createElementBlock("p", _hoisted_18, [
+          _cache[5] || (_cache[5] = createTextVNode("Чей это дом: ", -1)),
           createBaseVNode("a", {
             href: `blood/${p.value.blood}/`
-          }, toDisplayString(unref(bloods)[p.value.blood].full), 9, _hoisted_18),
-          _cache[7] || (_cache[7] = createTextVNode(".", -1))
+          }, toDisplayString(unref(bloods)[p.value.blood].full), 9, _hoisted_19),
+          _cache[6] || (_cache[6] = createTextVNode(".", -1))
         ])) : createCommentVNode("", true)
       ]);
     };
